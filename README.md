@@ -1,0 +1,34 @@
+# JP
+
+Ứng dụng ôn tập và thi thử JLPT. Xem [JLPT_PLAN.md](JLPT_PLAN.md) để biết phạm vi và thứ tự triển khai.
+
+## Chạy Phase 1
+
+Cần Docker có Compose v2. Từ thư mục gốc, chạy:
+
+```sh
+cp .env.example .env
+docker compose up -d --build
+docker compose exec app php artisan migrate
+```
+
+Mở ứng dụng tại <http://localhost:8080> để đăng ký và đăng nhập. phpMyAdmin ở <http://localhost:8081>, dùng tài khoản MySQL trong `.env`. Thay `APP_PORT` hoặc `PHPMYADMIN_PORT` trong `.env` nếu cổng đã được dùng.
+
+Ứng dụng sinh và lưu khóa Laravel trong volume khi khởi động lần đầu. Docker cũng lưu dữ liệu MySQL trong volume. Khi thay mã nguồn, chạy lại `docker compose up -d --build`.
+
+## Kiểm thử
+
+Với PHP 8.3, Composer, Node.js 22 và npm:
+
+```sh
+composer install
+npm ci
+npm run build
+test -f .env || (cp .env.example .env && php artisan key:generate)
+php artisan test
+vendor/bin/pint --test
+```
+
+Pest dùng SQLite trong bộ nhớ theo mặc định. GitHub Actions dùng MySQL 8.4 và kiểm tra cả `migrate:fresh`, Pest và Pint. Chỉ chạy `migrate:fresh` trên cơ sở dữ liệu thử nghiệm có thể xóa toàn bộ bảng.
+
+`config/jlpt.php` chứa số liệu tạm từ Phụ lục A và thời gian ân hạn 5 giây.

@@ -1,0 +1,66 @@
+name: jp
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: docker/php/Dockerfile
+      target: app
+    environment:
+      APP_NAME: JP
+      APP_ENV: local
+      APP_LOCALE: vi
+      APP_URL: http://localhost:${APP_PORT:-8080}
+      LOG_CHANNEL: stderr
+      DB_CONNECTION: mysql
+      DB_HOST: mysql
+      DB_PORT: 3306
+      DB_DATABASE: ${DB_DATABASE:-jp}
+      DB_USERNAME: ${DB_USERNAME:-jp}
+      DB_PASSWORD: ${DB_PASSWORD:-jp_local}
+      JLPT_GRACE_SECONDS: ${JLPT_GRACE_SECONDS:-5}
+    volumes:
+      - app-state:/var/lib/jp
+    depends_on:
+      mysql:
+        condition: service_healthy
+
+  nginx:
+    build:
+      context: .
+      dockerfile: docker/php/Dockerfile
+      target: nginx
+    ports:
+      - "127.0.0.1:${APP_PORT:-8080}:80"
+    depends_on:
+      - app
+
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: ${DB_DATABASE:-jp}
+      MYSQL_USER: ${DB_USERNAME:-jp}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-jp_local}
+      MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "MYSQL_PWD=\"$$MYSQL_PASSWORD\" mysql --protocol=TCP -h 127.0.0.1 -u \"$$MYSQL_USER\" \"$$MYSQL_DATABASE\" -e 'SELECT 1'"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 30s
+
+  phpmyadmin:
+    image: phpmyadmin:5
+    environment:
+      PMA_HOST: mysql
+    ports:
+      - "127.0.0.1:${PHPMYADMIN_PORT:-8081}:80"
+    depends_on:
+      mysql:
+        condition: service_healthy
+
+volumes:
+  app-state:
+  mysql-data:

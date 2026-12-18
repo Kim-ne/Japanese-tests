@@ -1,0 +1,15 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+[x-cloak] {
+    display: none !important;
+}
+
+body {
+    --bs-body-font-family: "Noto Sans JP", system-ui, sans-serif;
+}
+
+.auth-panel,
+.account-panel {
+    width: 100%;
+    max-width: 34rem;
+}

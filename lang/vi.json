@@ -1,0 +1,23 @@
+{
+    "Name": "Tên",
+    "Password": "Mật khẩu",
+    "Confirm Password": "Xác nhận mật khẩu",
+    "Remember me": "Ghi nhớ đăng nhập",
+    "Forgot your password?": "Quên mật khẩu?",
+    "Log in": "Đăng nhập",
+    "Register": "Đăng ký",
+    "Already registered?": "Đã có tài khoản?",
+    "Profile": "Hồ sơ",
+    "Log Out": "Đăng xuất",
+    "Email Password Reset Link": "Gửi liên kết đặt lại mật khẩu",
+    "Reset Password": "Đặt lại mật khẩu",
+    "Confirm": "Xác nhận",
+    "Cancel": "Hủy",
+    "Save": "Lưu",
+    "Saved.": "Đã lưu.",
+    "Delete Account": "Xóa tài khoản",
+    "Update Password": "Đổi mật khẩu",
+    "Profile Information": "Thông tin cá nhân",
+    "Current Password": "Mật khẩu hiện tại",
+    "New Password": "Mật khẩu mới"
+}

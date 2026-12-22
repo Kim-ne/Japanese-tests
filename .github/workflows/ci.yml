@@ -1,13 +1,23 @@
-name: Tests
+name: CI and Docker delivery
 
-on: [push, pull_request]
+on: [push, pull_request, workflow_dispatch]
 
 permissions:
   contents: read
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   tests:
-    runs-on: ubuntu-latest
+    name: PHP ${{ matrix.php }} / MySQL 8.4
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ["8.3", "8.4"]
     services:
       mysql:
         image: mysql:8.4
@@ -29,30 +39,80 @@ jobs:
       DB_USERNAME: jp_test
       DB_PASSWORD: jp_test
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
       - uses: shivammathur/setup-php@v2
         with:
-          php-version: "8.3"
+          php-version: ${{ matrix.php }}
           extensions: dom, curl, mbstring, pdo_mysql, zip
           coverage: none
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: "22"
           cache: npm
       - id: composer-cache
         run: echo "dir=$(composer config cache-files-dir)" >> "$GITHUB_OUTPUT"
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: ${{ steps.composer-cache.outputs.dir }}
-          key: ${{ runner.os }}-php83-composer-${{ hashFiles('composer.lock') }}
-          restore-keys: ${{ runner.os }}-php83-composer-
-      - run: composer install --no-interaction --prefer-dist
-      - run: npm ci && npm run build
+          key: ${{ runner.os }}-php${{ matrix.php }}-composer-${{ hashFiles('composer.lock') }}
+          restore-keys: ${{ runner.os }}-php${{ matrix.php }}-composer-
+      - run: composer validate --strict && composer install --no-interaction --prefer-dist
+      - run: composer audit --locked --no-interaction
+      - run: npm ci && npm audit --audit-level=high && npm run build
       - run: cp .env.example .env && php artisan key:generate
       - name: Run migrations and tests on MySQL
         env:
           DB_PORT: ${{ job.services.mysql.ports['3306'] }}
         run: |
           php artisan migrate:fresh --force
-          php artisan test
+          php artisan test --fail-on-warning
       - run: vendor/bin/pint --test
+
+  delivery:
+    name: Docker bundle / ${{ matrix.arch }}
+    if: github.event_name == 'workflow_dispatch'
+    needs: tests
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 30
+    strategy:
+      matrix:
+        include:
+          - runner: ubuntu-24.04
+            arch: amd64
+          - runner: ubuntu-24.04-arm
+            arch: arm64
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Build and verify Compose from fresh images
+        run: |
+          docker compose -p jp-release config --quiet
+          docker compose -p jp-release up -d --build --wait --wait-timeout 180
+          docker compose -p jp-release exec -T app php artisan migrate --force
+          docker compose -p jp-release exec -T app php artisan db:seed --force
+          docker compose -p jp-release exec -T app php artisan db:seed --class=StudyCurriculumSeeder --force
+          docker compose -p jp-release exec -T app php artisan db:seed --class=SampleN5ListeningExamSeeder --force
+          docker compose -p jp-release exec -T scheduler php artisan schedule:list | grep -F attempts:close-expired
+          curl --fail --silent --show-error http://localhost:8080/up >/dev/null
+          curl --fail --silent --show-error http://localhost:8080/levels | grep -F '3 bài ôn tập'
+          curl --fail --silent --show-error http://localhost:8080/exams | grep -F 'Thi thử N5 có nghe'
+      - name: Package Docker images and Compose files
+        run: |
+          mkdir -p release/database/data/study release/examples
+          docker image save jp-release-app jp-release-nginx | gzip > release/jp-images.tar.gz
+          cp docker-compose.yml compose.secrets.yml .env.example README.md JLPT_PLAN.md release/
+          cp -R examples/import examples/listening release/examples/
+          cp database/data/study/SOURCES.md release/database/data/study/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jp-compose-${{ matrix.arch }}
+          path: release/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 14
+      - name: Stop isolated Compose services
+        if: always()
+        run: docker compose -p jp-release down --volumes

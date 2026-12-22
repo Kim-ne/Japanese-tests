@@ -1,3 +1,5 @@
+ARG PHP_VERSION=8.3
+
 FROM node:22-bookworm-slim AS assets
 
 WORKDIR /build
@@ -7,7 +9,7 @@ COPY resources ./resources
 COPY vite.config.js ./
 RUN npm run build
 
-FROM php:8.3-fpm-bookworm AS app
+FROM php:${PHP_VERSION}-fpm-bookworm AS app
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends unzip \

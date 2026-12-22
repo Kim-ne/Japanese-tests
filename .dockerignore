@@ -16,3 +16,4 @@ storage/framework/sessions/*
 storage/framework/views/*
 !storage/framework/views/.gitignore
 bootstrap/cache/*.php
+secrets/

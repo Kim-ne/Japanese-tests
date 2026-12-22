@@ -5,7 +5,9 @@ use App\Models\User;
 test('login screen can be rendered', function () {
     $response = $this->get('/login');
 
-    $response->assertStatus(200);
+    $response->assertOk()
+        ->assertSee('href="'.route('dashboard').'"', escape: false)
+        ->assertSee('Vào với tư cách khách');
 });
 
 test('users can authenticate using the login screen', function () {

@@ -45,4 +45,8 @@
             </x-primary-button>
         </div>
     </form>
+
+    <div class="border-top mt-4 pt-4">
+        <a href="{{ route('dashboard') }}" class="btn btn-outline-primary w-100">Vào với tư cách khách</a>
+    </div>
 </x-guest-layout>

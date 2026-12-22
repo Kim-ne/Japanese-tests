@@ -1,7 +1,13 @@
 <?php
 
-it('returns a successful response', function () {
-    $response = $this->get('/');
+it('opens the site directly for guests', function (string $path) {
+    $this->get($path)
+        ->assertOk()
+        ->assertSee('Bạn đang truy cập với tư cách khách.');
 
-    $response->assertStatus(200);
+    $this->assertGuest();
+})->with(['/', '/dashboard']);
+
+it('requires login to access the profile', function () {
+    $this->get('/profile')->assertRedirect(route('login'));
 });

@@ -1,0 +1,8 @@
+record_type,level,book_code,book_title,book_skill,number,title,ref,pattern,meaning_vi,connection,note,jp_text,reading,word,part_of_speech,character,han_viet,stroke_count,on_readings,kun_readings
+lesson,N4,minna_n4,Ôn tập N4 theo chủ đề Minna no Nihongo,mixed,1,Vừa nấu ăn vừa nghe nhạc,,,,,,,,,,,,,,
+grammar,,,,,,,g1,〜ながら,Vừa làm việc này vừa làm việc khác. Hai hành động có cùng chủ thể.,"Bỏ ます ở động từ thứ nhất, rồi thêm ながら.",,,,,,,,,,
+example,,,,,,,g1,,Tôi vừa nghe nhạc vừa nấu bữa tối.,,,音楽を聞きながら、晩ご飯を作ります。,おんがくを ききながら、ばんごはんを つくります。,,,,,,,
+vocab,,,,,,,,,"món ăn, việc nấu ăn",,,,りょうり,料理,Danh từ,,,,,
+vocab,,,,,,,,,sự chuẩn bị,,,,したく,支度,Danh từ,,,,,
+kanji,,,,,,,k1,,âm thanh,,,,,,,音,Âm,9,オン|イン,おと|ね
+kanji_word,,,,,,,k1,,tiếng động,,,,ものおと,物音,,,,,,

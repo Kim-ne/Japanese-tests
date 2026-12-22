@@ -1,0 +1,35 @@
+{
+  "level": "N4",
+  "book": {"code": "minna_n4", "title": "Ôn tập N4 theo chủ đề Minna no Nihongo", "skill": "mixed"},
+  "number": 1,
+  "title": "Vừa nấu ăn vừa nghe nhạc",
+  "grammar": [
+    {
+      "pattern": "〜ながら",
+      "meaning_vi": "Vừa làm việc này vừa làm việc khác. Hai hành động có cùng chủ thể.",
+      "connection": "Bỏ ます ở động từ thứ nhất, rồi thêm ながら.",
+      "examples": [
+        {
+          "jp_text": "音楽を聞きながら、晩ご飯を作ります。",
+          "reading": "おんがくを ききながら、ばんごはんを つくります。",
+          "meaning_vi": "Tôi vừa nghe nhạc vừa nấu bữa tối."
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {"word": "料理", "reading": "りょうり", "meaning_vi": "món ăn, việc nấu ăn", "part_of_speech": "Danh từ"},
+    {"word": "支度", "reading": "したく", "meaning_vi": "sự chuẩn bị", "part_of_speech": "Danh từ"}
+  ],
+  "kanji": [
+    {
+      "character": "音",
+      "han_viet": "Âm",
+      "meaning_vi": "âm thanh",
+      "stroke_count": 9,
+      "on_readings": ["オン", "イン"],
+      "kun_readings": ["おと", "ね"],
+      "words": [{"word": "物音", "reading": "ものおと", "meaning_vi": "tiếng động"}]
+    }
+  ]
+}

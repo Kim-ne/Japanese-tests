@@ -14,8 +14,10 @@ use App\Repositories\LessonRepository;
 use App\Repositories\LevelRepository;
 use App\Services\AttemptService;
 use App\Services\BookService;
+use App\Services\ContentImportService;
 use App\Services\Contracts\AttemptServiceInterface;
 use App\Services\Contracts\BookServiceInterface;
+use App\Services\Contracts\ContentImportServiceInterface;
 use App\Services\Contracts\ExamServiceInterface;
 use App\Services\Contracts\LessonServiceInterface;
 use App\Services\Contracts\LevelServiceInterface;
@@ -31,6 +33,7 @@ class AppServiceProvider extends ServiceProvider
      */
     public function register(): void
     {
+        $this->app->bind(ContentImportServiceInterface::class, ContentImportService::class);
         $this->app->bind(ExamServiceInterface::class, ExamService::class);
         $this->app->bind(AttemptServiceInterface::class, AttemptService::class);
         $this->app->bind(ExamRepositoryInterface::class, ExamRepository::class);

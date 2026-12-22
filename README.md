@@ -19,6 +19,10 @@ Mở mục ôn tập tại <http://localhost:8080/levels>. Khách có thể đ�
 
 Đề mẫu N5 nằm trong mục [Thi thử](http://localhost:8080/exams). Đăng nhập để bắt đầu, chọn đáp án và nộp từng phần. Đề có Từ vựng và Ngữ pháp–Đọc hiểu. Đồng hồ tự nộp phần đang làm khi hết giờ. Khi đóng trình duyệt, dịch vụ `scheduler` trong Docker kiểm tra mỗi phút và tự nộp cả bài sau khi quá thời gian ân hạn. Giữ Docker chạy để việc này tiếp tục hoạt động. Sau khi nộp, mở [lịch sử thi](http://localhost:8080/attempts) để xem điểm và đối chiếu câu sai hoặc bỏ trống.
 
+## Nhập nội dung
+
+Dùng `php artisan jlpt:import` để nhập bài học hoặc đề thi từ CSV/JSON. Xem [tệp mẫu và hướng dẫn nhập](examples/import/README.md).
+
 ## Kiểm thử
 
 Với PHP 8.3, Composer, Node.js 22 và npm:

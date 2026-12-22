@@ -1,0 +1,53 @@
+{
+  "level": "N3",
+  "title": "Thi thử N3 · Buổi trao đổi sách",
+  "description": "Ba câu tự soạn để thử luồng nhập và làm bài. Đề chưa có phần nghe.",
+  "parts": [
+    {
+      "section": "vocabulary",
+      "mondai_no": 1,
+      "type": "vocabulary",
+      "score_group": "language_knowledge",
+      "instruction": "Chọn từ thích hợp để hoàn chỉnh câu.",
+      "questions": [
+        {
+          "content": "会議の資料を十人分（　）してください。",
+          "options": ["準備", "散歩", "留守", "遠慮"],
+          "correct_option": 1,
+          "explanation": "準備してください nghĩa là hãy chuẩn bị. Câu yêu cầu chuẩn bị tài liệu cho mười người."
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "mondai_no": 1,
+      "type": "grammar",
+      "score_group": "language_knowledge",
+      "instruction": "Chọn mẫu ngữ pháp phù hợp.",
+      "questions": [
+        {
+          "content": "冷める前に、スープは温かい（　）飲んでください。",
+          "options": ["うちに", "たびに", "とおりに", "ところで"],
+          "correct_option": 1,
+          "explanation": "温かいうちに nghĩa là khi còn ấm, trước khi trạng thái đó thay đổi."
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "mondai_no": 2,
+      "type": "reading",
+      "score_group": "reading",
+      "instruction": "Đọc thông báo rồi chọn câu trả lời.",
+      "questions": [
+        {
+          "passage": "今週の土曜日、図書館で本の交換会を開きます。雨の日も行います。本を持ってこない人は、交換はできませんが、会場の本を読むことができます。",
+          "content": "本を持ってこない人は、何ができますか。",
+          "options": ["本を交換する", "会場の本を読む", "会場の本を家へ持って帰る", "雨の日だけ本を交換する"],
+          "correct_option": 2,
+          "explanation": "Người không mang sách vẫn có thể đọc sách tại nơi tổ chức."
+        }
+      ]
+    }
+  ]
+}

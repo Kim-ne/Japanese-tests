@@ -1,0 +1,5 @@
+record_type,level,title,description,section,score_group,mondai_no,type,instruction,content,explanation,passage,points,option_1,option_2,option_3,option_4,correct_option
+exam,N3,Thi thử N3 · Buổi trao đổi sách,Ba câu tự soạn để thử luồng nhập và làm bài. Đề chưa có phần nghe.,,,,,,,,,,,,,,
+question,,,,vocabulary,language_knowledge,1,vocabulary,Chọn từ thích hợp để hoàn chỉnh câu.,会議の資料を十人分（　）してください。,準備してください nghĩa là hãy chuẩn bị. Câu yêu cầu chuẩn bị tài liệu cho mười người.,,,準備,散歩,留守,遠慮,1
+question,,,,grammar_reading,language_knowledge,1,grammar,Chọn mẫu ngữ pháp phù hợp.,冷める前に、スープは温かい（　）飲んでください。,"温かいうちに nghĩa là khi còn ấm, trước khi trạng thái đó thay đổi.",,,うちに,たびに,とおりに,ところで,1
+question,,,,grammar_reading,reading,2,reading,Đọc thông báo rồi chọn câu trả lời.,本を持ってこない人は、何ができますか。,Người không mang sách vẫn có thể đọc sách tại nơi tổ chức.,今週の土曜日、図書館で本の交換会を開きます。雨の日も行います。本を持ってこない人は、交換はできませんが、会場の本を読むことができます。,,本を交換する,会場の本を読む,会場の本を家へ持って帰る,雨の日だけ本を交換する,2

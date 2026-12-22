@@ -16,6 +16,29 @@ return [
     'total_score' => 180,
     'grace_seconds' => (int) env('JLPT_GRACE_SECONDS', 5),
 
+    'n5_sample' => [
+        'score_group_names' => [
+            'language_knowledge_reading' => 'Kiến thức ngôn ngữ và Đọc hiểu',
+            'listening' => 'Nghe hiểu',
+        ],
+        'sections' => [
+            'vocabulary' => [
+                'name' => 'Từ vựng',
+                'parts' => [
+                    ['mondai_no' => 1, 'type' => 'vocabulary', 'instruction' => 'Chọn cách đọc hoặc từ phù hợp.'],
+                ],
+            ],
+            'grammar_reading' => [
+                'name' => 'Ngữ pháp và Đọc hiểu',
+                'parts' => [
+                    ['mondai_no' => 1, 'type' => 'grammar', 'instruction' => 'Chọn từ thích hợp để điền vào chỗ trống.'],
+                    ['mondai_no' => 2, 'type' => 'reading', 'instruction' => 'Đọc đoạn văn và chọn câu trả lời.'],
+                ],
+            ],
+            'listening' => ['name' => 'Nghe hiểu', 'parts' => []],
+        ],
+    ],
+
     'levels' => [
         'N1' => [
             'pass_total_score' => 100,

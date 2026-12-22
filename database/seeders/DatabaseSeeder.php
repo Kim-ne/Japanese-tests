@@ -13,6 +13,8 @@ class DatabaseSeeder extends Seeder
             LevelSeeder::class,
             BookSeeder::class,
             SampleN5ContentSeeder::class,
+            ExamTemplateSeeder::class,
+            SampleN5ExamSeeder::class,
         ]));
     }
 }

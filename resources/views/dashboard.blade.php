@@ -8,4 +8,5 @@
     @else
         <p class="mb-0">Bạn đang truy cập với tư cách khách.</p>
     @endauth
+    <a href="{{ route('study.levels.index') }}" class="btn btn-primary mt-3">Mở bài ôn tập</a>
 </x-app-layout>

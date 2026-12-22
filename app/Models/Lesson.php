@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
@@ -17,6 +18,18 @@ class Lesson extends Model
         'title',
         'sort_order',
     ];
+
+    public function scopeCompletedBy(Builder $query, int $userId): Builder
+    {
+        return $query->whereHas('lessonProgress', fn (Builder $progress) => $progress->where('user_id', $userId));
+    }
+
+    public function scopeWithCompletionStatus(Builder $query, ?int $userId): Builder
+    {
+        return $query->when($userId !== null, fn (Builder $lessons) => $lessons->withExists([
+            'lessonProgress as is_completed' => fn (Builder $progress) => $progress->where('user_id', $userId),
+        ]));
+    }
 
     public function book(): BelongsTo
     {

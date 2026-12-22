@@ -3,6 +3,8 @@
         <a class="navbar-brand mb-0" href="{{ route('dashboard') }}">JP</a>
 
         <div class="d-flex flex-wrap align-items-center gap-3">
+            <a class="link-body-emphasis" href="{{ route('study.levels.index') }}">Ôn tập JLPT</a>
+
             @auth
                 <a class="link-body-emphasis" href="{{ route('profile.edit') }}">{{ __('Profile') }}</a>
 

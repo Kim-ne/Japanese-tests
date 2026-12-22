@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use App\Enums\BookSkill;
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
@@ -23,6 +24,14 @@ class Book extends Model
     protected $casts = [
         'skill' => BookSkill::class,
     ];
+
+    public function scopeWithProgressCounts(Builder $query, ?int $userId): Builder
+    {
+        return $query->withCount('lessons')
+            ->when($userId !== null, fn (Builder $books) => $books->withCount([
+                'lessons as completed_lessons_count' => fn (Builder $lessons) => $lessons->completedBy($userId),
+            ]));
+    }
 
     public function level(): BelongsTo
     {

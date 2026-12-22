@@ -2,7 +2,7 @@
 
 Ứng dụng ôn tập và thi thử JLPT. Xem [JLPT_PLAN.md](JLPT_PLAN.md) để biết phạm vi và thứ tự triển khai.
 
-## Chạy Phase 1
+## Chạy ứng dụng
 
 Cần Docker có Compose v2. Từ thư mục gốc, chạy:
 
@@ -10,9 +10,10 @@ Cần Docker có Compose v2. Từ thư mục gốc, chạy:
 cp .env.example .env
 docker compose up -d --build
 docker compose exec app php artisan migrate
+docker compose exec app php artisan db:seed
 ```
 
-Mở ứng dụng tại <http://localhost:8080> để đăng ký và đăng nhập. phpMyAdmin ở <http://localhost:8081>, dùng tài khoản MySQL trong `.env`. Thay `APP_PORT` hoặc `PHPMYADMIN_PORT` trong `.env` nếu cổng đã được dùng.
+Mở mục ôn tập tại <http://localhost:8080/levels>. Khách có thể đọc bài N5. Đăng nhập để đánh dấu đã học và lưu tiến độ. phpMyAdmin ở <http://localhost:8081>, dùng tài khoản MySQL trong `.env`. Thay `APP_PORT` hoặc `PHPMYADMIN_PORT` trong `.env` nếu cổng đã được dùng.
 
 Ứng dụng sinh và lưu khóa Laravel trong volume khi khởi động lần đầu. Docker cũng lưu dữ liệu MySQL trong volume. Khi thay mã nguồn, chạy lại `docker compose up -d --build`.
 

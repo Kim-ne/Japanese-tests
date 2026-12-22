@@ -24,6 +24,12 @@ use App\Services\Contracts\LevelServiceInterface;
 use App\Services\ExamService;
 use App\Services\LessonService;
 use App\Services\LevelService;
+use Illuminate\Cache\RateLimiting\Limit;
+use Illuminate\Foundation\Events\DiagnosingHealth;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Event;
+use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\ServiceProvider;
 
 class AppServiceProvider extends ServiceProvider
@@ -51,6 +57,10 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        //
+        RateLimiter::for('exam-autosave', fn (Request $request) => Limit::perMinute(
+            max(1, (int) config('jlpt.autosave_per_minute')),
+        )->by((string) $request->user()->getAuthIdentifier()));
+
+        Event::listen(DiagnosingHealth::class, fn () => DB::select('SELECT 1'));
     }
 }

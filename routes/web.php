@@ -27,7 +27,7 @@ Route::middleware('auth')->group(function () {
     Route::get('/attempts/{attempt}/sections/{section}/audio/{source}/{item}', [AttemptController::class, 'audio'])
         ->whereNumber(['attempt', 'section', 'item'])->whereIn('source', ['question', 'passage'])->name('attempts.sections.audio');
     Route::post('/attempts/{attempt}/answers', [AttemptController::class, 'saveAnswer'])
-        ->whereNumber('attempt')->name('attempts.answers.store');
+        ->whereNumber('attempt')->middleware('throttle:exam-autosave')->name('attempts.answers.store');
     Route::post('/attempts/{attempt}/sections/{section}/submit', [AttemptController::class, 'submit'])
         ->whereNumber(['attempt', 'section'])->name('attempts.sections.submit');
     Route::get('/attempts', [AttemptController::class, 'index'])->name('attempts.index');

@@ -111,7 +111,8 @@ class AttemptRepository implements AttemptRepositoryInterface
             ->with([
                 'options' => fn ($options) => $options->select('id', 'question_id', 'label', 'content')->orderBy('label'),
                 'part:id,mondai_no,instruction',
-                'passage:id,content,audio_path',
+                'passage' => fn ($passages) => $passages->select('id', 'content', 'audio_path')
+                    ->where('exam_id', $attempt->exam_id),
             ])
             ->get();
     }
@@ -130,9 +131,9 @@ class AttemptRepository implements AttemptRepositoryInterface
         return $media->value('audio_path');
     }
 
-    public function selectedOptions(ExamAttempt $attempt): array
+    public function selectedOptions(ExamAttempt $attempt, array $questionIds): array
     {
-        return $attempt->answers()->pluck('option_id', 'question_id')->all();
+        return $attempt->answers()->whereIn('question_id', $questionIds)->pluck('option_id', 'question_id')->all();
     }
 
     public function optionIsAvailable(ExamAttempt $attempt, AttemptSection $section, int $questionId, int $optionId): bool

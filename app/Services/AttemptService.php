@@ -48,13 +48,13 @@ class AttemptService implements AttemptServiceInterface
         [$attempt, $section] = $this->openSection($userId, $attemptId, $sectionId);
 
         $now = now();
-        $expired = $now->gte($section->expires_at);
+        $questions = $now->gte($section->expires_at) ? collect() : $this->attempts->questions($attempt, $section);
 
         return [
             'attempt' => $attempt,
             'attemptSection' => $section,
-            'questions' => $expired ? collect() : $this->attempts->questions($attempt, $section),
-            'selectedOptions' => $expired ? [] : $this->attempts->selectedOptions($attempt),
+            'questions' => $questions,
+            'selectedOptions' => $questions->isEmpty() ? [] : $this->attempts->selectedOptions($attempt, $questions->modelKeys()),
             'serverNow' => $now,
         ];
     }

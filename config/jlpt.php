@@ -15,6 +15,7 @@ return [
     // Số liệu tạm theo Phụ lục A của JLPT_PLAN.md, chưa đối chiếu nguồn chính thức.
     'total_score' => 180,
     'grace_seconds' => (int) env('JLPT_GRACE_SECONDS', 5),
+    'autosave_per_minute' => (int) env('JLPT_AUTOSAVE_PER_MINUTE', 120),
 
     'score_group_names' => [
         'language_knowledge' => 'Kiến thức ngôn ngữ',

@@ -40,7 +40,7 @@ interface AttemptRepositoryInterface
 
     public function audioPath(ExamAttempt $attempt, AttemptSection $section, string $source, int $itemId): ?string;
 
-    public function selectedOptions(ExamAttempt $attempt): array;
+    public function selectedOptions(ExamAttempt $attempt, array $questionIds): array;
 
     public function optionIsAvailable(ExamAttempt $attempt, AttemptSection $section, int $questionId, int $optionId): bool;
 

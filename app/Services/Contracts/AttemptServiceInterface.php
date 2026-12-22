@@ -4,6 +4,7 @@ namespace App\Services\Contracts;
 
 use App\Models\AttemptSection;
 use App\Models\ExamAttempt;
+use Illuminate\Contracts\Pagination\LengthAwarePaginator;
 
 interface AttemptServiceInterface
 {
@@ -15,5 +16,9 @@ interface AttemptServiceInterface
 
     public function submit(int $userId, int $attemptId, int $sectionId): ?AttemptSection;
 
+    public function history(int $userId): LengthAwarePaginator;
+
     public function result(int $userId, int $attemptId): ExamAttempt;
+
+    public function review(int $userId, int $attemptId, bool $onlyWrong): array;
 }

@@ -7,6 +7,7 @@
             <a class="link-body-emphasis" href="{{ route('exams.index') }}">Thi thử</a>
 
             @auth
+                <a class="link-body-emphasis" href="{{ route('attempts.index') }}">Lịch sử thi</a>
                 <a class="link-body-emphasis" href="{{ route('profile.edit') }}">{{ __('Profile') }}</a>
 
                 <form method="POST" action="{{ route('logout') }}">

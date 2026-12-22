@@ -1,11 +1,17 @@
 <x-app-layout>
     <x-slot name="header">
-        <a href="{{ route('exams.show', $attempt->exam) }}" class="d-inline-block mb-2">Về đề thi</a>
+        <nav aria-label="Đường dẫn thi thử" class="d-flex flex-wrap gap-3 mb-2">
+            <a href="{{ route('attempts.index') }}">Lịch sử thi</a>
+            <a href="{{ route('exams.show', $attempt->exam) }}">Về đề thi</a>
+        </nav>
         <h1 class="h3 mb-1">Kết quả thi thử</h1>
         <p class="mb-0 text-body-secondary">{{ $attempt->exam->title }}</p>
     </x-slot>
 
     <div class="card card-body">
+        @if ($attempt->submitted_at)
+            <p class="small text-body-secondary">Đã nộp lúc <x-attempts.date :date="$attempt->submitted_at" /></p>
+        @endif
         @if ($attempt->status === \App\Enums\ExamAttemptStatus::AutoSubmitted)
             <p class="text-body-secondary">Có phần thi tự nộp khi hết giờ.</p>
         @endif
@@ -39,4 +45,6 @@
 
         <p class="small text-body-secondary mb-0">Điểm trên là mô phỏng gần đúng. JLPT thật quy đổi điểm theo độ khó của đề.</p>
     </div>
+
+    <a href="{{ route('attempts.review', [$attempt, 'filter' => 'wrong']) }}" class="btn btn-primary mt-3">Xem lại câu sai</a>
 </x-app-layout>

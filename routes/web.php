@@ -28,6 +28,9 @@ Route::middleware('auth')->group(function () {
         ->whereNumber('attempt')->name('attempts.answers.store');
     Route::post('/attempts/{attempt}/sections/{section}/submit', [AttemptController::class, 'submit'])
         ->whereNumber(['attempt', 'section'])->name('attempts.sections.submit');
+    Route::get('/attempts', [AttemptController::class, 'index'])->name('attempts.index');
+    Route::get('/attempts/{attempt}/review', [AttemptController::class, 'review'])
+        ->whereNumber('attempt')->name('attempts.review');
     Route::get('/attempts/{attempt}', [AttemptController::class, 'show'])
         ->whereNumber('attempt')->name('attempts.show');
 

@@ -3,6 +3,7 @@
 namespace App\Http\Controllers\Attempt;
 
 use App\Http\Controllers\Controller;
+use App\Http\Requests\ReviewAttemptRequest;
 use App\Http\Requests\SaveAttemptAnswerRequest;
 use App\Http\Resources\QuestionResource;
 use App\Services\Contracts\AttemptServiceInterface;
@@ -37,6 +38,20 @@ class AttemptController extends Controller
         return $next === null
             ? to_route('attempts.show', $attempt)
             : to_route('attempts.sections.show', [$attempt, $next->section_id]);
+    }
+
+    public function index(Request $request): Response
+    {
+        return response()->view('attempts.index', ['attempts' => $this->attempts->history($request->user()->id)])
+            ->header('Cache-Control', 'no-store');
+    }
+
+    public function review(ReviewAttemptRequest $request, int $attempt): Response
+    {
+        $onlyWrong = $request->validated('filter', 'wrong') !== 'all';
+        $data = $this->attempts->review($request->user()->id, $attempt, $onlyWrong);
+
+        return response()->view('attempts.review', $data)->header('Cache-Control', 'no-store');
     }
 
     public function show(Request $request, int $attempt): Response

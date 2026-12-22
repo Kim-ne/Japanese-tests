@@ -12,6 +12,7 @@ use App\Models\QuestionOption;
 use App\Models\User;
 use App\Repositories\Contracts\AttemptRepositoryInterface;
 use Carbon\CarbonInterface;
+use Illuminate\Contracts\Pagination\LengthAwarePaginator;
 use Illuminate\Database\Eloquent\Collection;
 
 class AttemptRepository implements AttemptRepositoryInterface
@@ -55,7 +56,7 @@ class AttemptRepository implements AttemptRepositoryInterface
 
     public function active(ExamAttempt $attempt): ?AttemptSection
     {
-        return $attempt->attemptSections()->whereNull('submitted_at')->with('section')->first();
+        return $attempt->activeSection()->with('section')->first();
     }
 
     public function section(ExamAttempt $attempt, int $sectionId): AttemptSection
@@ -128,8 +129,40 @@ class AttemptRepository implements AttemptRepositoryInterface
         ]);
     }
 
+    public function history(int $userId): LengthAwarePaginator
+    {
+        return ExamAttempt::query()->where('user_id', $userId)
+            ->with(['exam.template.level', 'groupScores.scoreGroup', 'activeSection'])
+            ->latest('started_at')
+            ->latest('id')
+            ->paginate(15);
+    }
+
     public function result(ExamAttempt $attempt): ExamAttempt
     {
         return $attempt->load(['exam.template.level', 'groupScores.scoreGroup']);
+    }
+
+    public function reviewQuestions(ExamAttempt $attempt, bool $onlyWrong): Collection
+    {
+        return $attempt->exam->questions()
+            ->join('exam_parts', 'exam_parts.id', '=', 'questions.part_id')
+            ->join('exam_sections', 'exam_sections.id', '=', 'exam_parts.section_id')
+            ->when($onlyWrong, fn ($questions) => $questions->whereDoesntHave(
+                'answers',
+                fn ($answers) => $answers->where('attempt_id', $attempt->id)->where('is_correct', true),
+            ))
+            ->orderBy('exam_sections.sort_order')
+            ->orderBy('exam_parts.sort_order')
+            ->orderBy('questions.sort_order')
+            ->orderBy('questions.id')
+            ->select('questions.*')
+            ->with([
+                'part.section:id,name',
+                'passage:id,content',
+                'answers' => fn ($answers) => $answers->where('attempt_id', $attempt->id)->with('option:id,label,content'),
+                'options' => fn ($options) => $options->where('is_correct', true)->orderBy('label'),
+            ])
+            ->get();
     }
 }

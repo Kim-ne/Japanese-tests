@@ -8,6 +8,7 @@ use App\Models\Exam;
 use App\Models\ExamAttempt;
 use App\Models\ExamSection;
 use Carbon\CarbonInterface;
+use Illuminate\Contracts\Pagination\LengthAwarePaginator;
 use Illuminate\Database\Eloquent\Collection;
 
 interface AttemptRepositoryInterface
@@ -40,5 +41,9 @@ interface AttemptRepositoryInterface
 
     public function submit(ExamAttempt $attempt, bool $timedOut, CarbonInterface $now): void;
 
+    public function history(int $userId): LengthAwarePaginator;
+
     public function result(ExamAttempt $attempt): ExamAttempt;
+
+    public function reviewQuestions(ExamAttempt $attempt, bool $onlyWrong): Collection;
 }

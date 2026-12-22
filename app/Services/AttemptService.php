@@ -10,6 +10,7 @@ use App\Models\ExamAttempt;
 use App\Repositories\Contracts\AttemptRepositoryInterface;
 use App\Repositories\Contracts\ExamRepositoryInterface;
 use App\Services\Contracts\AttemptServiceInterface;
+use Illuminate\Contracts\Pagination\LengthAwarePaginator;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Validation\ValidationException;
 
@@ -106,11 +107,32 @@ class AttemptService implements AttemptServiceInterface
         }, attempts: 3);
     }
 
+    public function history(int $userId): LengthAwarePaginator
+    {
+        return $this->attempts->history($userId);
+    }
+
     public function result(int $userId, int $attemptId): ExamAttempt
+    {
+        return $this->attempts->result($this->submittedAttempt($userId, $attemptId));
+    }
+
+    public function review(int $userId, int $attemptId, bool $onlyWrong): array
+    {
+        $attempt = $this->submittedAttempt($userId, $attemptId);
+
+        return [
+            'attempt' => $attempt->load('exam'),
+            'questions' => $this->attempts->reviewQuestions($attempt, $onlyWrong),
+            'onlyWrong' => $onlyWrong,
+        ];
+    }
+
+    private function submittedAttempt(int $userId, int $attemptId): ExamAttempt
     {
         $attempt = $this->attempts->owned($userId, $attemptId);
         abort_if($attempt->status === ExamAttemptStatus::InProgress, 404);
 
-        return $this->attempts->result($attempt);
+        return $attempt;
     }
 }

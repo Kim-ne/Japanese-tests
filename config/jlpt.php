@@ -16,26 +16,33 @@ return [
     'total_score' => 180,
     'grace_seconds' => (int) env('JLPT_GRACE_SECONDS', 5),
 
-    'n5_sample' => [
-        'score_group_names' => [
-            'language_knowledge_reading' => 'Kiến thức ngôn ngữ và Đọc hiểu',
-            'listening' => 'Nghe hiểu',
+    'score_group_names' => [
+        'language_knowledge' => 'Kiến thức ngôn ngữ',
+        'reading' => 'Đọc hiểu',
+        'language_knowledge_reading' => 'Kiến thức ngôn ngữ và Đọc hiểu',
+        'listening' => 'Nghe hiểu',
+    ],
+    'section_names' => [
+        'language_knowledge_reading' => 'Từ vựng, Ngữ pháp và Đọc hiểu',
+        'vocabulary' => 'Từ vựng',
+        'grammar_reading' => 'Ngữ pháp và Đọc hiểu',
+        'listening' => 'Nghe hiểu',
+    ],
+    'section_score_groups' => [
+        'language_knowledge_reading' => ['language_knowledge', 'reading'],
+        'vocabulary' => ['language_knowledge', 'language_knowledge_reading'],
+        'grammar_reading' => ['language_knowledge', 'reading', 'language_knowledge_reading'],
+        'listening' => ['listening'],
+    ],
+
+    // Mondai của đề mẫu tự soạn. Đề nhập mới khai báo các mondai trong tệp.
+    'n5_sample_parts' => [
+        'vocabulary' => [
+            ['mondai_no' => 1, 'type' => 'vocabulary', 'instruction' => 'Chọn cách đọc hoặc từ phù hợp.'],
         ],
-        'sections' => [
-            'vocabulary' => [
-                'name' => 'Từ vựng',
-                'parts' => [
-                    ['mondai_no' => 1, 'type' => 'vocabulary', 'instruction' => 'Chọn cách đọc hoặc từ phù hợp.'],
-                ],
-            ],
-            'grammar_reading' => [
-                'name' => 'Ngữ pháp và Đọc hiểu',
-                'parts' => [
-                    ['mondai_no' => 1, 'type' => 'grammar', 'instruction' => 'Chọn từ thích hợp để điền vào chỗ trống.'],
-                    ['mondai_no' => 2, 'type' => 'reading', 'instruction' => 'Đọc đoạn văn và chọn câu trả lời.'],
-                ],
-            ],
-            'listening' => ['name' => 'Nghe hiểu', 'parts' => []],
+        'grammar_reading' => [
+            ['mondai_no' => 1, 'type' => 'grammar', 'instruction' => 'Chọn từ thích hợp để điền vào chỗ trống.'],
+            ['mondai_no' => 2, 'type' => 'reading', 'instruction' => 'Đọc đoạn văn và chọn câu trả lời.'],
         ],
     ],
 

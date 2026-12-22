@@ -12,7 +12,7 @@ class SampleN5ExamSeeder extends Seeder
 
     public function run(): void
     {
-        $template = ExamTemplate::query()->where('name', ExamTemplateSeeder::TEMPLATE_NAME)
+        $template = ExamTemplate::query()->where('name', 'JLPT N5')
             ->whereHas('level', fn ($levels) => $levels->where('code', 'N5'))->firstOrFail();
         $exam = $template->exams()->firstOrCreate(
             ['title' => self::TITLE],
@@ -23,8 +23,16 @@ class SampleN5ExamSeeder extends Seeder
             ],
         );
 
-        $parts = ExamPart::query()->whereHas('section', fn ($sections) => $sections->where('template_id', $template->id))
-            ->get()->keyBy('type');
+        $sections = $template->examSections()->with('examParts')->get()->keyBy('name');
+        $parts = collect(config('jlpt.n5_sample_parts'))->flatMap(function (array $parts, string $code) use ($sections) {
+            $section = $sections->get(config("jlpt.section_names.{$code}"));
+
+            return collect($parts)->mapWithKeys(fn (array $part) => [
+                $part['type'] => $section->examParts->first(fn (ExamPart $candidate) => $candidate->type === $part['type']
+                    && $candidate->mondai_no === $part['mondai_no']
+                    && $candidate->instruction === $part['instruction']),
+            ]);
+        });
         $passage = $exam->passages()->firstOrCreate(
             ['part_id' => $parts['reading']->id],
             ['content' => '土曜日に、エミさんは十時に図書館へ行きます。図書館で日本語の本を二冊借ります。そのあと、駅の近くで友だちと昼ごはんを食べます。午後二時に家へ帰ります。'],

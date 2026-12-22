@@ -14,6 +14,7 @@ use App\Repositories\Contracts\AttemptRepositoryInterface;
 use Carbon\CarbonInterface;
 use Illuminate\Contracts\Pagination\LengthAwarePaginator;
 use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Support\LazyCollection;
 
 class AttemptRepository implements AttemptRepositoryInterface
 {
@@ -57,6 +58,21 @@ class AttemptRepository implements AttemptRepositoryInterface
     public function active(ExamAttempt $attempt): ?AttemptSection
     {
         return $attempt->activeSection()->with('section')->first();
+    }
+
+    public function expiredSections(CarbonInterface $cutoff): LazyCollection
+    {
+        return AttemptSection::query()
+            ->select(['id', 'attempt_id'])
+            ->whereNull('submitted_at')
+            ->where('expires_at', '<', $cutoff)
+            ->whereHas('attempt', fn ($attempts) => $attempts->where('status', ExamAttemptStatus::InProgress))
+            ->lazyById();
+    }
+
+    public function lockAttempt(int $attemptId): ?ExamAttempt
+    {
+        return ExamAttempt::query()->lockForUpdate()->find($attemptId);
     }
 
     public function section(ExamAttempt $attempt, int $sectionId): AttemptSection

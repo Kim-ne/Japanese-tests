@@ -2,11 +2,12 @@ name: jp
 
 services:
   app:
+    image: ${COMPOSE_PROJECT_NAME:-jp}-app
     build:
       context: .
       dockerfile: docker/php/Dockerfile
       target: app
-    environment:
+    environment: &app-environment
       APP_NAME: JP
       APP_ENV: local
       APP_LOCALE: vi
@@ -24,6 +25,23 @@ services:
     depends_on:
       mysql:
         condition: service_healthy
+    healthcheck:
+      test: ["CMD", "php", "-r", "exit(@fsockopen('127.0.0.1', 9000) ? 0 : 1);"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+  scheduler:
+    image: ${COMPOSE_PROJECT_NAME:-jp}-app
+    pull_policy: never
+    command: ["php", "artisan", "schedule:work"]
+    environment: *app-environment
+    volumes:
+      - app-state:/var/lib/jp:ro
+    depends_on:
+      app:
+        condition: service_healthy
+    restart: unless-stopped
 
   nginx:
     build:

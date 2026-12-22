@@ -10,6 +10,7 @@ use App\Models\ExamSection;
 use Carbon\CarbonInterface;
 use Illuminate\Contracts\Pagination\LengthAwarePaginator;
 use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Support\LazyCollection;
 
 interface AttemptRepositoryInterface
 {
@@ -22,6 +23,10 @@ interface AttemptRepositoryInterface
     public function owned(int $userId, int $attemptId, bool $lock = false): ExamAttempt;
 
     public function active(ExamAttempt $attempt): ?AttemptSection;
+
+    public function expiredSections(CarbonInterface $cutoff): LazyCollection;
+
+    public function lockAttempt(int $attemptId): ?ExamAttempt;
 
     public function section(ExamAttempt $attempt, int $sectionId): AttemptSection;
 

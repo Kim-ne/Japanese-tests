@@ -17,7 +17,7 @@ Mở mục ôn tập tại <http://localhost:8080/levels>. Khách có thể đ�
 
 Ứng dụng sinh và lưu khóa Laravel trong volume khi khởi động lần đầu. Docker cũng lưu dữ liệu MySQL trong volume. Khi thay mã nguồn, chạy lại `docker compose up -d --build`.
 
-Đề mẫu N5 nằm trong mục [Thi thử](http://localhost:8080/exams). Đăng nhập để bắt đầu, chọn đáp án và nộp từng phần. Đề có Từ vựng và Ngữ pháp–Đọc hiểu. Đồng hồ tự nộp từ tab đang mở khi hết giờ. Tự đóng bài khi trình duyệt đã đóng thuộc Phase 5. Sau khi nộp, mở [lịch sử thi](http://localhost:8080/attempts) để xem điểm và đối chiếu câu sai hoặc bỏ trống.
+Đề mẫu N5 nằm trong mục [Thi thử](http://localhost:8080/exams). Đăng nhập để bắt đầu, chọn đáp án và nộp từng phần. Đề có Từ vựng và Ngữ pháp–Đọc hiểu. Đồng hồ tự nộp phần đang làm khi hết giờ. Khi đóng trình duyệt, dịch vụ `scheduler` trong Docker kiểm tra mỗi phút và tự nộp cả bài sau khi quá thời gian ân hạn. Giữ Docker chạy để việc này tiếp tục hoạt động. Sau khi nộp, mở [lịch sử thi](http://localhost:8080/attempts) để xem điểm và đối chiếu câu sai hoặc bỏ trống.
 
 ## Kiểm thử
 

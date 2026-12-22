@@ -5,6 +5,7 @@ namespace App\Services\Contracts;
 use App\Models\AttemptSection;
 use App\Models\ExamAttempt;
 use Illuminate\Contracts\Pagination\LengthAwarePaginator;
+use Illuminate\Support\LazyCollection;
 
 interface AttemptServiceInterface
 {
@@ -15,6 +16,10 @@ interface AttemptServiceInterface
     public function saveAnswer(int $userId, int $attemptId, int $questionId, int $optionId): void;
 
     public function submit(int $userId, int $attemptId, int $sectionId): ?AttemptSection;
+
+    public function expiredSections(): LazyCollection;
+
+    public function closeExpired(int $attemptId, int $attemptSectionId): bool;
 
     public function history(int $userId): LengthAwarePaginator;
 

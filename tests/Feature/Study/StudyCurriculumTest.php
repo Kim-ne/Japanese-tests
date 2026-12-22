@@ -4,7 +4,7 @@ use App\Models\Book;
 use App\Models\User;
 use Database\Seeders\StudyCurriculumSeeder;
 
-it('provides three public original study lessons with each skill for every JLPT level', function () {
+it('provides public study lessons with each skill for every JLPT level', function () {
     $this->seed();
     $this->seed(StudyCurriculumSeeder::class);
 
@@ -14,15 +14,40 @@ it('provides three public original study lessons with each skill for every JLPT 
             'lessons.grammarPoints.grammarExamples',
             'lessons.vocabularies',
             'lessons.kanjis.readings',
+            'lessons.kanjis.words',
         )->sole();
 
         expect($book->level->code)->toBe($level)
-            ->and($book->lessons)->toHaveCount(3);
+            ->and($book->lessons->pluck('number')->sort()->values()->all())->toBe(range(1, $level === 'N5' ? 15 : 3));
 
         foreach ($book->lessons as $lesson) {
-            expect($lesson->grammarPoints->first()->grammarExamples)->toHaveCount(2)
-                ->and($lesson->vocabularies)->toHaveCount(2)
-                ->and($lesson->kanjis->first()->on_readings)->not->toBeEmpty();
+            $expanded = $level === 'N5' && $lesson->number > 3;
+
+            expect($lesson->grammarPoints)->toHaveCount($expanded ? 2 : 1)
+                ->and($lesson->vocabularies)->toHaveCount($expanded ? 5 : 2)
+                ->and($lesson->kanjis)->toHaveCount($expanded ? 2 : 1);
+
+            foreach ($lesson->grammarPoints as $point) {
+                expect($point->grammarExamples)->toHaveCount(2);
+            }
+
+            foreach ($lesson->kanjis as $kanji) {
+                expect($kanji->on_readings)->not->toBeEmpty()
+                    ->and($kanji->words)->toHaveCount($expanded ? 2 : 1);
+
+                if ($expanded) {
+                    expect($kanji->kun_readings)->not->toBeEmpty();
+                }
+            }
+
+            if ($expanded) {
+                $this->get(route('study.lessons.show', $lesson))
+                    ->assertOk()
+                    ->assertSee($lesson->grammarPoints->first()->pattern)
+                    ->assertSee($lesson->vocabularies->first()->word)
+                    ->assertSee($lesson->kanjis->first()->han_viet)
+                    ->assertSee('Đăng nhập để lưu tiến độ');
+            }
         }
 
         $this->get(route('study.lessons.show', $book->lessons->first()))
@@ -45,6 +70,6 @@ it('keeps existing lesson progress and curated lesson IDs when seeded again', fu
     }
 
     $this->seed(StudyCurriculumSeeder::class);
-    $this->assertDatabaseCount('lessons', 18);
+    $this->assertDatabaseCount('lessons', 30);
     expect($user->lessonProgress()->pluck('lesson_id')->sort()->values()->all())->toBe([$original->id, $curated->id]);
 });

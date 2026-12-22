@@ -23,7 +23,7 @@ it('provides public study lessons with each skill for every JLPT level', functio
         foreach ($book->lessons as $lesson) {
             $expanded = $level === 'N5' && $lesson->number > 3;
 
-            expect($lesson->grammarPoints)->toHaveCount($expanded ? 2 : 1)
+            expect($lesson->grammarPoints)->not->toBeEmpty()
                 ->and($lesson->vocabularies)->toHaveCount($expanded ? 5 : 2)
                 ->and($lesson->kanjis)->toHaveCount($expanded ? 2 : 1);
 
@@ -58,6 +58,25 @@ it('provides public study lessons with each skill for every JLPT level', functio
     }
 });
 
+it('covers each of the 60 N5 source patterns on its assigned public lesson', function () {
+    $this->seed();
+    $this->seed(StudyCurriculumSeeder::class);
+    $lessons = Book::query()->where('code', 'study_n5')->sole()->lessons()->with('grammarPoints')->get()->keyBy('number');
+    $index = json_decode(file_get_contents(database_path('data/study/n5-grammar-index.json')), true, flags: JSON_THROW_ON_ERROR);
+
+    expect(array_keys($index))->toBe(range(1, 60));
+
+    foreach (collect($index)->groupBy('lesson') as $number => $entries) {
+        $lesson = $lessons->get($number);
+        $page = $this->get(route('study.lessons.show', $lesson))->assertOk();
+
+        foreach ($entries as $entry) {
+            expect($lesson->grammarPoints->whereStrict('pattern', $entry['pattern']))->toHaveCount(1);
+            $page->assertSee($entry['pattern']);
+        }
+    }
+});
+
 it('keeps existing lesson progress and curated lesson IDs when seeded again', function () {
     $this->seed();
     $this->seed(StudyCurriculumSeeder::class);
@@ -69,7 +88,19 @@ it('keeps existing lesson progress and curated lesson IDs when seeded again', fu
         $user->lessonProgress()->create(['lesson_id' => $lesson->id, 'completed_at' => now()]);
     }
 
+    $newPoint = $curated->grammarPoints()->where('pattern', 'N は + vị ngữ')->sole();
+    $newPoint->delete();
+    $existingPoint = $curated->grammarPoints()->where('pattern', 'N₁ は N₂ です')->sole();
+    $existingPoint->update(['note' => 'Ghi chú đã chỉnh sửa']);
+
     $this->seed(StudyCurriculumSeeder::class);
+    $restored = $curated->grammarPoints()->where('pattern', 'N は + vị ngữ')->sole();
+    $this->seed(StudyCurriculumSeeder::class);
+
+    expect($curated->grammarPoints()->where('pattern', 'N は + vị ngữ')->sole()->id)->toBe($restored->id)
+        ->and($restored->grammarExamples()->count())->toBe(2)
+        ->and($existingPoint->fresh()->note)->toBe('Ghi chú đã chỉnh sửa');
+
     $this->assertDatabaseCount('lessons', 30);
     expect($user->lessonProgress()->pluck('lesson_id')->sort()->values()->all())->toBe([$original->id, $curated->id]);
 });

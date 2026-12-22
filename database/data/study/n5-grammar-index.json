@@ -1,0 +1,242 @@
+{
+  "1": {
+    "lesson": 1,
+    "pattern": "N は + vị ngữ"
+  },
+  "2": {
+    "lesson": 11,
+    "pattern": "も chỉ sự bổ sung hoặc nhấn mạnh"
+  },
+  "3": {
+    "lesson": 5,
+    "pattern": "で chỉ nơi, phương tiện hoặc phạm vi"
+  },
+  "4": {
+    "lesson": 3,
+    "pattern": "Đích đến に／へ"
+  },
+  "5": {
+    "lesson": 3,
+    "pattern": "Mốc thời gian に"
+  },
+  "6": {
+    "lesson": 6,
+    "pattern": "N を + V"
+  },
+  "7": {
+    "lesson": 5,
+    "pattern": "Người と + V"
+  },
+  "8": {
+    "lesson": 11,
+    "pattern": "Người に／から khi cho và nhận"
+  },
+  "9": {
+    "lesson": 2,
+    "pattern": "N と N"
+  },
+  "10": {
+    "lesson": 8,
+    "pattern": "Câu 1 が、câu 2"
+  },
+  "11": {
+    "lesson": 4,
+    "pattern": "Nơi chốn から／まで"
+  },
+  "12": {
+    "lesson": 8,
+    "pattern": "あまり ～ない"
+  },
+  "13": {
+    "lesson": 8,
+    "pattern": "全然 ～ない"
+  },
+  "14": {
+    "lesson": 4,
+    "pattern": "なかなか ～ない"
+  },
+  "15": {
+    "lesson": 6,
+    "pattern": "V ませんか"
+  },
+  "16": {
+    "lesson": 9,
+    "pattern": "N が あります"
+  },
+  "17": {
+    "lesson": 9,
+    "pattern": "N が います"
+  },
+  "18": {
+    "lesson": 10,
+    "pattern": "N を số lượng + V"
+  },
+  "19": {
+    "lesson": 10,
+    "pattern": "Khoảng thời gian に ～回"
+  },
+  "20": {
+    "lesson": 6,
+    "pattern": "V ましょう"
+  },
+  "21": {
+    "lesson": 12,
+    "pattern": "V ましょうか"
+  },
+  "22": {
+    "lesson": 7,
+    "pattern": "N が 欲しいです"
+  },
+  "23": {
+    "lesson": 13,
+    "pattern": "V たいです"
+  },
+  "24": {
+    "lesson": 13,
+    "pattern": "V dạng bỏ ます + に行きます"
+  },
+  "25": {
+    "lesson": 12,
+    "pattern": "V てください"
+  },
+  "26": {
+    "lesson": 12,
+    "pattern": "V ないでください"
+  },
+  "27": {
+    "lesson": 12,
+    "pattern": "V てもいいです"
+  },
+  "28": {
+    "lesson": 12,
+    "pattern": "V てはいけません"
+  },
+  "29": {
+    "lesson": 12,
+    "pattern": "V なくてもいいです"
+  },
+  "30": {
+    "lesson": 12,
+    "pattern": "V なければなりません"
+  },
+  "31": {
+    "lesson": 12,
+    "pattern": "V ないといけない"
+  },
+  "32": {
+    "lesson": 12,
+    "pattern": "V なくちゃいけない"
+  },
+  "33": {
+    "lesson": 7,
+    "pattern": "N／V + だけ"
+  },
+  "34": {
+    "lesson": 6,
+    "pattern": "Mệnh đề から"
+  },
+  "35": {
+    "lesson": 11,
+    "pattern": "V のが + tính từ"
+  },
+  "36": {
+    "lesson": 14,
+    "pattern": "Mệnh đề のを + V"
+  },
+  "37": {
+    "lesson": 11,
+    "pattern": "Mệnh đề のは"
+  },
+  "38": {
+    "lesson": 14,
+    "pattern": "もう V ました"
+  },
+  "39": {
+    "lesson": 14,
+    "pattern": "まだ V ていません"
+  },
+  "40": {
+    "lesson": 15,
+    "pattern": "A は B より + tính từ"
+  },
+  "41": {
+    "lesson": 15,
+    "pattern": "A は B ほど ～ない"
+  },
+  "42": {
+    "lesson": 2,
+    "pattern": "N と同じ"
+  },
+  "43": {
+    "lesson": 15,
+    "pattern": "Nhóm の中で A がいちばん + tính từ"
+  },
+  "44": {
+    "lesson": 8,
+    "pattern": "～く／～に なります"
+  },
+  "45": {
+    "lesson": 15,
+    "pattern": "～ても、～ない"
+  },
+  "46": {
+    "lesson": 14,
+    "pattern": "V たり、V たりします"
+  },
+  "47": {
+    "lesson": 4,
+    "pattern": "V ています"
+  },
+  "48": {
+    "lesson": 13,
+    "pattern": "V ることがあります"
+  },
+  "49": {
+    "lesson": 13,
+    "pattern": "V ないことがあります"
+  },
+  "50": {
+    "lesson": 13,
+    "pattern": "V たことがあります"
+  },
+  "51": {
+    "lesson": 2,
+    "pattern": "N や N など"
+  },
+  "52": {
+    "lesson": 5,
+    "pattern": "Mệnh đề ので"
+  },
+  "53": {
+    "lesson": 4,
+    "pattern": "V る／N の + 前に"
+  },
+  "54": {
+    "lesson": 4,
+    "pattern": "V てから"
+  },
+  "55": {
+    "lesson": 14,
+    "pattern": "V た／N の + 後で"
+  },
+  "56": {
+    "lesson": 14,
+    "pattern": "～とき"
+  },
+  "57": {
+    "lesson": 15,
+    "pattern": "～でしょう？"
+  },
+  "58": {
+    "lesson": 15,
+    "pattern": "たぶん ～でしょう"
+  },
+  "59": {
+    "lesson": 8,
+    "pattern": "～と思います"
+  },
+  "60": {
+    "lesson": 1,
+    "pattern": "～と言います"
+  }
+}

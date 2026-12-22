@@ -21,13 +21,15 @@ class StudyCurriculumSeeder extends Seeder
                     ['code' => "study_{$code}"],
                     ['title' => "Ôn tập {$levelCode} theo chủ đề", 'skill' => BookSkill::Mixed, 'sort_order' => 0],
                 );
-                $existingNumbers = $book->lessons()->pluck('number')->all();
+                $existingLessons = $book->lessons()->get()->keyBy('number');
                 $lessons = File::json(database_path("data/study/{$code}.json"));
 
                 foreach ($lessons as $index => $lesson) {
                     $number = $index + 1;
-                    if (! in_array($number, $existingNumbers, true)) {
+                    if (! $existingLessons->has($number)) {
                         $importer->import([...$lesson, 'level' => $levelCode, 'book' => ['code' => $book->code], 'number' => $number]);
+                    } elseif ($levelCode === 'N5') {
+                        $importer->appendMissingGrammar($existingLessons->get($number), $lesson['grammar']);
                     }
                 }
             }

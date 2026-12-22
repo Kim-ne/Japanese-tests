@@ -5,6 +5,7 @@ namespace App\Services\Import;
 use App\Enums\BookSkill;
 use App\Enums\KanjiReadingType;
 use App\Models\Book;
+use App\Models\Lesson;
 use App\Models\Level;
 use Illuminate\Support\Arr;
 use Illuminate\Support\Facades\DB;
@@ -39,16 +40,7 @@ class LessonImporter
                 'number' => $data['number'], 'title' => $data['title'], 'sort_order' => $data['number'],
             ]);
 
-            foreach ($data['grammar'] ?? [] as $index => $point) {
-                $grammar = $lesson->grammarPoints()->create([
-                    ...Arr::except($point, 'examples'),
-                    'sort_order' => $index + 1,
-                ]);
-
-                foreach ($point['examples'] ?? [] as $exampleIndex => $example) {
-                    $grammar->grammarExamples()->create([...$example, 'sort_order' => $exampleIndex + 1]);
-                }
-            }
+            $this->insertGrammar($lesson, $data['grammar'] ?? [], 0);
 
             foreach ($data['vocabulary'] ?? [] as $index => $word) {
                 $lesson->vocabularies()->create([...$word, 'sort_order' => $index + 1]);
@@ -71,6 +63,34 @@ class LessonImporter
 
             return $lesson->id;
         }, attempts: 3);
+    }
+
+    public function appendMissingGrammar(Lesson $lesson, array $points): void
+    {
+        $rules = Arr::where($this->rules(), fn ($rule, $key) => $key === 'grammar' || str_starts_with($key, 'grammar.'));
+        $validated = Validator::make(['grammar' => $points], $rules)->validate();
+        $current = $lesson->grammarPoints()->get(['pattern', 'sort_order']);
+        $patterns = $current->pluck('pattern')->all();
+        $missing = array_values(array_filter(
+            $validated['grammar'],
+            fn (array $point) => ! in_array($point['pattern'], $patterns, true),
+        ));
+
+        $this->insertGrammar($lesson, $missing, (int) $current->max('sort_order'));
+    }
+
+    private function insertGrammar(Lesson $lesson, array $points, int $sortOrder): void
+    {
+        foreach ($points as $point) {
+            $grammar = $lesson->grammarPoints()->create([
+                ...Arr::except($point, 'examples'),
+                'sort_order' => ++$sortOrder,
+            ]);
+
+            foreach ($point['examples'] ?? [] as $index => $example) {
+                $grammar->grammarExamples()->create([...$example, 'sort_order' => $index + 1]);
+            }
+        }
     }
 
     private function findOrCreateBook(Level $level, array $data): Book

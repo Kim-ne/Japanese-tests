@@ -9,3 +9,5 @@
 | N1 | [Tổng hợp 99 mẫu ngữ pháp N1](https://drive.google.com/file/d/19ig4Gm52TaHnj8u36nW1PCDhzrszd1Mn/view) | Nền tảng của thành quả, điều kiện hành chính, hoạt động song song |
 
 N4 dùng nguồn thay thế vì [thư mục N4 trong kế hoạch](https://drive.google.com/drive/folders/1NYvAK33-8mNmLh7k0ErBPGko0s9eEU3G) trả về 404 tại thời điểm biên soạn. Ví dụ và lời giải tiếng Việt trong các bài đều được viết mới. Bộ ôn N5 có 15 bài theo chủ đề. Các cấp N4–N1 có ba bài mỗi cấp.
+
+Bộ ôn N5 đối chiếu đủ 60 mục của tài liệu tổng hợp ngữ pháp. [Bảng đối chiếu theo số mục](n5-grammar-index.json) ghi số bài và tên mẫu tương ứng. Một số mẫu được tách thành thẻ riêng theo cách dùng, chẳng hạn に chỉ thời điểm và に chỉ đích đến.

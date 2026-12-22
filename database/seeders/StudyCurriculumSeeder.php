@@ -34,5 +34,7 @@ class StudyCurriculumSeeder extends Seeder
                 }
             }
         }, attempts: 3);
+
+        $this->call(N5VocabularySeeder::class);
     }
 }

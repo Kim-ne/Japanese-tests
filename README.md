@@ -26,7 +26,7 @@ Khóa Laravel, dữ liệu MySQL và audio lưu trong các volume `app-state`, `
 
 Lệnh `jlpt:import` nhận bài học và đề thi từ CSV/JSON. Lệnh `jlpt:audio` lưu MP3, M4A hoặc WAV để dùng trong phần nghe. [Hướng dẫn và tệp nhập mẫu](examples/import/README.md).
 
-Bộ ôn N5 có 15 bài. Các cấp N4–N1 có ba bài mỗi cấp. Xem tài liệu đã đối chiếu và nguồn thay thế của N4 trong [bảng nguồn](database/data/study/SOURCES.md). Thời lượng và điểm thi trong `config/jlpt.php` vẫn dùng số liệu tạm theo Phụ lục A. Hai đoạn nghe mẫu tự soạn được thu bằng giọng Kyoko của macOS.
+Bộ ôn N5 theo chủ đề có 15 bài. Mục Từ vựng N5 có thêm 1.021 mục chia thành 25 bài theo bố cục Minna no Nihongo I. Các cấp N4–N1 có ba bài mỗi cấp. Xem tài liệu đã đối chiếu và nguồn thay thế của N4 trong [bảng nguồn](database/data/study/SOURCES.md). Thời lượng và điểm thi trong `config/jlpt.php` vẫn dùng số liệu tạm theo Phụ lục A. Hai đoạn nghe mẫu tự soạn được thu bằng giọng Kyoko của macOS.
 
 ## Kiểm tra dịch vụ và bảo mật
 

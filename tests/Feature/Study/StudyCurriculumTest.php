@@ -2,6 +2,7 @@
 
 use App\Models\Book;
 use App\Models\User;
+use Database\Seeders\N5VocabularySeeder;
 use Database\Seeders\StudyCurriculumSeeder;
 
 it('provides public study lessons with each skill for every JLPT level', function () {
@@ -101,6 +102,28 @@ it('keeps existing lesson progress and curated lesson IDs when seeded again', fu
         ->and($restored->grammarExamples()->count())->toBe(2)
         ->and($existingPoint->fresh()->note)->toBe('Ghi chú đã chỉnh sửa');
 
-    $this->assertDatabaseCount('lessons', 30);
+    $this->assertDatabaseCount('lessons', 55);
     expect($user->lessonProgress()->pluck('lesson_id')->sort()->values()->all())->toBe([$original->id, $curated->id]);
+});
+
+it('publishes and keeps all 1021 vocabulary entries in 25 Minna lessons when reseeded', function () {
+    $this->seed();
+    $this->seed(StudyCurriculumSeeder::class);
+    $book = Book::query()->where('code', N5VocabularySeeder::BOOK_CODE)->sole();
+    $lessons = $book->lessons()->with('vocabularies')->orderBy('number')->get();
+
+    expect($lessons->pluck('number')->all())->toBe(range(1, 25))
+        ->and($lessons->sum(fn ($lesson) => $lesson->vocabularies->count()))->toBe(1021);
+
+    foreach ($lessons as $lesson) {
+        $this->get(route('study.lessons.show', $lesson))
+            ->assertOk()
+            ->assertSee($lesson->vocabularies->first()->word)
+            ->assertSee($lesson->vocabularies->last()->word);
+    }
+
+    $before = $lessons->modelKeys();
+    $this->seed(StudyCurriculumSeeder::class);
+    expect($book->lessons()->orderBy('number')->pluck('id')->all())->toBe($before)
+        ->and($book->lessons()->withCount('vocabularies')->get()->sum('vocabularies_count'))->toBe(1021);
 });

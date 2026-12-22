@@ -1,0 +1,175 @@
+[
+  {
+    "title": "Thông báo khi bắt đầu một việc",
+    "grammar": [
+      {
+        "pattern": "〜に際して／〜にあたって",
+        "meaning_vi": "Nêu dịp hoặc bước chuyển quan trọng để dẫn vào yêu cầu, chuẩn bị hay lời nhắn.",
+        "connection": "Danh từ hoặc động từ thể từ điển + に際して／にあたって. Thường gặp trong thông báo trang trọng.",
+        "examples": [
+          {
+            "jp_text": "展示会の開催にあたって、来場者の動線を見直した。",
+            "reading": "てんじかいの かいさいに あたって、らいじょうしゃの どうせんを みなおした。",
+            "meaning_vi": "Khi chuẩn bị tổ chức triển lãm, chúng tôi xem lại luồng di chuyển của khách."
+          },
+          {
+            "jp_text": "施設を利用するに際して、緊急時の出口をご確認ください。",
+            "reading": "しせつを りようするに さいして、きんきゅうじの でぐちを ごかくにんください。",
+            "meaning_vi": "Khi sử dụng cơ sở, vui lòng xác nhận vị trí lối thoát khẩn cấp."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "開催",
+        "reading": "かいさい",
+        "meaning_vi": "tổ chức sự kiện",
+        "part_of_speech": "Danh từ"
+      },
+      {
+        "word": "見直す",
+        "reading": "みなおす",
+        "meaning_vi": "xem xét lại",
+        "part_of_speech": "Động từ"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "際",
+        "han_viet": "Tế",
+        "meaning_vi": "dịp, ranh giới",
+        "stroke_count": 14,
+        "on_readings": [
+          "サイ"
+        ],
+        "kun_readings": [
+          "きわ"
+        ],
+        "words": [
+          {
+            "word": "国際",
+            "reading": "こくさい",
+            "meaning_vi": "quốc tế"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Theo dõi một xu hướng",
+    "grammar": [
+      {
+        "pattern": "〜一方だ",
+        "meaning_vi": "Miêu tả việc tiếp tục thay đổi theo một hướng. Không dùng để nói hai mặt đối lập trong mẫu này.",
+        "connection": "Động từ chỉ sự thay đổi ở thể từ điển + 一方だ.",
+        "examples": [
+          {
+            "jp_text": "駅前の空き店舗は、この半年で増える一方だ。",
+            "reading": "えきまえの あきてんぽは、この はんとしで ふえる いっぽうだ。",
+            "meaning_vi": "Trong nửa năm qua, số cửa hàng bỏ trống trước ga cứ tăng lên."
+          },
+          {
+            "jp_text": "支援を始めてから、相談窓口を利用する人は増える一方だ。",
+            "reading": "しえんを はじめてから、そうだんまどぐちを りようする ひとは ふえる いっぽうだ。",
+            "meaning_vi": "Từ khi chương trình hỗ trợ bắt đầu, số người dùng quầy tư vấn liên tục tăng."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "空き店舗",
+        "reading": "あきてんぽ",
+        "meaning_vi": "mặt bằng cửa hàng bỏ trống",
+        "part_of_speech": "Danh từ"
+      },
+      {
+        "word": "窓口",
+        "reading": "まどぐち",
+        "meaning_vi": "quầy tiếp nhận, đầu mối",
+        "part_of_speech": "Danh từ"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "減",
+        "han_viet": "Giảm",
+        "meaning_vi": "bớt đi",
+        "stroke_count": 12,
+        "on_readings": [
+          "ゲン"
+        ],
+        "kun_readings": [
+          "へる",
+          "へらす"
+        ],
+        "words": [
+          {
+            "word": "削減",
+            "reading": "さくげん",
+            "meaning_vi": "cắt giảm"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Nhận ra sự thay đổi đang diễn ra",
+    "grammar": [
+      {
+        "pattern": "〜つつある",
+        "meaning_vi": "Diễn tả sự thay đổi đã bắt đầu và vẫn đang tiến triển. Hay gặp trong bản tin hoặc báo cáo.",
+        "connection": "Bỏ ます của động từ rồi thêm つつある.",
+        "examples": [
+          {
+            "jp_text": "古い商店街は、若い店主が増えて変わりつつある。",
+            "reading": "ふるい しょうてんがいは、わかい てんしゅが ふえて かわりつつある。",
+            "meaning_vi": "Khu phố mua sắm cũ đang dần đổi khác khi có thêm chủ cửa hàng trẻ."
+          },
+          {
+            "jp_text": "地域の図書館では、予約の手続きが簡単になりつつある。",
+            "reading": "ちいきの としょかんでは、よやくの てつづきが かんたんに なりつつある。",
+            "meaning_vi": "Ở thư viện địa phương, thủ tục đặt trước đang dần đơn giản hơn."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "店主",
+        "reading": "てんしゅ",
+        "meaning_vi": "chủ cửa hàng",
+        "part_of_speech": "Danh từ"
+      },
+      {
+        "word": "手続き",
+        "reading": "てつづき",
+        "meaning_vi": "thủ tục",
+        "part_of_speech": "Danh từ"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "移",
+        "han_viet": "Di",
+        "meaning_vi": "di chuyển, chuyển sang",
+        "stroke_count": 11,
+        "on_readings": [
+          "イ"
+        ],
+        "kun_readings": [
+          "うつる",
+          "うつす"
+        ],
+        "words": [
+          {
+            "word": "移行",
+            "reading": "いこう",
+            "meaning_vi": "chuyển sang giai đoạn khác"
+          }
+        ]
+      }
+    ]
+  }
+]

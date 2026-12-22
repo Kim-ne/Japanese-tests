@@ -1,0 +1,172 @@
+[
+  {
+    "title": "Nêu nền tảng của một thành quả",
+    "grammar": [
+      {
+        "pattern": "A あっての B",
+        "meaning_vi": "Nhấn mạnh rằng B tồn tại hoặc đạt được nhờ điều kiện thiết yếu A.",
+        "connection": "Danh từ A + あっての + danh từ B. Thường dùng khi nhấn mạnh sự đóng góp hoặc điều kiện tiên quyết.",
+        "examples": [
+          {
+            "jp_text": "地域の信頼あっての調査だから、途中経過も丁寧に説明した。",
+            "reading": "ちいきの しんらい あっての ちょうさだから、とちゅうけいかも ていねいに せつめいした。",
+            "meaning_vi": "Cuộc khảo sát có được nhờ sự tin tưởng của cộng đồng, nên chúng tôi giải thích kỹ cả tiến độ giữa kỳ."
+          },
+          {
+            "jp_text": "日々の記録あっての検証であり、数字だけを見ても全体像はつかめない。",
+            "reading": "ひびの きろく あっての けんしょうであり、すうじだけを みても ぜんたいぞうは つかめない。",
+            "meaning_vi": "Việc kiểm chứng dựa vào ghi chép hằng ngày. Chỉ xem con số thì khó nắm được toàn cảnh."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "検証",
+        "reading": "けんしょう",
+        "meaning_vi": "kiểm chứng",
+        "part_of_speech": "Danh từ"
+      },
+      {
+        "word": "全体像",
+        "reading": "ぜんたいぞう",
+        "meaning_vi": "bức tranh toàn cảnh",
+        "part_of_speech": "Danh từ"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "拠",
+        "han_viet": "Cứ",
+        "meaning_vi": "căn cứ, chỗ dựa",
+        "stroke_count": 8,
+        "on_readings": [
+          "キョ",
+          "コ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "根拠",
+            "reading": "こんきょ",
+            "meaning_vi": "căn cứ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Điều kiện trong văn bản hành chính",
+    "grammar": [
+      {
+        "pattern": "〜いかんで／〜のいかんを問わず",
+        "meaning_vi": "いかんで báo kết quả phụ thuộc vào một điều kiện. いかんを問わず nói rằng điều kiện đó không ảnh hưởng đến quy định.",
+        "connection": "Danh từ + いかんで. Danh từ + のいかんを問わず. Hai mẫu mang sắc thái văn viết trang trọng.",
+        "examples": [
+          {
+            "jp_text": "調査結果いかんで、来年度の方針を変更する。",
+            "reading": "ちょうさけっか いかんで、らいねんどの ほうしんを へんこうする。",
+            "meaning_vi": "Tùy kết quả khảo sát, chúng tôi sẽ điều chỉnh định hướng cho năm tới."
+          },
+          {
+            "jp_text": "応募の有無のいかんを問わず、説明会には参加できます。",
+            "reading": "おうぼの うむの いかんを とわず、せつめいかいには さんかできます。",
+            "meaning_vi": "Dù có nộp đơn hay không, bạn vẫn có thể dự buổi giới thiệu."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "有無",
+        "reading": "うむ",
+        "meaning_vi": "có hay không",
+        "part_of_speech": "Danh từ"
+      },
+      {
+        "word": "方針",
+        "reading": "ほうしん",
+        "meaning_vi": "định hướng, phương châm",
+        "part_of_speech": "Danh từ"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "針",
+        "han_viet": "Châm",
+        "meaning_vi": "kim, hướng chỉ dẫn",
+        "stroke_count": 10,
+        "on_readings": [
+          "シン"
+        ],
+        "kun_readings": [
+          "はり"
+        ],
+        "words": [
+          {
+            "word": "指針",
+            "reading": "ししん",
+            "meaning_vi": "chỉ dẫn định hướng"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Một vai trò song song với công việc chính",
+    "grammar": [
+      {
+        "pattern": "〜かたわら",
+        "meaning_vi": "Miêu tả một người duy trì hoạt động phụ trong khi vẫn làm công việc chính trong thời gian dài.",
+        "connection": "Danh từ + のかたわら hoặc động từ thể từ điển + かたわら.",
+        "examples": [
+          {
+            "jp_text": "彼女は資料館で働くかたわら、地域の古文書を調べている。",
+            "reading": "かのじょは しりょうかんで はたらく かたわら、ちいきの こもんじょを しらべている。",
+            "meaning_vi": "Ngoài công việc tại nhà lưu trữ, cô ấy còn nghiên cứu văn bản cổ của địa phương."
+          },
+          {
+            "jp_text": "診療のかたわら、子どもの健康をテーマに市民講座を続けてきた。",
+            "reading": "しんりょうの かたわら、こどもの けんこうを テーマに しみんこうざを つづけてきた。",
+            "meaning_vi": "Song song với việc khám chữa bệnh, người đó vẫn duy trì các buổi học cộng đồng về sức khỏe trẻ em."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "古文書",
+        "reading": "こもんじょ",
+        "meaning_vi": "tài liệu cổ",
+        "part_of_speech": "Danh từ"
+      },
+      {
+        "word": "診療",
+        "reading": "しんりょう",
+        "meaning_vi": "khám và điều trị",
+        "part_of_speech": "Danh từ"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "傍",
+        "han_viet": "Bàng",
+        "meaning_vi": "ở bên cạnh",
+        "stroke_count": 12,
+        "on_readings": [
+          "ボウ"
+        ],
+        "kun_readings": [
+          "かたわら"
+        ],
+        "words": [
+          {
+            "word": "傍聴",
+            "reading": "ぼうちょう",
+            "meaning_vi": "tham dự để nghe"
+          }
+        ]
+      }
+    ]
+  }
+]

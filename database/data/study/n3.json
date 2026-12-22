@@ -1,0 +1,173 @@
+[
+  {
+    "title": "Những lần quay lại",
+    "grammar": [
+      {
+        "pattern": "〜たびに",
+        "meaning_vi": "Diễn tả việc B thường lặp lại mỗi khi A xảy ra.",
+        "connection": "Động từ thể từ điển + たびに hoặc danh từ + のたびに.",
+        "examples": [
+          {
+            "jp_text": "古い駅を通るたびに、祖父と歩いた道を思い出す。",
+            "reading": "ふるい えきを とおる たびに、そふと あるいた みちを おもいだす。",
+            "meaning_vi": "Mỗi lần đi qua ga cũ, tôi lại nhớ con đường từng đi cùng ông."
+          },
+          {
+            "jp_text": "練習のたびに、分からなかった表現を一つ記録している。",
+            "reading": "れんしゅうの たびに、わからなかった ひょうげんを ひとつ きろくしている。",
+            "meaning_vi": "Mỗi buổi luyện tập tôi ghi lại một cách diễn đạt mà mình chưa hiểu."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "記録",
+        "reading": "きろく",
+        "meaning_vi": "bản ghi, việc ghi lại",
+        "part_of_speech": "Danh từ"
+      },
+      {
+        "word": "思い出す",
+        "reading": "おもいだす",
+        "meaning_vi": "nhớ lại",
+        "part_of_speech": "Động từ"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "録",
+        "han_viet": "Lục",
+        "meaning_vi": "ghi chép",
+        "stroke_count": 16,
+        "on_readings": [
+          "ロク"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "録音",
+            "reading": "ろくおん",
+            "meaning_vi": "thu âm"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Giải thích cách hệ thống hoạt động",
+    "grammar": [
+      {
+        "pattern": "〜ようになっている",
+        "meaning_vi": "Giải thích cơ chế hay quy tắc đã được thiết lập để một việc xảy ra.",
+        "connection": "Động từ thể từ điển hoặc thể ない + ようになっている.",
+        "examples": [
+          {
+            "jp_text": "この掲示板は、締め切り前日に注意が出るようになっている。",
+            "reading": "この けいじばんは、しめきり ぜんじつに ちゅういが でる ように なっている。",
+            "meaning_vi": "Bảng thông báo này được thiết lập để hiện nhắc nhở vào hôm trước hạn chót."
+          },
+          {
+            "jp_text": "利用カードがないと、資料を借りられないようになっています。",
+            "reading": "りようカードが ないと、しりょうを かりられない ように なっています。",
+            "meaning_vi": "Hệ thống quy định rằng không có thẻ thì không mượn được tài liệu."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "締め切り",
+        "reading": "しめきり",
+        "meaning_vi": "hạn chót",
+        "part_of_speech": "Danh từ"
+      },
+      {
+        "word": "掲示板",
+        "reading": "けいじばん",
+        "meaning_vi": "bảng thông báo",
+        "part_of_speech": "Danh từ"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "仕",
+        "han_viet": "Sĩ",
+        "meaning_vi": "làm việc, phục vụ",
+        "stroke_count": 5,
+        "on_readings": [
+          "シ",
+          "ジ"
+        ],
+        "kun_readings": [
+          "つかえる"
+        ],
+        "words": [
+          {
+            "word": "仕組み",
+            "reading": "しくみ",
+            "meaning_vi": "cơ chế"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "So sánh cách trình bày",
+    "grammar": [
+      {
+        "pattern": "〜ような／〜ように",
+        "meaning_vi": "Dùng hình ảnh quen thuộc để nói sự tương tự. ような bổ nghĩa danh từ, còn ように bổ nghĩa hành động.",
+        "connection": "Danh từ + のような／のように, hoặc mệnh đề thể thường + ような／ように.",
+        "examples": [
+          {
+            "jp_text": "説明書のような固い文章より、短い図のほうが伝わりやすい。",
+            "reading": "せつめいしょの ような かたい ぶんしょうより、みじかい ずの ほうが つたわりやすい。",
+            "meaning_vi": "Sơ đồ ngắn dễ truyền đạt hơn một đoạn văn cứng nhắc như sách hướng dẫn."
+          },
+          {
+            "jp_text": "友達に話すように、難しい言葉を言い換えてみた。",
+            "reading": "ともだちに はなす ように、むずかしい ことばを いいかえてみた。",
+            "meaning_vi": "Tôi thử diễn đạt lại các từ khó theo cách nói chuyện với bạn bè."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "言い換える",
+        "reading": "いいかえる",
+        "meaning_vi": "diễn đạt lại",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "文章",
+        "reading": "ぶんしょう",
+        "meaning_vi": "văn bản, đoạn văn",
+        "part_of_speech": "Danh từ"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "換",
+        "han_viet": "Hoán",
+        "meaning_vi": "đổi, thay",
+        "stroke_count": 12,
+        "on_readings": [
+          "カン"
+        ],
+        "kun_readings": [
+          "かえる",
+          "かわる"
+        ],
+        "words": [
+          {
+            "word": "交換",
+            "reading": "こうかん",
+            "meaning_vi": "trao đổi"
+          }
+        ]
+      }
+    ]
+  }
+]

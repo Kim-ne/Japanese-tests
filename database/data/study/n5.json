@@ -1,0 +1,173 @@
+[
+  {
+    "title": "Làm quen ở lớp",
+    "grammar": [
+      {
+        "pattern": "N₁ は N₂ です",
+        "meaning_vi": "Giới thiệu danh tính, nghề nghiệp hoặc vai trò của người đang nói đến.",
+        "connection": "Danh từ chỉ chủ đề + は + danh từ chỉ vai trò + です.",
+        "examples": [
+          {
+            "jp_text": "松井さんは大学の学生です。",
+            "reading": "まついさんは だいがくの がくせいです。",
+            "meaning_vi": "Bạn Matsui là sinh viên đại học."
+          },
+          {
+            "jp_text": "あの人は病院の医者です。",
+            "reading": "あのひとは びょういんの いしゃです。",
+            "meaning_vi": "Người kia là bác sĩ của bệnh viện."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "学生",
+        "reading": "がくせい",
+        "meaning_vi": "sinh viên",
+        "part_of_speech": "Danh từ"
+      },
+      {
+        "word": "医者",
+        "reading": "いしゃ",
+        "meaning_vi": "bác sĩ",
+        "part_of_speech": "Danh từ"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "学",
+        "han_viet": "Học",
+        "meaning_vi": "học tập",
+        "stroke_count": 8,
+        "on_readings": [
+          "ガク"
+        ],
+        "kun_readings": [
+          "まなぶ"
+        ],
+        "words": [
+          {
+            "word": "学校",
+            "reading": "がっこう",
+            "meaning_vi": "trường học"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Đồ dùng ở bàn học",
+    "grammar": [
+      {
+        "pattern": "この／その／あの + N",
+        "meaning_vi": "Chỉ một vật cụ thể theo vị trí của vật so với người nói và người nghe.",
+        "connection": "Đặt この, その hoặc あの ngay trước danh từ.",
+        "examples": [
+          {
+            "jp_text": "このノートは妹のです。",
+            "reading": "このノートは いもうとのです。",
+            "meaning_vi": "Cuốn vở này là của em gái tôi."
+          },
+          {
+            "jp_text": "あの辞書は先生のですか。",
+            "reading": "あのじしょは せんせいのですか。",
+            "meaning_vi": "Cuốn từ điển kia có phải của thầy/cô không?"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "辞書",
+        "reading": "じしょ",
+        "meaning_vi": "từ điển",
+        "part_of_speech": "Danh từ"
+      },
+      {
+        "word": "ノート",
+        "reading": "ノート",
+        "meaning_vi": "vở ghi",
+        "part_of_speech": "Danh từ"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "書",
+        "han_viet": "Thư",
+        "meaning_vi": "viết, sách",
+        "stroke_count": 10,
+        "on_readings": [
+          "ショ"
+        ],
+        "kun_readings": [
+          "かく"
+        ],
+        "words": [
+          {
+            "word": "書く",
+            "reading": "かく",
+            "meaning_vi": "viết"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Giờ giấc và đường đi",
+    "grammar": [
+      {
+        "pattern": "Thời điểm に／Nơi đến へ",
+        "meaning_vi": "に đánh dấu giờ cụ thể, còn へ chỉ hướng di chuyển.",
+        "connection": "Thời điểm + に, nơi đến + へ, sau đó dùng động từ di chuyển.",
+        "examples": [
+          {
+            "jp_text": "土曜日の八時に駅へ行きます。",
+            "reading": "どようびの はちじに えきへ いきます。",
+            "meaning_vi": "Tôi sẽ đến ga lúc 8 giờ thứ Bảy."
+          },
+          {
+            "jp_text": "父は六時に家へ帰ります。",
+            "reading": "ちちは ろくじに いえへ かえります。",
+            "meaning_vi": "Bố tôi về nhà lúc 6 giờ."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "駅",
+        "reading": "えき",
+        "meaning_vi": "ga",
+        "part_of_speech": "Danh từ"
+      },
+      {
+        "word": "帰る",
+        "reading": "かえる",
+        "meaning_vi": "trở về",
+        "part_of_speech": "Động từ"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "時",
+        "han_viet": "Thời",
+        "meaning_vi": "giờ, lúc",
+        "stroke_count": 10,
+        "on_readings": [
+          "ジ"
+        ],
+        "kun_readings": [
+          "とき"
+        ],
+        "words": [
+          {
+            "word": "時間",
+            "reading": "じかん",
+            "meaning_vi": "thời gian"
+          }
+        ]
+      }
+    ]
+  }
+]

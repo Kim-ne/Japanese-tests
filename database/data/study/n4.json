@@ -1,0 +1,175 @@
+[
+  {
+    "title": "Nhìn trời và dự đoán",
+    "grammar": [
+      {
+        "pattern": "〜そうです (vẻ bề ngoài)",
+        "meaning_vi": "Nêu điều có vẻ sắp xảy ra dựa vào dấu hiệu đang thấy.",
+        "connection": "Bỏ ます của động từ rồi thêm そうです. Ví dụ với 降ります, dùng 降りそうです.",
+        "examples": [
+          {
+            "jp_text": "雲が多くて、雨が降りそうです。",
+            "reading": "くもが おおくて、あめが ふりそうです。",
+            "meaning_vi": "Nhiều mây quá, trời có vẻ sắp mưa."
+          },
+          {
+            "jp_text": "明日は晴れそうです。",
+            "reading": "あしたは はれそうです。",
+            "meaning_vi": "Ngày mai có vẻ trời sẽ nắng."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "晴れる",
+        "reading": "はれる",
+        "meaning_vi": "trời quang",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "雲",
+        "reading": "くも",
+        "meaning_vi": "mây",
+        "part_of_speech": "Danh từ"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "晴",
+        "han_viet": "Tình",
+        "meaning_vi": "trời quang",
+        "stroke_count": 12,
+        "on_readings": [
+          "セイ"
+        ],
+        "kun_readings": [
+          "はれる",
+          "はらす"
+        ],
+        "words": [
+          {
+            "word": "快晴",
+            "reading": "かいせい",
+            "meaning_vi": "trời rất quang"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Chuẩn bị cho ngày tuyết",
+    "grammar": [
+      {
+        "pattern": "〜ておく",
+        "meaning_vi": "Làm trước một việc để thuận tiện cho tình huống về sau.",
+        "connection": "Động từ thể て + おく. Khi nói lịch sự, dùng ておきます.",
+        "examples": [
+          {
+            "jp_text": "雪の日に備えて、長靴を出しておきます。",
+            "reading": "ゆきの ひに そなえて、ながぐつを だしておきます。",
+            "meaning_vi": "Tôi lấy sẵn ủng để chuẩn bị cho ngày có tuyết."
+          },
+          {
+            "jp_text": "夜になる前に、外の水道を閉めておきました。",
+            "reading": "よるに なる まえに、そとの すいどうを しめておきました。",
+            "meaning_vi": "Tôi đã khóa sẵn vòi nước ngoài trời trước khi tối."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "長靴",
+        "reading": "ながぐつ",
+        "meaning_vi": "ủng",
+        "part_of_speech": "Danh từ"
+      },
+      {
+        "word": "備える",
+        "reading": "そなえる",
+        "meaning_vi": "chuẩn bị đề phòng",
+        "part_of_speech": "Động từ"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "雪",
+        "han_viet": "Tuyết",
+        "meaning_vi": "tuyết",
+        "stroke_count": 11,
+        "on_readings": [
+          "セツ"
+        ],
+        "kun_readings": [
+          "ゆき"
+        ],
+        "words": [
+          {
+            "word": "大雪",
+            "reading": "おおゆき",
+            "meaning_vi": "tuyết lớn"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Đổi kế hoạch theo thời tiết",
+    "grammar": [
+      {
+        "pattern": "〜たら",
+        "meaning_vi": "Đặt điều kiện để quyết định việc sẽ làm sau đó.",
+        "connection": "Động từ thể た + ら, tiếp theo là hành động hoặc dự định.",
+        "examples": [
+          {
+            "jp_text": "雨がやんだら、公園で星を見ましょう。",
+            "reading": "あめが やんだら、こうえんで ほしを みましょう。",
+            "meaning_vi": "Nếu mưa tạnh thì cùng ngắm sao ở công viên nhé."
+          },
+          {
+            "jp_text": "明日晴れたら、お弁当を持って出かけます。",
+            "reading": "あした はれたら、おべんとうを もって でかけます。",
+            "meaning_vi": "Nếu mai nắng, tôi sẽ mang cơm hộp ra ngoài."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "星",
+        "reading": "ほし",
+        "meaning_vi": "ngôi sao",
+        "part_of_speech": "Danh từ"
+      },
+      {
+        "word": "やむ",
+        "reading": "やむ",
+        "meaning_vi": "tạnh, ngừng",
+        "part_of_speech": "Động từ"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "星",
+        "han_viet": "Tinh",
+        "meaning_vi": "ngôi sao",
+        "stroke_count": 9,
+        "on_readings": [
+          "セイ",
+          "ショウ"
+        ],
+        "kun_readings": [
+          "ほし"
+        ],
+        "words": [
+          {
+            "word": "流れ星",
+            "reading": "ながれぼし",
+            "meaning_vi": "sao băng"
+          }
+        ]
+      }
+    ]
+  }
+]

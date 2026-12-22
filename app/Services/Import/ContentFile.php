@@ -73,7 +73,7 @@ class ContentFile
             'exam' => ['level', 'title', 'description'],
             'question' => [
                 'section', 'score_group', 'mondai_no', 'type', 'instruction', 'content', 'explanation',
-                'passage', 'points', 'option_1', 'option_2', 'option_3', 'option_4', 'correct_option',
+                'passage', 'audio_path', 'passage_audio_path', 'points', 'option_1', 'option_2', 'option_3', 'option_4', 'correct_option',
             ],
         ];
 

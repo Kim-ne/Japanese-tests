@@ -18,7 +18,9 @@ COPY --from=composer:2 /usr/bin/composer /usr/local/bin/composer
 WORKDIR /var/www/html
 COPY . .
 RUN COMPOSER_ALLOW_SUPERUSER=1 composer install --no-dev --no-interaction --prefer-dist --optimize-autoloader \
+    && mkdir -p storage/app/exam-audio \
     && chown -R www-data:www-data storage bootstrap/cache \
+    && chmod 2770 storage/app/exam-audio \
     && mkdir -p /var/lib/jp \
     && ln -s /var/lib/jp/app.env .env
 COPY --from=assets /build/public/build ./public/build

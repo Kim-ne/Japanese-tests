@@ -22,6 +22,7 @@ services:
       JLPT_GRACE_SECONDS: ${JLPT_GRACE_SECONDS:-5}
     volumes:
       - app-state:/var/lib/jp
+      - exam-audio:/var/www/html/storage/app/exam-audio
     depends_on:
       mysql:
         condition: service_healthy
@@ -82,3 +83,4 @@ services:
 volumes:
   app-state:
   mysql-data:
+  exam-audio:

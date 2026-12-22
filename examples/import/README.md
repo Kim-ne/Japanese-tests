@@ -28,4 +28,12 @@ Lệnh trả về mã bản ghi để mở `/lessons/{id}` hoặc `/exams/{id}`.
 - JSON dùng `parts`, mỗi mondai chứa danh sách `questions`. CSV dùng một dòng `exam`, rồi một dòng `question` cho mỗi câu. Các câu chung mondai dùng cùng `section`, `score_group`, `mondai_no`, `type` và `instruction`.
 - Mỗi câu có 2 đến 4 lựa chọn. `correct_option` là số thứ tự của **một** đáp án đúng, tính từ 1. Có thể khai báo `explanation`, `points` (mặc định 1) và `passage` (đoạn văn dùng chung nếu lặp lại nguyên văn trong cùng mondai).
 - N4–N5 dùng `vocabulary` và `grammar_reading`, cả hai thuộc nhóm `language_knowledge_reading`. N3 dùng `vocabulary` cho `language_knowledge`, và `grammar_reading` cho `language_knowledge` hoặc `reading`. N1–N2 dùng khối giờ `language_knowledge_reading`, với nhóm điểm `language_knowledge` hoặc `reading`.
-- Thời lượng và ngưỡng điểm lấy từ `config/jlpt.php`, theo số liệu tạm đã dùng trong dự án. Mỗi tệp khai báo mondai và số câu của đề đó. Nhập phần nghe thuộc Phase 7.
+- Thời lượng và ngưỡng điểm lấy từ `config/jlpt.php`, theo số liệu tạm đã dùng trong dự án. Mỗi tệp khai báo mondai và số câu của đề đó. Phần nghe dùng khối giờ và nhóm điểm `listening`.
+
+## Gắn âm thanh cho phần nghe
+
+```sh
+docker compose exec -T app php artisan jlpt:audio - --format=m4a < examples/listening/station.m4a
+```
+
+Lệnh in một mã tệp. Gán mã đó vào `audio_path` để phát cho một câu hoặc `passage_audio_path` để dùng chung cho nhiều câu trong cùng mondai. Hai trường này có cùng tên trong JSON và CSV. Mỗi câu nghe cần ít nhất một trong hai trường. Chọn MP3, M4A hoặc WAV có kích thước tối đa 16 MB. Đoạn audio chỉ được phát trong phần thi nghe đang mở của người làm bài.

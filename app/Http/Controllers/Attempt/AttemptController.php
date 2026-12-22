@@ -7,9 +7,11 @@ use App\Http\Requests\ReviewAttemptRequest;
 use App\Http\Requests\SaveAttemptAnswerRequest;
 use App\Http\Resources\QuestionResource;
 use App\Services\Contracts\AttemptServiceInterface;
+use App\Services\ExamAudioStorage;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Http\Response;
+use Symfony\Component\HttpFoundation\BinaryFileResponse;
 
 class AttemptController extends Controller
 {
@@ -22,6 +24,17 @@ class AttemptController extends Controller
             ->groupBy('part.id');
 
         return response()->view('attempts.section', $data)->header('Cache-Control', 'no-store');
+    }
+
+    public function audio(Request $request, ExamAudioStorage $audio, int $attempt, int $section, string $source, int $item): BinaryFileResponse
+    {
+        $name = $this->attempts->audioPath($request->user()->id, $attempt, $section, $source, $item);
+
+        return response()->file($audio->path($name), [
+            'Content-Type' => $audio->mimeType($name),
+            'Cache-Control' => 'no-store',
+            'X-Content-Type-Options' => 'nosniff',
+        ])->setPrivate();
     }
 
     public function saveAnswer(SaveAttemptAnswerRequest $request, int $attempt): Response

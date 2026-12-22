@@ -17,7 +17,12 @@ class QuestionResource extends JsonResource
                 'number' => $this->part->mondai_no,
                 'instruction' => $this->part->instruction,
             ],
-            'passage' => $this->passage ? ['id' => $this->passage->id, 'content' => $this->passage->content] : null,
+            'has_audio' => filled($this->audio_path),
+            'passage' => $this->passage ? [
+                'id' => $this->passage->id,
+                'content' => $this->passage->content,
+                'has_audio' => filled($this->passage->audio_path),
+            ] : null,
             'options' => $this->options->map(fn ($option) => [
                 'id' => $option->id,
                 'label' => $option->label,

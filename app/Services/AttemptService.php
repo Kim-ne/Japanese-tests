@@ -45,9 +45,7 @@ class AttemptService implements AttemptServiceInterface
 
     public function section(int $userId, int $attemptId, int $sectionId): array
     {
-        $attempt = $this->attempts->owned($userId, $attemptId);
-        $section = $this->attempts->section($attempt, $sectionId);
-        abort_unless($attempt->status === ExamAttemptStatus::InProgress && $section->submitted_at === null, 404);
+        [$attempt, $section] = $this->openSection($userId, $attemptId, $sectionId);
 
         $now = now();
         $expired = $now->gte($section->expires_at);
@@ -59,6 +57,14 @@ class AttemptService implements AttemptServiceInterface
             'selectedOptions' => $expired ? [] : $this->attempts->selectedOptions($attempt),
             'serverNow' => $now,
         ];
+    }
+
+    public function audioPath(int $userId, int $attemptId, int $sectionId, string $source, int $itemId): string
+    {
+        [$attempt, $section] = $this->openSection($userId, $attemptId, $sectionId);
+        abort_unless($section->section->has_audio && now()->lt($section->expires_at), 404);
+
+        return $this->attempts->audioPath($attempt, $section, $source, $itemId) ?? abort(404);
     }
 
     public function saveAnswer(int $userId, int $attemptId, int $questionId, int $optionId): void
@@ -154,6 +160,15 @@ class AttemptService implements AttemptServiceInterface
             'questions' => $this->attempts->reviewQuestions($attempt, $onlyWrong),
             'onlyWrong' => $onlyWrong,
         ];
+    }
+
+    private function openSection(int $userId, int $attemptId, int $sectionId): array
+    {
+        $attempt = $this->attempts->owned($userId, $attemptId);
+        $section = $this->attempts->section($attempt, $sectionId);
+        abort_unless($attempt->status === ExamAttemptStatus::InProgress && $section->submitted_at === null, 404);
+
+        return [$attempt, $section];
     }
 
     private function expirationCutoff(CarbonInterface $now): CarbonInterface

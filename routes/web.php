@@ -24,6 +24,8 @@ Route::middleware('auth')->group(function () {
         ->whereNumber('exam')->name('exams.start');
     Route::get('/attempts/{attempt}/sections/{section}', [AttemptController::class, 'section'])
         ->whereNumber(['attempt', 'section'])->name('attempts.sections.show');
+    Route::get('/attempts/{attempt}/sections/{section}/audio/{source}/{item}', [AttemptController::class, 'audio'])
+        ->whereNumber(['attempt', 'section', 'item'])->whereIn('source', ['question', 'passage'])->name('attempts.sections.audio');
     Route::post('/attempts/{attempt}/answers', [AttemptController::class, 'saveAnswer'])
         ->whereNumber('attempt')->name('attempts.answers.store');
     Route::post('/attempts/{attempt}/sections/{section}/submit', [AttemptController::class, 'submit'])

@@ -21,18 +21,30 @@
             </div>
         </div>
 
+        @if ($attemptSection->section->has_audio)
+            <p class="text-body-secondary">Bạn có thể phát lại hoặc tua đoạn nghe. Đồng hồ vẫn chạy khi tạm dừng.</p>
+        @endif
+
         @foreach ($questions as $part)
             <section class="mb-4">
                 <h2 class="h5 mb-3">Mondai {{ $part->first()['part']['number'] }}. {{ $part->first()['part']['instruction'] }}</h2>
 
                 @foreach ($part->groupBy(fn ($question) => $question['passage']['id'] ?? 0) as $passageQuestions)
                     @if ($passage = $passageQuestions->first()['passage'])
-                        <p lang="ja" class="alert alert-secondary">{{ $passage['content'] }}</p>
+                        @if ($passage['content'])
+                            <p lang="ja" class="alert alert-secondary">{{ $passage['content'] }}</p>
+                        @endif
+                        @if ($attemptSection->section->has_audio && $passage['has_audio'])
+                            <x-attempts.audio :url="route('attempts.sections.audio', [$attempt, $attemptSection->section_id, 'passage', $passage['id']])" label="Audio dùng chung cho nhóm câu" />
+                        @endif
                     @endif
 
                     @foreach ($passageQuestions as $question)
                         <fieldset class="card card-body mb-3" disabled x-bind:disabled="expired || submitting">
                             <legend class="h6 mb-2" lang="ja">{{ $question['content'] }}</legend>
+                            @if ($attemptSection->section->has_audio && $question['has_audio'])
+                                <x-attempts.audio :url="route('attempts.sections.audio', [$attempt, $attemptSection->section_id, 'question', $question['id']])" label="Audio của câu hỏi" />
+                            @endif
                             @foreach ($question['options'] as $option)
                                 <label class="form-check mb-1" lang="ja">
                                     <input class="form-check-input" type="radio" name="question-{{ $question['id'] }}" value="{{ $option['id'] }}"

@@ -38,6 +38,12 @@ export default function examAttempt(expiresAt, serverNow, graceSeconds, answersU
             return [minutes, this.seconds % 60].map(value => String(value).padStart(2, '0')).join(':');
         },
 
+        pauseOtherAudio(activeAudio) {
+            for (const audio of this.$root.querySelectorAll('audio')) {
+                if (audio !== activeAudio && !audio.paused) audio.pause();
+            }
+        },
+
         async choose(questionId, optionId) {
             if (this.expired || this.submitting) return;
 

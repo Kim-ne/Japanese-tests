@@ -111,9 +111,23 @@ class AttemptRepository implements AttemptRepositoryInterface
             ->with([
                 'options' => fn ($options) => $options->select('id', 'question_id', 'label', 'content')->orderBy('label'),
                 'part:id,mondai_no,instruction',
-                'passage:id,content',
+                'passage:id,content,audio_path',
             ])
             ->get();
+    }
+
+    public function audioPath(ExamAttempt $attempt, AttemptSection $section, string $source, int $itemId): ?string
+    {
+        $exam = $attempt->exam;
+        $media = $source === 'question' ? $exam->questions() : $exam->passages();
+
+        $media->whereKey($itemId)->whereHas('part', fn ($parts) => $parts->where('section_id', $section->section_id));
+
+        if ($source === 'passage') {
+            $media->whereHas('questions', fn ($questions) => $questions->where('exam_id', $attempt->exam_id));
+        }
+
+        return $media->value('audio_path');
     }
 
     public function selectedOptions(ExamAttempt $attempt): array

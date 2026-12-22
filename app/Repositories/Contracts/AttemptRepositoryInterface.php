@@ -38,6 +38,8 @@ interface AttemptRepositoryInterface
 
     public function questions(ExamAttempt $attempt, AttemptSection $section): Collection;
 
+    public function audioPath(ExamAttempt $attempt, AttemptSection $section, string $source, int $itemId): ?string;
+
     public function selectedOptions(ExamAttempt $attempt): array;
 
     public function optionIsAvailable(ExamAttempt $attempt, AttemptSection $section, int $questionId, int $optionId): bool;

@@ -5,6 +5,7 @@ namespace App\Services\Import;
 use App\Models\Exam;
 use App\Models\ExamPart;
 use App\Models\Level;
+use App\Services\ExamAudioStorage;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Validator;
 use Illuminate\Validation\Rule;
@@ -13,6 +14,8 @@ use Illuminate\Validation\ValidationException;
 class ExamImporter
 {
     private const TEXT = 'string|max:16000';
+
+    public function __construct(private ExamAudioStorage $audio) {}
 
     public function import(array $data, bool $publish): int
     {
@@ -63,13 +66,18 @@ class ExamImporter
     private function importQuestions(Exam $exam, ExamPart $part, array $questions): void
     {
         foreach ($questions as $index => $input) {
-            $passage = filled($input['passage'] ?? null)
-                ? $exam->passages()->firstOrCreate(['part_id' => $part->id, 'content' => $input['passage']])
+            $passageText = $input['passage'] ?? null;
+            $passageAudio = $input['passage_audio_path'] ?? null;
+            $passage = filled($passageText) || filled($passageAudio)
+                ? $exam->passages()->firstOrCreate([
+                    'part_id' => $part->id, 'content' => $passageText, 'audio_path' => $passageAudio,
+                ])
                 : null;
             $question = $exam->questions()->create([
                 'part_id' => $part->id,
                 'passage_id' => $passage?->id,
                 'content' => $input['content'],
+                'audio_path' => $input['audio_path'] ?? null,
                 'explanation' => $input['explanation'] ?? null,
                 'points' => $input['points'] ?? 1,
                 'sort_order' => $index + 1,
@@ -94,8 +102,8 @@ class ExamImporter
         foreach ($data['parts'] as $index => $part) {
             $section = $part['section'];
             $sectionConfig = $structure['sections'][$section] ?? null;
-            if ($sectionConfig === null || $sectionConfig['has_audio']) {
-                throw ValidationException::withMessages(["parts.{$index}.section" => 'Khối giờ không thuộc cấp này hoặc là phần nghe đang để Phase 7.']);
+            if ($sectionConfig === null) {
+                throw ValidationException::withMessages(["parts.{$index}.section" => 'Khối giờ không thuộc cấp này.']);
             }
 
             $group = $part['score_group'];
@@ -110,11 +118,31 @@ class ExamImporter
             $parts[$key] = true;
 
             foreach ($part['questions'] as $questionIndex => $question) {
+                $this->validateAudio($question, $sectionConfig['has_audio'], "parts.{$index}.questions.{$questionIndex}");
+
                 if ((int) $question['correct_option'] > count($question['options'])) {
                     throw ValidationException::withMessages([
                         "parts.{$index}.questions.{$questionIndex}.correct_option" => 'Chỉ chọn một đáp án đúng và số đáp án phải tồn tại.',
                     ]);
                 }
+            }
+        }
+    }
+
+    private function validateAudio(array $question, bool $listening, string $field): void
+    {
+        $audioFields = array_filter([
+            'audio_path' => $question['audio_path'] ?? null,
+            'passage_audio_path' => $question['passage_audio_path'] ?? null,
+        ], fn ($path) => filled($path));
+
+        if ($listening && $audioFields === []) {
+            throw ValidationException::withMessages(["{$field}.audio_path" => 'Câu nghe cần audio riêng hoặc audio dùng chung.']);
+        }
+
+        foreach ($audioFields as $key => $path) {
+            if (! $listening || ! $this->audio->exists($path)) {
+                throw ValidationException::withMessages(["{$field}.{$key}" => 'Chỉ dùng mã audio đã tải lên cho câu thuộc phần nghe.']);
             }
         }
     }
@@ -133,10 +161,12 @@ class ExamImporter
             'parts.*.type' => 'required|alpha_dash:ascii|max:255',
             'parts.*.instruction' => 'required|'.self::TEXT,
             'parts.*.questions' => 'required|list|min:1|max:65535',
-            'parts.*.questions.*' => 'required|array:content,explanation,passage,points,options,correct_option',
+            'parts.*.questions.*' => 'required|array:content,explanation,passage,audio_path,passage_audio_path,points,options,correct_option',
             'parts.*.questions.*.content' => 'required|'.self::TEXT,
             'parts.*.questions.*.explanation' => 'nullable|'.self::TEXT,
             'parts.*.questions.*.passage' => 'nullable|'.self::TEXT,
+            'parts.*.questions.*.audio_path' => 'nullable|string|max:68',
+            'parts.*.questions.*.passage_audio_path' => 'nullable|string|max:68',
             'parts.*.questions.*.points' => 'nullable|integer|between:1,255',
             'parts.*.questions.*.options' => 'required|list|between:2,4',
             'parts.*.questions.*.options.*' => 'required|'.self::TEXT,

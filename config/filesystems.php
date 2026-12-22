@@ -38,6 +38,14 @@ return [
             'report' => false,
         ],
 
+        'exam_audio' => [
+            'driver' => 'local',
+            'root' => storage_path('app/exam-audio'),
+            'visibility' => 'private',
+            'permissions' => ['file' => ['private' => 0640]],
+            'throw' => true,
+        ],
+
         'public' => [
             'driver' => 'local',
             'root' => storage_path('app/public'),

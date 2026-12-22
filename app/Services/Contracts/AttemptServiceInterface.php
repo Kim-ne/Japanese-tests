@@ -13,6 +13,8 @@ interface AttemptServiceInterface
 
     public function section(int $userId, int $attemptId, int $sectionId): array;
 
+    public function audioPath(int $userId, int $attemptId, int $sectionId, string $source, int $itemId): string;
+
     public function saveAnswer(int $userId, int $attemptId, int $questionId, int $optionId): void;
 
     public function submit(int $userId, int $attemptId, int $sectionId): ?AttemptSection;

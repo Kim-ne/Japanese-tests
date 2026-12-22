@@ -1,0 +1,47 @@
+<?php
+
+namespace App\Http\Controllers\Attempt;
+
+use App\Http\Controllers\Controller;
+use App\Http\Requests\SaveAttemptAnswerRequest;
+use App\Http\Resources\QuestionResource;
+use App\Services\Contracts\AttemptServiceInterface;
+use Illuminate\Http\RedirectResponse;
+use Illuminate\Http\Request;
+use Illuminate\Http\Response;
+
+class AttemptController extends Controller
+{
+    public function __construct(private AttemptServiceInterface $attempts) {}
+
+    public function section(Request $request, int $attempt, int $section): Response
+    {
+        $data = $this->attempts->section($request->user()->id, $attempt, $section);
+        $data['questions'] = collect(QuestionResource::collection($data['questions'])->resolve($request))
+            ->groupBy('part.id');
+
+        return response()->view('attempts.section', $data)->header('Cache-Control', 'no-store');
+    }
+
+    public function saveAnswer(SaveAttemptAnswerRequest $request, int $attempt): Response
+    {
+        $this->attempts->saveAnswer($request->user()->id, $attempt, $request->integer('question_id'), $request->integer('option_id'));
+
+        return response()->noContent();
+    }
+
+    public function submit(Request $request, int $attempt, int $section): RedirectResponse
+    {
+        $next = $this->attempts->submit($request->user()->id, $attempt, $section);
+
+        return $next === null
+            ? to_route('attempts.show', $attempt)
+            : to_route('attempts.sections.show', [$attempt, $next->section_id]);
+    }
+
+    public function show(Request $request, int $attempt): Response
+    {
+        return response()->view('attempts.result', ['attempt' => $this->attempts->result($request->user()->id, $attempt)])
+            ->header('Cache-Control', 'no-store');
+    }
+}

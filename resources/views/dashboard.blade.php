@@ -8,5 +8,8 @@
     @else
         <p class="mb-0">Bạn đang truy cập với tư cách khách.</p>
     @endauth
-    <a href="{{ route('study.levels.index') }}" class="btn btn-primary mt-3">Mở bài ôn tập</a>
+    <div class="d-flex flex-wrap gap-2 mt-3">
+        <a href="{{ route('study.levels.index') }}" class="btn btn-primary">Mở bài ôn tập</a>
+        <a href="{{ route('exams.index') }}" class="btn btn-outline-primary">Mở đề thi thử</a>
+    </div>
 </x-app-layout>

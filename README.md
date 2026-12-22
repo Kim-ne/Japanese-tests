@@ -17,6 +17,8 @@ Mở mục ôn tập tại <http://localhost:8080/levels>. Khách có thể đ�
 
 Ứng dụng sinh và lưu khóa Laravel trong volume khi khởi động lần đầu. Docker cũng lưu dữ liệu MySQL trong volume. Khi thay mã nguồn, chạy lại `docker compose up -d --build`.
 
+Đề mẫu N5 nằm trong mục [Thi thử](http://localhost:8080/exams). Đăng nhập để bắt đầu, chọn đáp án và nộp từng phần. Đề có Từ vựng và Ngữ pháp–Đọc hiểu. Đồng hồ tự nộp từ tab đang mở khi hết giờ. Tự đóng bài khi trình duyệt đã đóng thuộc Phase 5.
+
 ## Kiểm thử
 
 Với PHP 8.3, Composer, Node.js 22 và npm:

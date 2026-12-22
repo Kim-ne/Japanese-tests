@@ -4,6 +4,7 @@
 
         <div class="d-flex flex-wrap align-items-center gap-3">
             <a class="link-body-emphasis" href="{{ route('study.levels.index') }}">Ôn tập JLPT</a>
+            <a class="link-body-emphasis" href="{{ route('exams.index') }}">Thi thử</a>
 
             @auth
                 <a class="link-body-emphasis" href="{{ route('profile.edit') }}">{{ __('Profile') }}</a>

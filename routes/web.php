@@ -1,5 +1,7 @@
 <?php
 
+use App\Http\Controllers\Attempt\AttemptController;
+use App\Http\Controllers\Exam\ExamController;
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\Study\BookController;
 use App\Http\Controllers\Study\LessonController;
@@ -14,7 +16,21 @@ Route::get('/levels/{level}', [LevelController::class, 'show'])->whereNumber('le
 Route::get('/books/{book}', [BookController::class, 'show'])->whereNumber('book')->name('study.books.show');
 Route::get('/lessons/{lesson}', [LessonController::class, 'show'])->whereNumber('lesson')->name('study.lessons.show');
 
+Route::get('/exams', [ExamController::class, 'index'])->name('exams.index');
+Route::get('/exams/{exam}', [ExamController::class, 'show'])->whereNumber('exam')->name('exams.show');
+
 Route::middleware('auth')->group(function () {
+    Route::post('/exams/{exam}/start', [ExamController::class, 'start'])
+        ->whereNumber('exam')->name('exams.start');
+    Route::get('/attempts/{attempt}/sections/{section}', [AttemptController::class, 'section'])
+        ->whereNumber(['attempt', 'section'])->name('attempts.sections.show');
+    Route::post('/attempts/{attempt}/answers', [AttemptController::class, 'saveAnswer'])
+        ->whereNumber('attempt')->name('attempts.answers.store');
+    Route::post('/attempts/{attempt}/sections/{section}/submit', [AttemptController::class, 'submit'])
+        ->whereNumber(['attempt', 'section'])->name('attempts.sections.submit');
+    Route::get('/attempts/{attempt}', [AttemptController::class, 'show'])
+        ->whereNumber('attempt')->name('attempts.show');
+
     Route::post('/lessons/{lesson}/complete', [LessonController::class, 'complete'])
         ->whereNumber('lesson')->name('study.lessons.complete');
 

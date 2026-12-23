@@ -1,0 +1,282 @@
+{
+  "1": [
+    {
+      "prompt": "新事業を始める［　］、担当者の役割を明確にした。",
+      "options": [
+        "にあたって",
+        "に反して",
+        "にすぎず",
+        "をよそに"
+      ],
+      "correct": "にあたって",
+      "explanation": "Danh từ hoặc động từ thể từ điển + にあたって. Khi bắt đầu dự án mới, chúng tôi làm rõ vai trò của từng người."
+    },
+    {
+      "prompt": "全体会議［　］、各部署から意見を集めた。",
+      "options": [
+        "に先立って",
+        "を境に",
+        "に次いで",
+        "の末に"
+      ],
+      "correct": "に先立って",
+      "explanation": "Danh từ hoặc động từ thể từ điển + に先立って. Trước cuộc họp chung, chúng tôi thu ý kiến từ từng bộ phận."
+    },
+    {
+      "prompt": "作業の負担［　］、担当者の人数を変える。",
+      "options": [
+        "に応じて",
+        "に反して",
+        "を除いて",
+        "を問わず"
+      ],
+      "correct": "に応じて",
+      "explanation": "Danh từ chỉ điều kiện hoặc tình trạng + に応じて. Số người phụ trách sẽ được điều chỉnh theo khối lượng công việc."
+    }
+  ],
+  "2": [
+    {
+      "prompt": "契約を更新する場合［　］、手数料を無料とする。",
+      "options": [
+        "に限り",
+        "にしては",
+        "を問わず",
+        "に反して"
+      ],
+      "correct": "に限り",
+      "explanation": "Danh từ + に限り. Chỉ khi gia hạn hợp đồng mới được miễn phí thủ tục."
+    },
+    {
+      "prompt": "追加費用の負担［　］、両社の交渉が続いている。",
+      "options": [
+        "をめぐって",
+        "を抜きに",
+        "に越したことはなく",
+        "に尽きて"
+      ],
+      "correct": "をめぐって",
+      "explanation": "Danh từ chỉ vấn đề + をめぐって. Hai công ty vẫn đang đàm phán về việc chịu chi phí phát sinh."
+    },
+    {
+      "prompt": "契約の条件が不明なままでは、申し出を受け入れ［　］ます。",
+      "options": [
+        "かね",
+        "きれ",
+        "ぬき",
+        "あげ"
+      ],
+      "correct": "かね",
+      "explanation": "Thân động từ thể ます + かねる. Khi điều kiện hợp đồng còn chưa rõ, chúng tôi khó chấp nhận đề nghị."
+    }
+  ],
+  "3": [
+    {
+      "prompt": "観察の記録［　］、仮説を立て直した。",
+      "options": [
+        "に基づいて",
+        "を問わず",
+        "のわりに",
+        "に反して"
+      ],
+      "correct": "に基づいて",
+      "explanation": "Danh từ + に基づいて. Chúng tôi đặt lại giả thuyết dựa trên ghi chép quan sát."
+    },
+    {
+      "prompt": "この数字は一つの事例［　］。全体の傾向とは言えない。",
+      "options": [
+        "にすぎない",
+        "にほかならない",
+        "に違いない",
+        "に決まっている"
+      ],
+      "correct": "にすぎない",
+      "explanation": "Danh từ hoặc thể thông thường + にすぎない. Con số này chỉ là một trường hợp, chưa thể nói là xu hướng chung."
+    },
+    {
+      "prompt": "この成果は丁寧な検証を重ねた結果［　］。",
+      "options": [
+        "にほかならない",
+        "によらず",
+        "を除いている",
+        "に先立っている"
+      ],
+      "correct": "にほかならない",
+      "explanation": "Danh từ + にほかならない. Thành quả này chính là kết quả của quá trình kiểm chứng cẩn thận nhiều lần."
+    }
+  ],
+  "4": [
+    {
+      "prompt": "編集部の予想［　］、記事は若い読者に支持された。",
+      "options": [
+        "に反して",
+        "に先立って",
+        "を問わず",
+        "に限り"
+      ],
+      "correct": "に反して",
+      "explanation": "Danh từ + に反して. Trái với dự đoán của ban biên tập, độc giả trẻ ủng hộ bài báo."
+    },
+    {
+      "prompt": "記事は内容が不正確な［　］、出典すら示していない。",
+      "options": [
+        "ばかりか",
+        "一方でなく",
+        "にすぎず",
+        "ときには"
+      ],
+      "correct": "ばかりか",
+      "explanation": "Danh từ hoặc thể thông thường + ばかりか. Bài báo vừa thiếu chính xác, thậm chí còn không nêu nguồn."
+    },
+    {
+      "prompt": "曖昧な見出しは読者に誤解を与え［　］。",
+      "options": [
+        "かねない",
+        "きれない",
+        "がたい",
+        "ざるを得ない"
+      ],
+      "correct": "かねない",
+      "explanation": "Thân động từ thể ます + かねない. Tiêu đề mơ hồ có thể khiến độc giả hiểu lầm."
+    }
+  ],
+  "5": [
+    {
+      "prompt": "新しいシステムの利用率は上がり［　］が、まだ目標には達していない。",
+      "options": [
+        "つつある",
+        "かねる",
+        "がたい",
+        "ぬく"
+      ],
+      "correct": "つつある",
+      "explanation": "Thân động từ thể ます + つつある. Tỷ lệ sử dụng đang tăng dần nhưng vẫn chưa đạt mục tiêu."
+    },
+    {
+      "prompt": "機器の更新［　］、一部の機能が使えなくなる。",
+      "options": [
+        "に伴って",
+        "に限って",
+        "をよそに",
+        "に反して"
+      ],
+      "correct": "に伴って",
+      "explanation": "Danh từ hoặc động từ thể từ điển + に伴って. Khi thiết bị được cập nhật, một số chức năng sẽ tạm thời không dùng được."
+    },
+    {
+      "prompt": "復旧の見通しが立たず、運転の停止［　］。",
+      "options": [
+        "を余儀なくされた",
+        "に限られた",
+        "に先立った",
+        "を契機とした"
+      ],
+      "correct": "を余儀なくされた",
+      "explanation": "Danh từ chỉ hành động + を余儀なくされる. Vì chưa biết bao giờ khôi phục được, chúng tôi buộc phải dừng vận hành."
+    }
+  ],
+  "6": [
+    {
+      "prompt": "水質調査は三年［　］行われた。",
+      "options": [
+        "にわたって",
+        "に反して",
+        "に限って",
+        "をよそに"
+      ],
+      "correct": "にわたって",
+      "explanation": "Danh từ + にわたって. Việc kiểm tra chất lượng nước diễn ra suốt ba năm."
+    },
+    {
+      "prompt": "対策を取らなければ、廃棄量は増える［　］。",
+      "options": [
+        "一方だ",
+        "最中だ",
+        "際だ",
+        "上だ"
+      ],
+      "correct": "一方だ",
+      "explanation": "Động từ thể từ điển + 一方だ. Nếu không có biện pháp, lượng rác thải sẽ cứ tăng."
+    },
+    {
+      "prompt": "対策は企業［　］、家庭にも協力を求める。",
+      "options": [
+        "のみならず",
+        "にすぎず",
+        "に反して",
+        "だけを除いて"
+      ],
+      "correct": "のみならず",
+      "explanation": "Danh từ hoặc thể thông thường + のみならず. Biện pháp cần sự hợp tác của doanh nghiệp lẫn các hộ gia đình."
+    }
+  ],
+  "7": [
+    {
+      "prompt": "助成金の申請［　］、必要書類を確認してください。",
+      "options": [
+        "に際して",
+        "に反して",
+        "を問わず",
+        "にすぎず"
+      ],
+      "correct": "に際して",
+      "explanation": "Danh từ hoặc động từ thể từ điển + に際して. Khi xin trợ cấp, hãy kiểm tra giấy tờ cần thiết."
+    },
+    {
+      "prompt": "国籍［　］、町内に住む方は相談できます。",
+      "options": [
+        "を問わず",
+        "に反して",
+        "を除いて",
+        "に限り"
+      ],
+      "correct": "を問わず",
+      "explanation": "Danh từ chỉ tiêu chí + を問わず. Mọi cư dân trong thị trấn đều có thể đến tư vấn, bất kể quốc tịch."
+    },
+    {
+      "prompt": "周知の方法［　］、制度を利用する人の数が変わる。",
+      "options": [
+        "次第で",
+        "ばかりに",
+        "をよそに",
+        "にすぎず"
+      ],
+      "correct": "次第で",
+      "explanation": "Danh từ + 次第で. Số người sử dụng chương trình sẽ thay đổi tùy cách phổ biến."
+    }
+  ],
+  "8": [
+    {
+      "prompt": "避難する［　］、エレベーターは使わないでください。",
+      "options": [
+        "際には",
+        "ばかりには",
+        "一方には",
+        "向けには"
+      ],
+      "correct": "際には",
+      "explanation": "Danh từ + の hoặc động từ thể từ điển hoặc た + 際に. Khi sơ tán, vui lòng không sử dụng thang máy."
+    },
+    {
+      "prompt": "安全が確認できるまで、立ち入りを禁止せ［　］。",
+      "options": [
+        "ざるを得ない",
+        "ずにはおかない",
+        "に限らない",
+        "かねない"
+      ],
+      "correct": "ざるを得ない",
+      "explanation": "Bỏ ない khỏi thể phủ định + ざるを得ない. する thành せざるを得ない. Chúng tôi buộc phải cấm vào cho đến khi xác nhận an toàn."
+    },
+    {
+      "prompt": "大雨で土砂が崩れる［　］ため、付近に近づかないでください。",
+      "options": [
+        "おそれがある",
+        "一方である",
+        "くらいである",
+        "最中にある"
+      ],
+      "correct": "おそれがある",
+      "explanation": "Danh từ + の hoặc động từ thể từ điển + おそれがある. Mưa lớn có nguy cơ gây sạt lở nên xin đừng đến gần khu vực."
+    }
+  ]
+}

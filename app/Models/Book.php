@@ -33,12 +33,19 @@ class Book extends Model
         'kanji' => 'study_n3_course_kanji',
     ];
 
+    public const N2_COURSE_BOOK_CODES = [
+        'vocab' => 'study_n2_course_vocab',
+        'grammar' => 'study_n2_course_grammar',
+        'kanji' => 'study_n2_course_kanji',
+    ];
+
     public static function minnaBookCodes(string $level): array
     {
         return match ($level) {
             'N5' => self::N5_MINNA_BOOK_CODES,
             'N4' => self::N4_MINNA_BOOK_CODES,
             'N3' => self::N3_COURSE_BOOK_CODES,
+            'N2' => self::N2_COURSE_BOOK_CODES,
             default => [],
         };
     }

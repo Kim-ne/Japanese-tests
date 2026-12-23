@@ -105,7 +105,7 @@ it('keeps existing lesson progress and curated lesson IDs when seeded again', fu
         ->and($restored->grammarExamples()->count())->toBe(2)
         ->and($existingPoint->fresh()->note)->toBe('Ghi chú đã chỉnh sửa');
 
-    $this->assertDatabaseCount('lessons', 258);
+    $this->assertDatabaseCount('lessons', 282);
     expect($user->lessonProgress()->pluck('lesson_id')->sort()->values()->all())->toBe([$original->id, $curated->id]);
 });
 

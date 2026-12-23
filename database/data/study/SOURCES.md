@@ -37,3 +37,7 @@ Mười hai bài ghép nhóm từ và mẫu câu từ Mimikara Oboeru với tìn
 Lộ trình theo 6 tuần của Sōmatome, mỗi tuần có 6 ngày học theo chủ đề và 1 ngày luyện tổng hợp. JP chọn lọc 288 mục từ và biên soạn nghĩa tiếng Việt. Bài luyện sử dụng danh sách từ của ngày học hoặc nhóm từ lấy từ sáu ngày trong tuần.
 
 [Mục lục Sōmatome N3 trên VNJPCLUB](https://www.vnjpclub.com/somatome-n3-tu-vung/) · [Giới thiệu Sōmatome của ASK](https://ask-books.com/somatome)
+
+## Ôn tập N2 theo chủ đề
+
+Bộ 8 bài tham khảo các nhóm tình huống trong Tango N2 2500 và Sōmatome N2 Kanji, nhóm mẫu câu trong Ngữ pháp Shinkanzen N2 và dạng đọc hiểu trong Shinkanzen N2 Dokkai. JP biên soạn từ, lời giải, ví dụ và câu luyện cho từng chủ đề. Âm đọc và số nét đối chiếu với KANJIDIC2.

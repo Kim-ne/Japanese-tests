@@ -1,0 +1,1590 @@
+[
+  {
+    "number": 1,
+    "title": "Công việc và phối hợp",
+    "vocabulary": [
+      {
+        "word": "遂行",
+        "reading": "すいこう",
+        "meaning_vi": "thực hiện đến cùng"
+      },
+      {
+        "word": "折衝",
+        "reading": "せっしょう",
+        "meaning_vi": "thương lượng để đi tới thỏa thuận"
+      },
+      {
+        "word": "交渉",
+        "reading": "こうしょう",
+        "meaning_vi": "đàm phán"
+      },
+      {
+        "word": "調整",
+        "reading": "ちょうせい",
+        "meaning_vi": "điều chỉnh để các bên phù hợp"
+      },
+      {
+        "word": "人員",
+        "reading": "じんいん",
+        "meaning_vi": "nhân sự"
+      },
+      {
+        "word": "要請",
+        "reading": "ようせい",
+        "meaning_vi": "yêu cầu chính thức"
+      },
+      {
+        "word": "妥協",
+        "reading": "だきょう",
+        "meaning_vi": "thỏa hiệp"
+      },
+      {
+        "word": "引き継ぎ",
+        "reading": "ひきつぎ",
+        "meaning_vi": "việc bàn giao"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "遂",
+        "han_viet": "Toại",
+        "meaning_vi": "hoàn thành",
+        "stroke_count": 12,
+        "on_readings": [
+          "スイ"
+        ],
+        "kun_readings": [
+          "とげる",
+          "ついに"
+        ],
+        "words": [
+          {
+            "word": "遂行",
+            "reading": "すいこう",
+            "meaning_vi": "thực hiện đến cùng"
+          }
+        ]
+      },
+      {
+        "character": "衝",
+        "han_viet": "Xung",
+        "meaning_vi": "va chạm, thương lượng",
+        "stroke_count": 15,
+        "on_readings": [
+          "ショウ"
+        ],
+        "kun_readings": [
+          "つく"
+        ],
+        "words": [
+          {
+            "word": "折衝",
+            "reading": "せっしょう",
+            "meaning_vi": "thương lượng để đi tới thỏa thuận"
+          }
+        ]
+      },
+      {
+        "character": "渉",
+        "han_viet": "Thiệp",
+        "meaning_vi": "can dự, giao thiệp",
+        "stroke_count": 11,
+        "on_readings": [
+          "ショウ"
+        ],
+        "kun_readings": [
+          "わたる"
+        ],
+        "words": [
+          {
+            "word": "交渉",
+            "reading": "こうしょう",
+            "meaning_vi": "đàm phán"
+          }
+        ]
+      },
+      {
+        "character": "要",
+        "han_viet": "Yếu",
+        "meaning_vi": "cần, trọng yếu",
+        "stroke_count": 9,
+        "on_readings": [
+          "ヨウ"
+        ],
+        "kun_readings": [
+          "いる",
+          "かなめ"
+        ],
+        "words": [
+          {
+            "word": "要請",
+            "reading": "ようせい",
+            "meaning_vi": "yêu cầu chính thức"
+          }
+        ]
+      },
+      {
+        "character": "妥",
+        "han_viet": "Thỏa",
+        "meaning_vi": "ổn thỏa",
+        "stroke_count": 7,
+        "on_readings": [
+          "ダ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "妥協",
+            "reading": "だきょう",
+            "meaning_vi": "thỏa hiệp"
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～にあたって",
+        "meaning_vi": "Nêu việc chuẩn bị khi bắt đầu một dịp hoặc công việc quan trọng.",
+        "connection": "Danh từ hoặc động từ thể từ điển + にあたって.",
+        "examples": [
+          {
+            "jp_text": "新事業を始めるにあたって、担当者の役割を明確にした。",
+            "reading": "しんじぎょうを はじめるに あたって、たんとうしゃの やくわりを めいかくに した。",
+            "meaning_vi": "Khi bắt đầu dự án mới, chúng tôi làm rõ vai trò của từng người."
+          },
+          {
+            "jp_text": "計画の実施にあたって、予算を見直した。",
+            "reading": "けいかくの じっしに あたって、よさんを みなおした。",
+            "meaning_vi": "Trước khi triển khai kế hoạch, chúng tôi xem lại ngân sách."
+          }
+        ]
+      },
+      {
+        "pattern": "～に先立って",
+        "meaning_vi": "Chỉ việc được tiến hành trước một sự kiện theo kế hoạch.",
+        "connection": "Danh từ hoặc động từ thể từ điển + に先立って.",
+        "examples": [
+          {
+            "jp_text": "全体会議に先立って、各部署から意見を集めた。",
+            "reading": "ぜんたいかいぎに さきだって、かくぶしょから いけんを あつめた。",
+            "meaning_vi": "Trước cuộc họp chung, chúng tôi thu ý kiến từ từng bộ phận."
+          },
+          {
+            "jp_text": "配属に先立って、研修が行われる。",
+            "reading": "はいぞくに さきだって、けんしゅうが おこなわれる。",
+            "meaning_vi": "Trước khi phân công vào bộ phận, sẽ có tập huấn."
+          }
+        ]
+      },
+      {
+        "pattern": "～に応じて",
+        "meaning_vi": "Thay đổi cách xử lý tùy theo điều kiện.",
+        "connection": "Danh từ chỉ điều kiện hoặc tình trạng + に応じて.",
+        "examples": [
+          {
+            "jp_text": "作業の負担に応じて、担当者の人数を変える。",
+            "reading": "さぎょうの ふたんに おうじて、たんとうしゃの にんずうを かえる。",
+            "meaning_vi": "Số người phụ trách sẽ được điều chỉnh theo khối lượng công việc."
+          },
+          {
+            "jp_text": "経験に応じて、仕事の内容を調整する。",
+            "reading": "けいけんに おうじて、しごとの ないようを ちょうせいする。",
+            "meaning_vi": "Nội dung công việc được điều chỉnh tùy kinh nghiệm."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "title": "Hợp đồng và giao dịch",
+    "vocabulary": [
+      {
+        "word": "契約",
+        "reading": "けいやく",
+        "meaning_vi": "hợp đồng"
+      },
+      {
+        "word": "締結",
+        "reading": "ていけつ",
+        "meaning_vi": "ký kết"
+      },
+      {
+        "word": "見積額",
+        "reading": "みつもりがく",
+        "meaning_vi": "số tiền báo giá"
+      },
+      {
+        "word": "負担",
+        "reading": "ふたん",
+        "meaning_vi": "gánh chịu, phần phải chịu"
+      },
+      {
+        "word": "補償",
+        "reading": "ほしょう",
+        "meaning_vi": "bồi thường, bù đắp tổn thất"
+      },
+      {
+        "word": "履行",
+        "reading": "りこう",
+        "meaning_vi": "thực hiện cam kết"
+      },
+      {
+        "word": "納入",
+        "reading": "のうにゅう",
+        "meaning_vi": "giao hàng theo hợp đồng"
+      },
+      {
+        "word": "解除",
+        "reading": "かいじょ",
+        "meaning_vi": "hủy hiệu lực, gỡ bỏ"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "締",
+        "han_viet": "Đế",
+        "meaning_vi": "siết, ký kết",
+        "stroke_count": 15,
+        "on_readings": [
+          "テイ"
+        ],
+        "kun_readings": [
+          "しまる",
+          "しまり",
+          "しめる"
+        ],
+        "words": [
+          {
+            "word": "締結",
+            "reading": "ていけつ",
+            "meaning_vi": "ký kết"
+          }
+        ]
+      },
+      {
+        "character": "積",
+        "han_viet": "Tích",
+        "meaning_vi": "tích lũy, ước tính",
+        "stroke_count": 16,
+        "on_readings": [
+          "セキ"
+        ],
+        "kun_readings": [
+          "つむ",
+          "つもる",
+          "つもり"
+        ],
+        "words": [
+          {
+            "word": "見積額",
+            "reading": "みつもりがく",
+            "meaning_vi": "số tiền báo giá"
+          }
+        ]
+      },
+      {
+        "character": "償",
+        "han_viet": "Thường",
+        "meaning_vi": "bồi hoàn",
+        "stroke_count": 17,
+        "on_readings": [
+          "ショウ"
+        ],
+        "kun_readings": [
+          "つぐなう"
+        ],
+        "words": [
+          {
+            "word": "補償",
+            "reading": "ほしょう",
+            "meaning_vi": "bồi thường, bù đắp tổn thất"
+          }
+        ]
+      },
+      {
+        "character": "履",
+        "han_viet": "Lý",
+        "meaning_vi": "thực hiện, trải qua",
+        "stroke_count": 15,
+        "on_readings": [
+          "リ"
+        ],
+        "kun_readings": [
+          "はく"
+        ],
+        "words": [
+          {
+            "word": "履行",
+            "reading": "りこう",
+            "meaning_vi": "thực hiện cam kết"
+          }
+        ]
+      },
+      {
+        "character": "納",
+        "han_viet": "Nạp",
+        "meaning_vi": "nộp, giao",
+        "stroke_count": 10,
+        "on_readings": [
+          "ノウ",
+          "ナッ",
+          "ナ"
+        ],
+        "kun_readings": [
+          "おさめる",
+          "おさまる"
+        ],
+        "words": [
+          {
+            "word": "納入",
+            "reading": "のうにゅう",
+            "meaning_vi": "giao hàng theo hợp đồng"
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～に限り",
+        "meaning_vi": "Giới hạn một quyền hoặc điều kiện vào một phạm vi cụ thể.",
+        "connection": "Danh từ + に限り.",
+        "examples": [
+          {
+            "jp_text": "契約を更新する場合に限り、手数料を無料とする。",
+            "reading": "けいやくを こうしんする ばあいに かぎり、てすうりょうを むりょうとする。",
+            "meaning_vi": "Chỉ khi gia hạn hợp đồng mới được miễn phí thủ tục."
+          },
+          {
+            "jp_text": "購入した当日に限り、返品できる。",
+            "reading": "こうにゅうした とうじつに かぎり、へんぴんできる。",
+            "meaning_vi": "Chỉ trong ngày mua mới được trả hàng."
+          }
+        ]
+      },
+      {
+        "pattern": "～をめぐって",
+        "meaning_vi": "Chỉ vấn đề mà các bên tranh luận hoặc trao đổi.",
+        "connection": "Danh từ chỉ vấn đề + をめぐって.",
+        "examples": [
+          {
+            "jp_text": "追加費用の負担をめぐって、両社の交渉が続いている。",
+            "reading": "ついかひようの ふたんを めぐって、りょうしゃの こうしょうが つづいて いる。",
+            "meaning_vi": "Hai công ty vẫn đang đàm phán về việc chịu chi phí phát sinh."
+          },
+          {
+            "jp_text": "契約の解釈をめぐって、意見が分かれている。",
+            "reading": "けいやくの かいしゃくを めぐって、いけんが わかれて いる。",
+            "meaning_vi": "Các bên có ý kiến khác nhau về cách hiểu hợp đồng."
+          }
+        ]
+      },
+      {
+        "pattern": "～かねる",
+        "meaning_vi": "Diễn đạt khó chấp nhận hoặc thực hiện việc gì theo cách lịch sự.",
+        "connection": "Thân động từ thể ます + かねる.",
+        "examples": [
+          {
+            "jp_text": "契約の条件が不明なままでは、申し出を受け入れかねます。",
+            "reading": "けいやくの じょうけんが ふめいな ままでは、もうしでを うけいれかねます。",
+            "meaning_vi": "Khi điều kiện hợp đồng còn chưa rõ, chúng tôi khó chấp nhận đề nghị."
+          },
+          {
+            "jp_text": "個別の契約については、お答えしかねます。",
+            "reading": "こべつの けいやくに ついては、おこたえしかねます。",
+            "meaning_vi": "Chúng tôi khó trả lời về từng hợp đồng riêng lẻ."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "title": "Học tập và nghiên cứu",
+    "vocabulary": [
+      {
+        "word": "検証",
+        "reading": "けんしょう",
+        "meaning_vi": "kiểm chứng"
+      },
+      {
+        "word": "根拠",
+        "reading": "こんきょ",
+        "meaning_vi": "căn cứ"
+      },
+      {
+        "word": "仮説",
+        "reading": "かせつ",
+        "meaning_vi": "giả thuyết"
+      },
+      {
+        "word": "資料収集",
+        "reading": "しりょうしゅうしゅう",
+        "meaning_vi": "thu thập tài liệu"
+      },
+      {
+        "word": "引用",
+        "reading": "いんよう",
+        "meaning_vi": "trích dẫn"
+      },
+      {
+        "word": "傾向",
+        "reading": "けいこう",
+        "meaning_vi": "xu hướng"
+      },
+      {
+        "word": "考察",
+        "reading": "こうさつ",
+        "meaning_vi": "phân tích, xem xét sâu"
+      },
+      {
+        "word": "抽出",
+        "reading": "ちゅうしゅつ",
+        "meaning_vi": "trích xuất, chọn lọc"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "検",
+        "han_viet": "Kiểm",
+        "meaning_vi": "kiểm tra",
+        "stroke_count": 12,
+        "on_readings": [
+          "ケン"
+        ],
+        "kun_readings": [
+          "しらべる"
+        ],
+        "words": [
+          {
+            "word": "検証",
+            "reading": "けんしょう",
+            "meaning_vi": "kiểm chứng"
+          }
+        ]
+      },
+      {
+        "character": "拠",
+        "han_viet": "Cứ",
+        "meaning_vi": "căn cứ, dựa vào",
+        "stroke_count": 8,
+        "on_readings": [
+          "キョ",
+          "コ"
+        ],
+        "kun_readings": [
+          "よる"
+        ],
+        "words": [
+          {
+            "word": "根拠",
+            "reading": "こんきょ",
+            "meaning_vi": "căn cứ"
+          }
+        ]
+      },
+      {
+        "character": "仮",
+        "han_viet": "Giả",
+        "meaning_vi": "giả định, tạm",
+        "stroke_count": 6,
+        "on_readings": [
+          "カ",
+          "ケ"
+        ],
+        "kun_readings": [
+          "かり"
+        ],
+        "words": [
+          {
+            "word": "仮説",
+            "reading": "かせつ",
+            "meaning_vi": "giả thuyết"
+          }
+        ]
+      },
+      {
+        "character": "傾",
+        "han_viet": "Khuynh",
+        "meaning_vi": "nghiêng về",
+        "stroke_count": 13,
+        "on_readings": [
+          "ケイ"
+        ],
+        "kun_readings": [
+          "かたむく",
+          "かたむける",
+          "かたぶく"
+        ],
+        "words": [
+          {
+            "word": "傾向",
+            "reading": "けいこう",
+            "meaning_vi": "xu hướng"
+          }
+        ]
+      },
+      {
+        "character": "抽",
+        "han_viet": "Trừu",
+        "meaning_vi": "rút ra",
+        "stroke_count": 8,
+        "on_readings": [
+          "チュウ"
+        ],
+        "kun_readings": [
+          "ひき"
+        ],
+        "words": [
+          {
+            "word": "抽出",
+            "reading": "ちゅうしゅつ",
+            "meaning_vi": "trích xuất, chọn lọc"
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～に基づいて",
+        "meaning_vi": "Dùng chứng cứ hoặc quy tắc làm cơ sở.",
+        "connection": "Danh từ + に基づいて.",
+        "examples": [
+          {
+            "jp_text": "観察の記録に基づいて、仮説を立て直した。",
+            "reading": "かんさつの きろくに もとづいて、かせつを たてなおした。",
+            "meaning_vi": "Chúng tôi đặt lại giả thuyết dựa trên ghi chép quan sát."
+          },
+          {
+            "jp_text": "実測値に基づいて、装置を評価した。",
+            "reading": "じっそくちに もとづいて、そうちを ひょうかした。",
+            "meaning_vi": "Chúng tôi đánh giá thiết bị dựa trên số đo thực tế."
+          }
+        ]
+      },
+      {
+        "pattern": "～にすぎない",
+        "meaning_vi": "Hạ thấp tầm quan trọng hoặc phạm vi của việc đang nói.",
+        "connection": "Danh từ hoặc thể thông thường + にすぎない.",
+        "examples": [
+          {
+            "jp_text": "この数字は一つの事例にすぎない。全体の傾向とは言えない。",
+            "reading": "この すうじは ひとつの じれいに すぎない。ぜんたいの けいこうとは いえない。",
+            "meaning_vi": "Con số này chỉ là một trường hợp, chưa thể nói là xu hướng chung."
+          },
+          {
+            "jp_text": "それは現時点での推測にすぎない。",
+            "reading": "それは げんじてんでの すいそくに すぎない。",
+            "meaning_vi": "Điều đó mới chỉ là suy đoán ở thời điểm hiện tại."
+          }
+        ]
+      },
+      {
+        "pattern": "～にほかならない",
+        "meaning_vi": "Khẳng định nguyên nhân hay bản chất chính xác của một việc.",
+        "connection": "Danh từ + にほかならない.",
+        "examples": [
+          {
+            "jp_text": "この成果は丁寧な検証を重ねた結果にほかならない。",
+            "reading": "この せいかは ていねいな けんしょうを かさねた けっかに ほかならない。",
+            "meaning_vi": "Thành quả này chính là kết quả của quá trình kiểm chứng cẩn thận nhiều lần."
+          },
+          {
+            "jp_text": "反対の理由は、説明が足りないことにほかならない。",
+            "reading": "はんたいの りゆうは、せつめいが たりないことに ほかならない。",
+            "meaning_vi": "Lý do phản đối chính là việc giải thích chưa đủ."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "title": "Truyền thông và thông tin",
+    "vocabulary": [
+      {
+        "word": "報道",
+        "reading": "ほうどう",
+        "meaning_vi": "đưa tin"
+      },
+      {
+        "word": "掲載",
+        "reading": "けいさい",
+        "meaning_vi": "đăng tải"
+      },
+      {
+        "word": "訂正",
+        "reading": "ていせい",
+        "meaning_vi": "đính chính"
+      },
+      {
+        "word": "普及",
+        "reading": "ふきゅう",
+        "meaning_vi": "phổ biến"
+      },
+      {
+        "word": "閲覧",
+        "reading": "えつらん",
+        "meaning_vi": "xem hoặc đọc tài liệu"
+      },
+      {
+        "word": "誤解",
+        "reading": "ごかい",
+        "meaning_vi": "hiểu lầm"
+      },
+      {
+        "word": "発信",
+        "reading": "はっしん",
+        "meaning_vi": "phát đi, truyền thông tin"
+      },
+      {
+        "word": "特集",
+        "reading": "とくしゅう",
+        "meaning_vi": "chuyên đề"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "掲",
+        "han_viet": "Yết",
+        "meaning_vi": "treo lên, đăng lên",
+        "stroke_count": 11,
+        "on_readings": [
+          "ケイ"
+        ],
+        "kun_readings": [
+          "かかげる"
+        ],
+        "words": [
+          {
+            "word": "掲載",
+            "reading": "けいさい",
+            "meaning_vi": "đăng tải"
+          }
+        ]
+      },
+      {
+        "character": "載",
+        "han_viet": "Tải",
+        "meaning_vi": "đăng tải, chuyên chở",
+        "stroke_count": 13,
+        "on_readings": [
+          "サイ"
+        ],
+        "kun_readings": [
+          "のせる",
+          "のる"
+        ],
+        "words": [
+          {
+            "word": "掲載",
+            "reading": "けいさい",
+            "meaning_vi": "đăng tải"
+          }
+        ]
+      },
+      {
+        "character": "訂",
+        "han_viet": "Đính",
+        "meaning_vi": "sửa lại",
+        "stroke_count": 9,
+        "on_readings": [
+          "テイ"
+        ],
+        "kun_readings": [
+          "ただす"
+        ],
+        "words": [
+          {
+            "word": "訂正",
+            "reading": "ていせい",
+            "meaning_vi": "đính chính"
+          }
+        ]
+      },
+      {
+        "character": "普",
+        "han_viet": "Phổ",
+        "meaning_vi": "rộng khắp",
+        "stroke_count": 12,
+        "on_readings": [
+          "フ"
+        ],
+        "kun_readings": [
+          "あまねく",
+          "あまねし"
+        ],
+        "words": [
+          {
+            "word": "普及",
+            "reading": "ふきゅう",
+            "meaning_vi": "phổ biến"
+          }
+        ]
+      },
+      {
+        "character": "閲",
+        "han_viet": "Duyệt",
+        "meaning_vi": "đọc, xem xét",
+        "stroke_count": 15,
+        "on_readings": [
+          "エツ"
+        ],
+        "kun_readings": [
+          "けみする"
+        ],
+        "words": [
+          {
+            "word": "閲覧",
+            "reading": "えつらん",
+            "meaning_vi": "xem hoặc đọc tài liệu"
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～に反して",
+        "meaning_vi": "Chỉ kết quả trái ngược với kỳ vọng hoặc quy tắc.",
+        "connection": "Danh từ + に反して.",
+        "examples": [
+          {
+            "jp_text": "編集部の予想に反して、記事は若い読者に支持された。",
+            "reading": "へんしゅうぶの よそうに はんして、きじは わかい どくしゃに しじされた。",
+            "meaning_vi": "Trái với dự đoán của ban biên tập, độc giả trẻ ủng hộ bài báo."
+          },
+          {
+            "jp_text": "期待に反して、反響は小さかった。",
+            "reading": "きたいに はんして、はんきょうは ちいさかった。",
+            "meaning_vi": "Trái với kỳ vọng, phản hồi khá ít."
+          }
+        ]
+      },
+      {
+        "pattern": "～ばかりか",
+        "meaning_vi": "Nhấn mạnh việc thứ hai còn vượt ngoài việc thứ nhất.",
+        "connection": "Danh từ hoặc thể thông thường + ばかりか.",
+        "examples": [
+          {
+            "jp_text": "記事は内容が不正確なばかりか、出典すら示していない。",
+            "reading": "きじは ないようが ふせいかくな ばかりか、しゅってんすら しめして いない。",
+            "meaning_vi": "Bài báo vừa thiếu chính xác, thậm chí còn không nêu nguồn."
+          },
+          {
+            "jp_text": "訂正が遅れたばかりか、十分な説明もなかった。",
+            "reading": "ていせいが おくれたばかりか、じゅうぶんな せつめいも なかった。",
+            "meaning_vi": "Việc đính chính vừa chậm, vừa thiếu giải thích đầy đủ."
+          }
+        ]
+      },
+      {
+        "pattern": "～かねない",
+        "meaning_vi": "Cảnh báo có khả năng xảy ra hệ quả bất lợi.",
+        "connection": "Thân động từ thể ます + かねない.",
+        "examples": [
+          {
+            "jp_text": "曖昧な見出しは読者に誤解を与えかねない。",
+            "reading": "あいまいな みだしは どくしゃに ごかいを あたえかねない。",
+            "meaning_vi": "Tiêu đề mơ hồ có thể khiến độc giả hiểu lầm."
+          },
+          {
+            "jp_text": "古い資料を使うと、誤りが広まりかねない。",
+            "reading": "ふるい しりょうを つかうと、あやまりが ひろまりかねない。",
+            "meaning_vi": "Nếu dùng tài liệu cũ, thông tin sai có thể lan rộng."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "title": "Công nghệ và vận hành",
+    "vocabulary": [
+      {
+        "word": "導入",
+        "reading": "どうにゅう",
+        "meaning_vi": "đưa vào sử dụng"
+      },
+      {
+        "word": "稼働",
+        "reading": "かどう",
+        "meaning_vi": "vận hành"
+      },
+      {
+        "word": "障害",
+        "reading": "しょうがい",
+        "meaning_vi": "trục trặc, trở ngại"
+      },
+      {
+        "word": "復旧",
+        "reading": "ふっきゅう",
+        "meaning_vi": "khôi phục hoạt động"
+      },
+      {
+        "word": "更新",
+        "reading": "こうしん",
+        "meaning_vi": "cập nhật"
+      },
+      {
+        "word": "蓄積",
+        "reading": "ちくせき",
+        "meaning_vi": "tích lũy"
+      },
+      {
+        "word": "効率化",
+        "reading": "こうりつか",
+        "meaning_vi": "nâng cao hiệu suất"
+      },
+      {
+        "word": "代替",
+        "reading": "だいたい",
+        "meaning_vi": "thay thế"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "導",
+        "han_viet": "Đạo",
+        "meaning_vi": "dẫn dắt, đưa vào",
+        "stroke_count": 15,
+        "on_readings": [
+          "ドウ"
+        ],
+        "kun_readings": [
+          "みちびく"
+        ],
+        "words": [
+          {
+            "word": "導入",
+            "reading": "どうにゅう",
+            "meaning_vi": "đưa vào sử dụng"
+          }
+        ]
+      },
+      {
+        "character": "稼",
+        "han_viet": "Giá",
+        "meaning_vi": "làm việc, vận hành",
+        "stroke_count": 15,
+        "on_readings": [
+          "カ"
+        ],
+        "kun_readings": [
+          "かせぐ"
+        ],
+        "words": [
+          {
+            "word": "稼働",
+            "reading": "かどう",
+            "meaning_vi": "vận hành"
+          }
+        ]
+      },
+      {
+        "character": "障",
+        "han_viet": "Chướng",
+        "meaning_vi": "cản trở",
+        "stroke_count": 14,
+        "on_readings": [
+          "ショウ"
+        ],
+        "kun_readings": [
+          "さわる"
+        ],
+        "words": [
+          {
+            "word": "障害",
+            "reading": "しょうがい",
+            "meaning_vi": "trục trặc, trở ngại"
+          }
+        ]
+      },
+      {
+        "character": "蓄",
+        "han_viet": "Súc",
+        "meaning_vi": "tích trữ",
+        "stroke_count": 13,
+        "on_readings": [
+          "チク"
+        ],
+        "kun_readings": [
+          "たくわえる"
+        ],
+        "words": [
+          {
+            "word": "蓄積",
+            "reading": "ちくせき",
+            "meaning_vi": "tích lũy"
+          }
+        ]
+      },
+      {
+        "character": "替",
+        "han_viet": "Thế",
+        "meaning_vi": "đổi, thay",
+        "stroke_count": 12,
+        "on_readings": [
+          "タイ"
+        ],
+        "kun_readings": [
+          "かえる",
+          "かえ",
+          "かわる"
+        ],
+        "words": [
+          {
+            "word": "代替",
+            "reading": "だいたい",
+            "meaning_vi": "thay thế"
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～つつある",
+        "meaning_vi": "Diễn đạt một thay đổi đang tiến triển.",
+        "connection": "Thân động từ thể ます + つつある.",
+        "examples": [
+          {
+            "jp_text": "新しいシステムの利用率は上がりつつあるが、まだ目標には達していない。",
+            "reading": "あたらしい システムの りようりつは あがりつつあるが、まだ もくひょうには たっして いない。",
+            "meaning_vi": "Tỷ lệ sử dụng đang tăng dần nhưng vẫn chưa đạt mục tiêu."
+          },
+          {
+            "jp_text": "紙の申請は減りつつある。",
+            "reading": "かみの しんせいは へりつつある。",
+            "meaning_vi": "Đơn giấy đang giảm dần."
+          }
+        ]
+      },
+      {
+        "pattern": "～に伴って",
+        "meaning_vi": "Một thay đổi hoặc sự kiện kéo theo điều khác.",
+        "connection": "Danh từ hoặc động từ thể từ điển + に伴って.",
+        "examples": [
+          {
+            "jp_text": "機器の更新に伴って、一部の機能が使えなくなる。",
+            "reading": "ききの こうしんに ともなって、いちぶの きのうが つかえなく なる。",
+            "meaning_vi": "Khi thiết bị được cập nhật, một số chức năng sẽ tạm thời không dùng được."
+          },
+          {
+            "jp_text": "利用者の増加に伴って、設備を増やした。",
+            "reading": "りようしゃの ぞうかに ともなって、せつびを ふやした。",
+            "meaning_vi": "Vì người dùng tăng, chúng tôi bổ sung thiết bị."
+          }
+        ]
+      },
+      {
+        "pattern": "～を余儀なくされる",
+        "meaning_vi": "Diễn đạt bị hoàn cảnh buộc phải làm việc ngoài dự kiến.",
+        "connection": "Danh từ chỉ hành động + を余儀なくされる.",
+        "examples": [
+          {
+            "jp_text": "復旧の見通しが立たず、運転の停止を余儀なくされた。",
+            "reading": "ふっきゅうの みとおしが たたず、うんてんの ていしを よぎなくされた。",
+            "meaning_vi": "Vì chưa biết bao giờ khôi phục được, chúng tôi buộc phải dừng vận hành."
+          },
+          {
+            "jp_text": "停電で、計画の変更を余儀なくされた。",
+            "reading": "ていでんで、けいかくの へんこうを よぎなくされた。",
+            "meaning_vi": "Mất điện khiến chúng tôi buộc phải đổi kế hoạch."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "title": "Môi trường và tài nguyên",
+    "vocabulary": [
+      {
+        "word": "排出",
+        "reading": "はいしゅつ",
+        "meaning_vi": "thải ra"
+      },
+      {
+        "word": "資源",
+        "reading": "しげん",
+        "meaning_vi": "tài nguyên"
+      },
+      {
+        "word": "削減",
+        "reading": "さくげん",
+        "meaning_vi": "cắt giảm"
+      },
+      {
+        "word": "廃棄",
+        "reading": "はいき",
+        "meaning_vi": "thải bỏ"
+      },
+      {
+        "word": "再生可能",
+        "reading": "さいせいかのう",
+        "meaning_vi": "có thể tái tạo"
+      },
+      {
+        "word": "保全",
+        "reading": "ほぜん",
+        "meaning_vi": "bảo tồn, giữ gìn"
+      },
+      {
+        "word": "節約",
+        "reading": "せつやく",
+        "meaning_vi": "tiết kiệm"
+      },
+      {
+        "word": "供給",
+        "reading": "きょうきゅう",
+        "meaning_vi": "cung cấp"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "排",
+        "han_viet": "Bài",
+        "meaning_vi": "đẩy ra, bài trừ",
+        "stroke_count": 11,
+        "on_readings": [
+          "ハイ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "排出",
+            "reading": "はいしゅつ",
+            "meaning_vi": "thải ra"
+          }
+        ]
+      },
+      {
+        "character": "削",
+        "han_viet": "Tước",
+        "meaning_vi": "cắt giảm, gọt",
+        "stroke_count": 9,
+        "on_readings": [
+          "サク"
+        ],
+        "kun_readings": [
+          "けずる",
+          "はつる",
+          "そぐ"
+        ],
+        "words": [
+          {
+            "word": "削減",
+            "reading": "さくげん",
+            "meaning_vi": "cắt giảm"
+          }
+        ]
+      },
+      {
+        "character": "廃",
+        "han_viet": "Phế",
+        "meaning_vi": "bỏ, phế bỏ",
+        "stroke_count": 12,
+        "on_readings": [
+          "ハイ"
+        ],
+        "kun_readings": [
+          "すたれる",
+          "すたる"
+        ],
+        "words": [
+          {
+            "word": "廃棄",
+            "reading": "はいき",
+            "meaning_vi": "thải bỏ"
+          }
+        ]
+      },
+      {
+        "character": "棄",
+        "han_viet": "Khí",
+        "meaning_vi": "vứt bỏ",
+        "stroke_count": 13,
+        "on_readings": [
+          "キ"
+        ],
+        "kun_readings": [
+          "すてる"
+        ],
+        "words": [
+          {
+            "word": "廃棄",
+            "reading": "はいき",
+            "meaning_vi": "thải bỏ"
+          }
+        ]
+      },
+      {
+        "character": "源",
+        "han_viet": "Nguyên",
+        "meaning_vi": "nguồn",
+        "stroke_count": 13,
+        "on_readings": [
+          "ゲン"
+        ],
+        "kun_readings": [
+          "みなもと"
+        ],
+        "words": [
+          {
+            "word": "資源",
+            "reading": "しげん",
+            "meaning_vi": "tài nguyên"
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～にわたって",
+        "meaning_vi": "Chỉ thời gian hoặc phạm vi trải dài.",
+        "connection": "Danh từ + にわたって.",
+        "examples": [
+          {
+            "jp_text": "水質調査は三年にわたって行われた。",
+            "reading": "すいしつちょうさは さんねんに わたって おこなわれた。",
+            "meaning_vi": "Việc kiểm tra chất lượng nước diễn ra suốt ba năm."
+          },
+          {
+            "jp_text": "調査は地域全体にわたって行われた。",
+            "reading": "ちょうさは ちいきぜんたいに わたって おこなわれた。",
+            "meaning_vi": "Khảo sát diễn ra trên toàn khu vực."
+          }
+        ]
+      },
+      {
+        "pattern": "～一方だ",
+        "meaning_vi": "Diễn tả biến đổi tiếp tục theo một chiều.",
+        "connection": "Động từ thể từ điển + 一方だ.",
+        "examples": [
+          {
+            "jp_text": "対策を取らなければ、廃棄量は増える一方だ。",
+            "reading": "たいさくを とらなければ、はいきりょうは ふえる いっぽうだ。",
+            "meaning_vi": "Nếu không có biện pháp, lượng rác thải sẽ cứ tăng."
+          },
+          {
+            "jp_text": "対策が遅れ、費用は増える一方だ。",
+            "reading": "たいさくが おくれ、ひようは ふえる いっぽうだ。",
+            "meaning_vi": "Biện pháp chậm trễ, chi phí cứ tăng."
+          }
+        ]
+      },
+      {
+        "pattern": "～のみならず",
+        "meaning_vi": "Nêu thêm đối tượng hay phạm vi ngoài điều đã nói.",
+        "connection": "Danh từ hoặc thể thông thường + のみならず.",
+        "examples": [
+          {
+            "jp_text": "対策は企業のみならず、家庭にも協力を求める。",
+            "reading": "たいさくは きぎょうのみならず、かていにも きょうりょくを もとめる。",
+            "meaning_vi": "Biện pháp cần sự hợp tác của doanh nghiệp lẫn các hộ gia đình."
+          },
+          {
+            "jp_text": "分別は家庭のみならず、事業所にも必要だ。",
+            "reading": "ぶんべつは かていのみならず、じぎょうしょにも ひつようだ。",
+            "meaning_vi": "Phân loại rác cần thực hiện ở cả hộ gia đình lẫn cơ sở kinh doanh."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "title": "Dịch vụ công và cộng đồng",
+    "vocabulary": [
+      {
+        "word": "施策",
+        "reading": "しさく",
+        "meaning_vi": "biện pháp chính sách"
+      },
+      {
+        "word": "助成",
+        "reading": "じょせい",
+        "meaning_vi": "hỗ trợ kinh phí"
+      },
+      {
+        "word": "対象者",
+        "reading": "たいしょうしゃ",
+        "meaning_vi": "người thuộc diện áp dụng"
+      },
+      {
+        "word": "申請",
+        "reading": "しんせい",
+        "meaning_vi": "nộp đơn xin"
+      },
+      {
+        "word": "審査",
+        "reading": "しんさ",
+        "meaning_vi": "thẩm định, xét duyệt"
+      },
+      {
+        "word": "認可",
+        "reading": "にんか",
+        "meaning_vi": "cấp phép chính thức"
+      },
+      {
+        "word": "措置",
+        "reading": "そち",
+        "meaning_vi": "biện pháp xử lý"
+      },
+      {
+        "word": "周知",
+        "reading": "しゅうち",
+        "meaning_vi": "phổ biến để mọi người biết"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "施",
+        "han_viet": "Thi",
+        "meaning_vi": "thi hành, thực hiện",
+        "stroke_count": 9,
+        "on_readings": [
+          "シ",
+          "セ"
+        ],
+        "kun_readings": [
+          "ほどこす"
+        ],
+        "words": [
+          {
+            "word": "施策",
+            "reading": "しさく",
+            "meaning_vi": "biện pháp chính sách"
+          }
+        ]
+      },
+      {
+        "character": "助",
+        "han_viet": "Trợ",
+        "meaning_vi": "giúp đỡ",
+        "stroke_count": 7,
+        "on_readings": [
+          "ジョ"
+        ],
+        "kun_readings": [
+          "たすける",
+          "たすかる",
+          "すける"
+        ],
+        "words": [
+          {
+            "word": "助成",
+            "reading": "じょせい",
+            "meaning_vi": "hỗ trợ kinh phí"
+          }
+        ]
+      },
+      {
+        "character": "審",
+        "han_viet": "Thẩm",
+        "meaning_vi": "xét duyệt",
+        "stroke_count": 15,
+        "on_readings": [
+          "シン"
+        ],
+        "kun_readings": [
+          "つまびらか",
+          "つぶさに"
+        ],
+        "words": [
+          {
+            "word": "審査",
+            "reading": "しんさ",
+            "meaning_vi": "thẩm định, xét duyệt"
+          }
+        ]
+      },
+      {
+        "character": "措",
+        "han_viet": "Thố",
+        "meaning_vi": "sắp đặt, xử trí",
+        "stroke_count": 11,
+        "on_readings": [
+          "ソ"
+        ],
+        "kun_readings": [
+          "おく"
+        ],
+        "words": [
+          {
+            "word": "措置",
+            "reading": "そち",
+            "meaning_vi": "biện pháp xử lý"
+          }
+        ]
+      },
+      {
+        "character": "周",
+        "han_viet": "Chu",
+        "meaning_vi": "xung quanh, khắp",
+        "stroke_count": 8,
+        "on_readings": [
+          "シュウ"
+        ],
+        "kun_readings": [
+          "まわり"
+        ],
+        "words": [
+          {
+            "word": "周知",
+            "reading": "しゅうち",
+            "meaning_vi": "phổ biến để mọi người biết"
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～に際して",
+        "meaning_vi": "Đặt sự việc vào một thời điểm quan trọng, thường trong văn viết.",
+        "connection": "Danh từ hoặc động từ thể từ điển + に際して.",
+        "examples": [
+          {
+            "jp_text": "助成金の申請に際して、必要書類を確認してください。",
+            "reading": "じょせいきんの しんせいに さいして、ひつようしょるいを かくにんして ください。",
+            "meaning_vi": "Khi xin trợ cấp, hãy kiểm tra giấy tờ cần thiết."
+          },
+          {
+            "jp_text": "制度の導入に際して説明会を開いた。",
+            "reading": "せいどの どうにゅうに さいして せつめいかいを ひらいた。",
+            "meaning_vi": "Khi triển khai chế độ mới, chúng tôi tổ chức buổi giải thích."
+          }
+        ]
+      },
+      {
+        "pattern": "～を問わず",
+        "meaning_vi": "Cho biết điều nêu trước không ảnh hưởng đến phạm vi áp dụng.",
+        "connection": "Danh từ chỉ tiêu chí + を問わず.",
+        "examples": [
+          {
+            "jp_text": "国籍を問わず、町内に住む方は相談できます。",
+            "reading": "こくせきを とわず、ちょうないに すむ かたは そうだんできます。",
+            "meaning_vi": "Mọi cư dân trong thị trấn đều có thể đến tư vấn, bất kể quốc tịch."
+          },
+          {
+            "jp_text": "年齢を問わず参加できる。",
+            "reading": "ねんれいを とわず さんかできる。",
+            "meaning_vi": "Ai cũng có thể tham gia, bất kể tuổi tác."
+          }
+        ]
+      },
+      {
+        "pattern": "～次第で",
+        "meaning_vi": "Kết quả khác nhau tùy vào cách làm hoặc điều kiện.",
+        "connection": "Danh từ + 次第で.",
+        "examples": [
+          {
+            "jp_text": "周知の方法次第で、制度を利用する人の数が変わる。",
+            "reading": "しゅうちの ほうほうしだいで、せいどを りようする ひとの かずが かわる。",
+            "meaning_vi": "Số người sử dụng chương trình sẽ thay đổi tùy cách phổ biến."
+          },
+          {
+            "jp_text": "審査の結果次第で助成額が変わる。",
+            "reading": "しんさの けっかしだいで じょせいがくが かわる。",
+            "meaning_vi": "Mức hỗ trợ thay đổi tùy kết quả thẩm định."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "title": "Sức khỏe và an toàn",
+    "vocabulary": [
+      {
+        "word": "衛生",
+        "reading": "えいせい",
+        "meaning_vi": "vệ sinh"
+      },
+      {
+        "word": "診断",
+        "reading": "しんだん",
+        "meaning_vi": "chẩn đoán"
+      },
+      {
+        "word": "措置を講じる",
+        "reading": "そちをこうじる",
+        "meaning_vi": "áp dụng biện pháp"
+      },
+      {
+        "word": "予防",
+        "reading": "よぼう",
+        "meaning_vi": "phòng ngừa"
+      },
+      {
+        "word": "避難",
+        "reading": "ひなん",
+        "meaning_vi": "sơ tán, lánh nạn"
+      },
+      {
+        "word": "勧告",
+        "reading": "かんこく",
+        "meaning_vi": "khuyến cáo"
+      },
+      {
+        "word": "徹底",
+        "reading": "てってい",
+        "meaning_vi": "thực hiện triệt để"
+      },
+      {
+        "word": "負傷",
+        "reading": "ふしょう",
+        "meaning_vi": "bị thương"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "衛",
+        "han_viet": "Vệ",
+        "meaning_vi": "bảo vệ, vệ sinh",
+        "stroke_count": 16,
+        "on_readings": [
+          "エイ",
+          "エ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "衛生",
+            "reading": "えいせい",
+            "meaning_vi": "vệ sinh"
+          }
+        ]
+      },
+      {
+        "character": "診",
+        "han_viet": "Chẩn",
+        "meaning_vi": "thăm khám",
+        "stroke_count": 12,
+        "on_readings": [
+          "シン"
+        ],
+        "kun_readings": [
+          "みる"
+        ],
+        "words": [
+          {
+            "word": "診断",
+            "reading": "しんだん",
+            "meaning_vi": "chẩn đoán"
+          }
+        ]
+      },
+      {
+        "character": "避",
+        "han_viet": "Tị",
+        "meaning_vi": "tránh",
+        "stroke_count": 16,
+        "on_readings": [
+          "ヒ"
+        ],
+        "kun_readings": [
+          "さける",
+          "よける"
+        ],
+        "words": [
+          {
+            "word": "避難",
+            "reading": "ひなん",
+            "meaning_vi": "sơ tán, lánh nạn"
+          }
+        ]
+      },
+      {
+        "character": "徹",
+        "han_viet": "Triệt",
+        "meaning_vi": "triệt để",
+        "stroke_count": 15,
+        "on_readings": [
+          "テツ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "徹底",
+            "reading": "てってい",
+            "meaning_vi": "thực hiện triệt để"
+          }
+        ]
+      },
+      {
+        "character": "傷",
+        "han_viet": "Thương",
+        "meaning_vi": "vết thương",
+        "stroke_count": 13,
+        "on_readings": [
+          "ショウ"
+        ],
+        "kun_readings": [
+          "きず",
+          "いたむ",
+          "いためる"
+        ],
+        "words": [
+          {
+            "word": "負傷",
+            "reading": "ふしょう",
+            "meaning_vi": "bị thương"
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "～際に",
+        "meaning_vi": "Nêu thời điểm làm việc gì trong văn cảnh trang trọng.",
+        "connection": "Danh từ + の hoặc động từ thể từ điển hoặc た + 際に.",
+        "examples": [
+          {
+            "jp_text": "避難する際には、エレベーターは使わないでください。",
+            "reading": "ひなんする さいには、エレベーターは つかわないで ください。",
+            "meaning_vi": "Khi sơ tán, vui lòng không sử dụng thang máy."
+          },
+          {
+            "jp_text": "施設を利用する際に本人確認を行う。",
+            "reading": "しせつを りようする さいに ほんにんかくにんを おこなう。",
+            "meaning_vi": "Danh tính được xác minh khi sử dụng cơ sở."
+          }
+        ]
+      },
+      {
+        "pattern": "～ざるを得ない",
+        "meaning_vi": "Bắt buộc phải hành động vì không còn lựa chọn phù hợp.",
+        "connection": "Bỏ ない khỏi thể phủ định + ざるを得ない. する thành せざるを得ない.",
+        "examples": [
+          {
+            "jp_text": "安全が確認できるまで、立ち入りを禁止せざるを得ない。",
+            "reading": "あんぜんが かくにんできるまで、たちいりを きんしせざるを えない。",
+            "meaning_vi": "Chúng tôi buộc phải cấm vào cho đến khi xác nhận an toàn."
+          },
+          {
+            "jp_text": "一部の区間は通行止めにせざるを得なかった。",
+            "reading": "いちぶの くかんは つうこうどめに せざるを えなかった。",
+            "meaning_vi": "Chúng tôi buộc phải đóng một phần tuyến đường."
+          }
+        ]
+      },
+      {
+        "pattern": "～おそれがある",
+        "meaning_vi": "Cảnh báo nguy cơ có thể xảy ra, hay dùng trong thông báo.",
+        "connection": "Danh từ + の hoặc động từ thể từ điển + おそれがある.",
+        "examples": [
+          {
+            "jp_text": "大雨で土砂が崩れるおそれがあるため、付近に近づかないでください。",
+            "reading": "おおあめで どしゃが くずれる おそれが あるため、ふきんに ちかづかないで ください。",
+            "meaning_vi": "Mưa lớn có nguy cơ gây sạt lở nên xin đừng đến gần khu vực."
+          },
+          {
+            "jp_text": "強風で看板が落ちるおそれがある。",
+            "reading": "きょうふうで かんばんが おちる おそれが ある。",
+            "meaning_vi": "Gió mạnh có nguy cơ làm rơi biển hiệu."
+          }
+        ]
+      }
+    ]
+  }
+]

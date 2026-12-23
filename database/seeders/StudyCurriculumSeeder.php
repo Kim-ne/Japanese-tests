@@ -35,6 +35,6 @@ class StudyCurriculumSeeder extends Seeder
             }
         }, attempts: 3);
 
-        $this->call([N5VocabularySeeder::class, N5GrammarSeeder::class, N5KanjiSeeder::class, N4MinnaSeeder::class, N3CourseSeeder::class, N3SomatomeVocabularySeeder::class]);
+        $this->call([N5VocabularySeeder::class, N5GrammarSeeder::class, N5KanjiSeeder::class, N4MinnaSeeder::class, N3CourseSeeder::class, N3SomatomeVocabularySeeder::class, N2CourseSeeder::class]);
     }
 }

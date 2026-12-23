@@ -2,8 +2,11 @@
 
 use App\Models\Book;
 use App\Models\User;
+use Database\Seeders\N5GrammarSeeder;
 use Database\Seeders\N5VocabularySeeder;
 use Database\Seeders\StudyCurriculumSeeder;
+use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\File;
 
 it('provides public study lessons with each skill for every JLPT level', function () {
     $this->seed();
@@ -102,7 +105,7 @@ it('keeps existing lesson progress and curated lesson IDs when seeded again', fu
         ->and($restored->grammarExamples()->count())->toBe(2)
         ->and($existingPoint->fresh()->note)->toBe('Ghi chú đã chỉnh sửa');
 
-    $this->assertDatabaseCount('lessons', 55);
+    $this->assertDatabaseCount('lessons', 258);
     expect($user->lessonProgress()->pluck('lesson_id')->sort()->values()->all())->toBe([$original->id, $curated->id]);
 });
 
@@ -126,4 +129,48 @@ it('publishes and keeps all 1021 vocabulary entries in 25 Minna lessons when res
     $this->seed(StudyCurriculumSeeder::class);
     expect($book->lessons()->orderBy('number')->pluck('id')->all())->toBe($before)
         ->and($book->lessons()->withCount('vocabularies')->get()->sum('vocabularies_count'))->toBe(1021);
+});
+
+it('aligns Minna grammar with vocabulary and preserves study data across imports', function () {
+    $this->seed();
+    $this->seed(StudyCurriculumSeeder::class);
+    $book = Book::where('code', N5GrammarSeeder::BOOK_CODE)->sole();
+    $lessons = $book->lessons()->with('grammarPoints.grammarExamples')->orderBy('number')->get();
+    $vocab = Book::where('code', N5VocabularySeeder::BOOK_CODE)->sole();
+    $points = $lessons->pluck('grammarPoints')->collapse();
+    $patterns = $points->pluck('pattern');
+    $index = File::json(database_path('data/study/n5-grammar-index.json'));
+
+    expect($lessons->pluck('number')->all())->toBe(range(1, 25))
+        ->and($lessons->pluck('title')->all())->toBe($vocab->lessons()->orderBy('number')->pluck('title')->all())
+        ->and($patterns->unique())->toHaveCount(116)
+        ->and($patterns)->toHaveCount(116)
+        ->and($index)->toHaveCount(60)
+        ->and(collect($index)->pluck('pattern')->diff($patterns))->toBeEmpty();
+
+    foreach ($lessons as $lesson) {
+        expect($lesson->grammarPoints->count())->toBeGreaterThanOrEqual(3)
+            ->and($lesson->vocabularies)->toBeEmpty()
+            ->and($lesson->kanjis)->toBeEmpty();
+        $this->get(route('study.lessons.show', $lesson))->assertOk()->assertSee($lesson->grammarPoints->first()->pattern);
+    }
+    foreach ($points as $point) {
+        expect($point->connection)->not->toBeEmpty()
+            ->and($point->meaning_vi)->not->toBeEmpty()
+            ->and($point->grammarExamples)->not->toBeEmpty();
+        foreach ($point->grammarExamples as $example) {
+            expect($example->jp_text)->not->toBeEmpty()
+                ->and($example->reading)->not->toBeEmpty()
+                ->and($example->meaning_vi)->not->toBeEmpty();
+        }
+    }
+
+    $user = User::factory()->create();
+    $progress = $user->lessonProgress()->create(['lesson_id' => $lessons->first()->id, 'completed_at' => now()]);
+    $snapshot = fn () => collect(['lessons', 'grammar_points', 'grammar_examples', 'vocabularies', 'kanjis'])
+        ->map(fn ($table) => DB::table($table)->orderBy('id')->get()->toJson())->all();
+    $before = $snapshot();
+    $this->seed(N5GrammarSeeder::class);
+    expect($snapshot())->toBe($before)
+        ->and($progress->fresh()->completed_at)->not->toBeNull();
 });

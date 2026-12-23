@@ -1,0 +1,134 @@
+[
+  [
+    {"character": "前", "example": {"word": "名前", "reading": "なまえ", "meaning_vi": "tên"}},
+    {"character": "学", "example": {"word": "学生", "reading": "がくせい", "meaning_vi": "học sinh hoặc sinh viên"}},
+    {"character": "先", "example": {"word": "先生", "reading": "せんせい", "meaning_vi": "thầy hoặc cô"}},
+    {"character": "名", "example": {"word": "名前", "reading": "なまえ", "meaning_vi": "tên"}},
+    {"character": "来", "example": {"word": "～から来ました", "reading": "～からきました", "meaning_vi": "đến từ một nơi"}}
+  ],
+  [
+    {"character": "本", "example": {"word": "本", "reading": "ほん", "meaning_vi": "sách"}},
+    {"character": "語", "example": {"word": "日本語", "reading": "にほんご", "meaning_vi": "tiếng Nhật"}},
+    {"character": "書", "example": {"word": "辞書", "reading": "じしょ", "meaning_vi": "từ điển"}},
+    {"character": "何", "example": {"word": "何", "reading": "なに", "meaning_vi": "cái gì"}}
+  ],
+  [
+    {"character": "百", "example": {"word": "百", "reading": "ひゃく", "meaning_vi": "một trăm"}},
+    {"character": "千", "example": {"word": "千円", "reading": "せんえん", "meaning_vi": "một nghìn yên"}},
+    {"character": "万", "example": {"word": "万", "reading": "まん", "meaning_vi": "mười nghìn"}},
+    {"character": "円", "example": {"word": "～円", "reading": "～えん", "meaning_vi": "số tiền tính bằng yên"}}
+  ],
+  [
+    {"character": "時", "example": {"word": "何時", "reading": "なんじ", "meaning_vi": "mấy giờ"}},
+    {"character": "半", "example": {"word": "半", "reading": "はん", "meaning_vi": "một nửa hoặc giờ rưỡi"}},
+    {"character": "曜", "example": {"word": "月曜日", "reading": "げつようび", "meaning_vi": "thứ hai"}},
+    {"character": "午", "example": {"word": "午前", "reading": "ごぜん", "meaning_vi": "trước trưa"}},
+    {"character": "毎", "example": {"word": "毎朝", "reading": "まいあさ", "meaning_vi": "mỗi sáng"}},
+    {"character": "火", "example": {"word": "火曜日", "reading": "かようび", "meaning_vi": "thứ ba"}}
+  ],
+  [
+    {"character": "五", "example": {"word": "五日", "reading": "いつか", "meaning_vi": "mùng năm hoặc năm ngày"}},
+    {"character": "六", "example": {"word": "六日", "reading": "むいか", "meaning_vi": "mùng sáu hoặc sáu ngày"}},
+    {"character": "七", "example": {"word": "七日", "reading": "なのか", "meaning_vi": "mùng bảy hoặc bảy ngày"}},
+    {"character": "八", "example": {"word": "八日", "reading": "ようか", "meaning_vi": "mùng tám hoặc tám ngày"}},
+    {"character": "九", "example": {"word": "九日", "reading": "ここのか", "meaning_vi": "mùng chín hoặc chín ngày"}},
+    {"character": "十", "example": {"word": "十日", "reading": "とおか", "meaning_vi": "mùng mười hoặc mười ngày"}},
+    {"character": "車", "example": {"word": "電車", "reading": "でんしゃ", "meaning_vi": "tàu điện"}}
+  ],
+  [
+    {"character": "一", "example": {"word": "お腹が一杯です", "reading": "おなかがいっぱいです", "meaning_vi": "no bụng"}},
+    {"character": "水", "example": {"word": "水", "reading": "みず", "meaning_vi": "nước"}},
+    {"character": "食", "example": {"word": "食べます", "reading": "たべます", "meaning_vi": "ăn"}}
+  ],
+  [
+    {"character": "土", "example": {"word": "お土産", "reading": "おみやげ", "meaning_vi": "quà lưu niệm"}},
+    {"character": "金", "example": {"word": "お金", "reading": "おかね", "meaning_vi": "tiền"}},
+    {"character": "父", "example": {"word": "お父さん", "reading": "おとうさん", "meaning_vi": "bố, cách gọi lịch sự"}},
+    {"character": "行", "example": {"word": "旅行", "reading": "りょこう", "meaning_vi": "du lịch"}}
+  ],
+  [
+    {"character": "安", "example": {"word": "安い", "reading": "やすい", "meaning_vi": "rẻ"}},
+    {"character": "小", "example": {"word": "小さい", "reading": "ちいさい", "meaning_vi": "nhỏ"}},
+    {"character": "高", "example": {"word": "高い", "reading": "たかい", "meaning_vi": "cao hoặc đắt"}},
+    {"character": "白", "example": {"word": "白い", "reading": "しろい", "meaning_vi": "trắng"}}
+  ],
+  [
+    {"character": "今", "example": {"word": "今度", "reading": "こんど", "meaning_vi": "lần này hoặc lần tới"}},
+    {"character": "上", "example": {"word": "上手", "reading": "じょうず", "meaning_vi": "giỏi, khéo"}},
+    {"character": "下", "example": {"word": "下手", "reading": "へた", "meaning_vi": "vụng hoặc chưa giỏi"}},
+    {"character": "字", "example": {"word": "漢字", "reading": "かんじ", "meaning_vi": "chữ Hán"}}
+  ],
+  [
+    {"character": "中", "example": {"word": "中", "reading": "なか", "meaning_vi": "bên trong"}},
+    {"character": "左", "example": {"word": "左", "reading": "ひだり", "meaning_vi": "bên trái"}},
+    {"character": "木", "example": {"word": "木", "reading": "き", "meaning_vi": "cây hoặc gỗ"}},
+    {"character": "女", "example": {"word": "女の人", "reading": "おんなのひと", "meaning_vi": "phụ nữ"}},
+    {"character": "男", "example": {"word": "男の人", "reading": "おとこのひと", "meaning_vi": "đàn ông"}}
+  ],
+  [
+    {"character": "月", "example": {"word": "一か月", "reading": "いっかげつ", "meaning_vi": "một tháng"}},
+    {"character": "外", "example": {"word": "外国", "reading": "がいこく", "meaning_vi": "nước ngoài"}},
+    {"character": "休", "example": {"word": "休みます", "reading": "やすみます", "meaning_vi": "nghỉ"}}
+  ],
+  [
+    {"character": "天", "example": {"word": "天気", "reading": "てんき", "meaning_vi": "thời tiết"}},
+    {"character": "雨", "example": {"word": "雨", "reading": "あめ", "meaning_vi": "mưa"}},
+    {"character": "人", "example": {"word": "人が多い", "reading": "ひとがおおい", "meaning_vi": "đông người"}}
+  ],
+  [
+    {"character": "川", "example": {"word": "川", "reading": "かわ", "meaning_vi": "sông"}},
+    {"character": "大", "example": {"word": "大変", "reading": "たいへん", "meaning_vi": "vất vả hoặc nghiêm trọng"}}
+  ],
+  [
+    {"character": "後", "example": {"word": "後で", "reading": "あとで", "meaning_vi": "sau đó"}},
+    {"character": "右", "example": {"word": "右へ曲がります", "reading": "みぎへまがります", "meaning_vi": "rẽ phải"}},
+    {"character": "読", "example": {"word": "読み方", "reading": "よみかた", "meaning_vi": "cách đọc"}}
+  ],
+  [
+    {"character": "校", "example": {"word": "高校", "reading": "こうこう", "meaning_vi": "trường trung học phổ thông"}},
+    {"character": "出", "example": {"word": "思い出します", "reading": "おもいだします", "meaning_vi": "nhớ lại"}}
+  ],
+  [
+    {"character": "電", "example": {"word": "電車に乗ります", "reading": "でんしゃにのります", "meaning_vi": "lên tàu điện"}},
+    {"character": "長", "example": {"word": "長い", "reading": "ながい", "meaning_vi": "dài"}}
+  ],
+  [
+    {"character": "二", "example": {"word": "二、三日", "reading": "に、さんにち", "meaning_vi": "hai hoặc ba ngày"}},
+    {"character": "気", "example": {"word": "病気", "reading": "びょうき", "meaning_vi": "bệnh, ốm"}}
+  ],
+  [
+    {"character": "国", "example": {"word": "国際", "reading": "こくさい", "meaning_vi": "quốc tế"}},
+    {"character": "力", "example": {"word": "能力", "reading": "のうりょく", "meaning_vi": "khả năng"}}
+  ],
+  [
+    {"character": "日", "example": {"word": "日", "reading": "ひ", "meaning_vi": "ngày"}},
+    {"character": "山", "example": {"word": "山に登ります", "reading": "やまにのぼります", "meaning_vi": "leo núi"}}
+  ],
+  [
+    {"character": "間", "example": {"word": "この間", "reading": "このあいだ", "meaning_vi": "hôm nọ"}},
+    {"character": "話", "example": {"word": "電話します", "reading": "でんわします", "meaning_vi": "gọi điện thoại"}}
+  ],
+  [
+    {"character": "分", "example": {"word": "多分", "reading": "たぶん", "meaning_vi": "có lẽ"}},
+    {"character": "見", "example": {"word": "意見", "reading": "いけん", "meaning_vi": "ý kiến"}}
+  ],
+  [
+    {"character": "生", "example": {"word": "生まれます", "reading": "うまれます", "meaning_vi": "sinh ra"}},
+    {"character": "入", "example": {"word": "押入れ", "reading": "おしいれ", "meaning_vi": "tủ âm tường kiểu Nhật"}}
+  ],
+  [
+    {"character": "東", "example": {"word": "東口", "reading": "ひがしぐち", "meaning_vi": "lối ra phía đông"}},
+    {"character": "西", "example": {"word": "西口", "reading": "にしぐち", "meaning_vi": "lối ra phía tây"}},
+    {"character": "南", "example": {"word": "南口", "reading": "みなみぐち", "meaning_vi": "lối ra phía nam"}},
+    {"character": "北", "example": {"word": "北口", "reading": "きたぐち", "meaning_vi": "lối ra phía bắc"}},
+    {"character": "聞", "example": {"word": "先生に聞きます", "reading": "せんせいにききます", "meaning_vi": "hỏi thầy hoặc cô"}}
+  ],
+  [
+    {"character": "子", "example": {"word": "お菓子", "reading": "おかし", "meaning_vi": "bánh kẹo"}},
+    {"character": "母", "example": {"word": "母の日", "reading": "ははのひ", "meaning_vi": "Ngày của Mẹ"}}
+  ],
+  [
+    {"character": "年", "example": {"word": "年を取ります", "reading": "としをとります", "meaning_vi": "thêm tuổi"}},
+    {"character": "田", "example": {"word": "田舎", "reading": "いなか", "meaning_vi": "nông thôn, quê"}}
+  ]
+]

@@ -1,0 +1,2012 @@
+[
+  {
+    "title": "Bếp và phòng khách",
+    "vocabulary": [
+      {
+        "word": "炊飯器",
+        "reading": "すいはんき",
+        "meaning_vi": "nồi cơm điện"
+      },
+      {
+        "word": "電気ポット",
+        "reading": "でんきポット",
+        "meaning_vi": "bình đun giữ nhiệt"
+      },
+      {
+        "word": "電子レンジ",
+        "reading": "でんしレンジ",
+        "meaning_vi": "lò vi sóng"
+      },
+      {
+        "word": "冷凍庫",
+        "reading": "れいとうこ",
+        "meaning_vi": "ngăn đông"
+      },
+      {
+        "word": "食器棚",
+        "reading": "しょっきだな",
+        "meaning_vi": "tủ bát đĩa"
+      },
+      {
+        "word": "座布団",
+        "reading": "ざぶとん",
+        "meaning_vi": "đệm ngồi"
+      },
+      {
+        "word": "湯飲み",
+        "reading": "ゆのみ",
+        "meaning_vi": "chén uống trà"
+      },
+      {
+        "word": "流し",
+        "reading": "ながし",
+        "meaning_vi": "bồn rửa bếp"
+      }
+    ]
+  },
+  {
+    "title": "Nấu ăn và sơ chế",
+    "vocabulary": [
+      {
+        "word": "皮をむく",
+        "reading": "かわをむく",
+        "meaning_vi": "gọt vỏ"
+      },
+      {
+        "word": "刻む",
+        "reading": "きざむ",
+        "meaning_vi": "băm nhỏ"
+      },
+      {
+        "word": "薄切り",
+        "reading": "うすぎり",
+        "meaning_vi": "thái lát mỏng"
+      },
+      {
+        "word": "輪切り",
+        "reading": "わぎり",
+        "meaning_vi": "cắt khoanh tròn"
+      },
+      {
+        "word": "分量",
+        "reading": "ぶんりょう",
+        "meaning_vi": "lượng cần dùng"
+      },
+      {
+        "word": "量る",
+        "reading": "はかる",
+        "meaning_vi": "đo hoặc cân lượng"
+      },
+      {
+        "word": "解凍する",
+        "reading": "かいとうする",
+        "meaning_vi": "rã đông"
+      },
+      {
+        "word": "材料をそろえる",
+        "reading": "ざいりょうをそろえる",
+        "meaning_vi": "chuẩn bị đủ nguyên liệu"
+      }
+    ]
+  },
+  {
+    "title": "Nấu ăn và nêm nếm",
+    "vocabulary": [
+      {
+        "word": "火加減",
+        "reading": "ひかげん",
+        "meaning_vi": "mức lửa khi nấu"
+      },
+      {
+        "word": "弱火",
+        "reading": "よわび",
+        "meaning_vi": "lửa nhỏ"
+      },
+      {
+        "word": "沸騰する",
+        "reading": "ふっとうする",
+        "meaning_vi": "sôi"
+      },
+      {
+        "word": "煮込む",
+        "reading": "にこむ",
+        "meaning_vi": "hầm, ninh"
+      },
+      {
+        "word": "炒める",
+        "reading": "いためる",
+        "meaning_vi": "xào"
+      },
+      {
+        "word": "蒸す",
+        "reading": "むす",
+        "meaning_vi": "hấp"
+      },
+      {
+        "word": "味付け",
+        "reading": "あじつけ",
+        "meaning_vi": "nêm gia vị"
+      },
+      {
+        "word": "盛り付ける",
+        "reading": "もりつける",
+        "meaning_vi": "bày thức ăn ra đĩa"
+      }
+    ]
+  },
+  {
+    "title": "Quét dọn nhà cửa",
+    "vocabulary": [
+      {
+        "word": "ほこり",
+        "reading": "ほこり",
+        "meaning_vi": "bụi"
+      },
+      {
+        "word": "雑巾",
+        "reading": "ぞうきん",
+        "meaning_vi": "giẻ lau"
+      },
+      {
+        "word": "床を拭く",
+        "reading": "ゆかをふく",
+        "meaning_vi": "lau sàn"
+      },
+      {
+        "word": "掃除機をかける",
+        "reading": "そうじきをかける",
+        "meaning_vi": "hút bụi"
+      },
+      {
+        "word": "片付ける",
+        "reading": "かたづける",
+        "meaning_vi": "dọn cho gọn"
+      },
+      {
+        "word": "磨く",
+        "reading": "みがく",
+        "meaning_vi": "chà sạch, đánh bóng"
+      },
+      {
+        "word": "分別する",
+        "reading": "ぶんべつする",
+        "meaning_vi": "phân loại"
+      },
+      {
+        "word": "散らかる",
+        "reading": "ちらかる",
+        "meaning_vi": "bừa bộn"
+      }
+    ]
+  },
+  {
+    "title": "Giặt và chăm sóc quần áo",
+    "vocabulary": [
+      {
+        "word": "洗剤",
+        "reading": "せんざい",
+        "meaning_vi": "chất giặt tẩy"
+      },
+      {
+        "word": "柔軟剤",
+        "reading": "じゅうなんざい",
+        "meaning_vi": "nước xả vải"
+      },
+      {
+        "word": "脱水する",
+        "reading": "だっすいする",
+        "meaning_vi": "vắt nước"
+      },
+      {
+        "word": "干す",
+        "reading": "ほす",
+        "meaning_vi": "phơi"
+      },
+      {
+        "word": "取り込む",
+        "reading": "とりこむ",
+        "meaning_vi": "thu đồ đã phơi vào nhà"
+      },
+      {
+        "word": "たたむ",
+        "reading": "たたむ",
+        "meaning_vi": "gấp"
+      },
+      {
+        "word": "縮む",
+        "reading": "ちぢむ",
+        "meaning_vi": "co lại"
+      },
+      {
+        "word": "染み",
+        "reading": "しみ",
+        "meaning_vi": "vết ố"
+      }
+    ]
+  },
+  {
+    "title": "Chăm trẻ và thú cưng",
+    "vocabulary": [
+      {
+        "word": "世話をする",
+        "reading": "せわをする",
+        "meaning_vi": "chăm sóc"
+      },
+      {
+        "word": "寝かしつける",
+        "reading": "ねかしつける",
+        "meaning_vi": "dỗ ngủ"
+      },
+      {
+        "word": "抱っこする",
+        "reading": "だっこする",
+        "meaning_vi": "bế, ẵm"
+      },
+      {
+        "word": "いたずら",
+        "reading": "いたずら",
+        "meaning_vi": "trò nghịch"
+      },
+      {
+        "word": "しつけ",
+        "reading": "しつけ",
+        "meaning_vi": "việc dạy nề nếp"
+      },
+      {
+        "word": "かわいがる",
+        "reading": "かわいがる",
+        "meaning_vi": "yêu thương, cưng"
+      },
+      {
+        "word": "餌",
+        "reading": "えさ",
+        "meaning_vi": "thức ăn cho vật nuôi"
+      },
+      {
+        "word": "留守番",
+        "reading": "るすばん",
+        "meaning_vi": "trông nhà khi người khác vắng"
+      }
+    ]
+  },
+  {
+    "title": "Ôn tập từ vựng trong tuần",
+    "vocabulary": [
+      {
+        "word": "炊飯器",
+        "reading": "すいはんき",
+        "meaning_vi": "nồi cơm điện"
+      },
+      {
+        "word": "電気ポット",
+        "reading": "でんきポット",
+        "meaning_vi": "bình đun giữ nhiệt"
+      },
+      {
+        "word": "刻む",
+        "reading": "きざむ",
+        "meaning_vi": "băm nhỏ"
+      },
+      {
+        "word": "薄切り",
+        "reading": "うすぎり",
+        "meaning_vi": "thái lát mỏng"
+      },
+      {
+        "word": "沸騰する",
+        "reading": "ふっとうする",
+        "meaning_vi": "sôi"
+      },
+      {
+        "word": "煮込む",
+        "reading": "にこむ",
+        "meaning_vi": "hầm, ninh"
+      },
+      {
+        "word": "掃除機をかける",
+        "reading": "そうじきをかける",
+        "meaning_vi": "hút bụi"
+      },
+      {
+        "word": "片付ける",
+        "reading": "かたづける",
+        "meaning_vi": "dọn cho gọn"
+      },
+      {
+        "word": "取り込む",
+        "reading": "とりこむ",
+        "meaning_vi": "thu đồ đã phơi vào nhà"
+      },
+      {
+        "word": "たたむ",
+        "reading": "たたむ",
+        "meaning_vi": "gấp"
+      },
+      {
+        "word": "かわいがる",
+        "reading": "かわいがる",
+        "meaning_vi": "yêu thương, cưng"
+      },
+      {
+        "word": "餌",
+        "reading": "えさ",
+        "meaning_vi": "thức ăn cho vật nuôi"
+      }
+    ]
+  },
+  {
+    "title": "Lên lịch và chuẩn bị chuyến đi",
+    "vocabulary": [
+      {
+        "word": "日程",
+        "reading": "にってい",
+        "meaning_vi": "lịch trình"
+      },
+      {
+        "word": "都合",
+        "reading": "つごう",
+        "meaning_vi": "sự thuận tiện của lịch"
+      },
+      {
+        "word": "候補",
+        "reading": "こうほ",
+        "meaning_vi": "phương án đang cân nhắc"
+      },
+      {
+        "word": "変更する",
+        "reading": "へんこうする",
+        "meaning_vi": "thay đổi"
+      },
+      {
+        "word": "延期する",
+        "reading": "えんきする",
+        "meaning_vi": "dời sang dịp sau"
+      },
+      {
+        "word": "予約を入れる",
+        "reading": "よやくをいれる",
+        "meaning_vi": "đặt chỗ"
+      },
+      {
+        "word": "宿泊先",
+        "reading": "しゅくはくさき",
+        "meaning_vi": "nơi lưu trú"
+      },
+      {
+        "word": "旅費",
+        "reading": "りょひ",
+        "meaning_vi": "chi phí chuyến đi"
+      }
+    ]
+  },
+  {
+    "title": "Đi tàu và qua cổng soát vé",
+    "vocabulary": [
+      {
+        "word": "改札",
+        "reading": "かいさつ",
+        "meaning_vi": "cổng soát vé"
+      },
+      {
+        "word": "片道",
+        "reading": "かたみち",
+        "meaning_vi": "một chiều"
+      },
+      {
+        "word": "往復",
+        "reading": "おうふく",
+        "meaning_vi": "khứ hồi"
+      },
+      {
+        "word": "運賃",
+        "reading": "うんちん",
+        "meaning_vi": "tiền vé đi lại"
+      },
+      {
+        "word": "定期券",
+        "reading": "ていきけん",
+        "meaning_vi": "vé tháng hoặc vé định kỳ"
+      },
+      {
+        "word": "路線",
+        "reading": "ろせん",
+        "meaning_vi": "tuyến đường"
+      },
+      {
+        "word": "方面",
+        "reading": "ほうめん",
+        "meaning_vi": "hướng đi, khu vực phía"
+      },
+      {
+        "word": "終点",
+        "reading": "しゅうてん",
+        "meaning_vi": "điểm cuối tuyến"
+      }
+    ]
+  },
+  {
+    "title": "Đổi tuyến và xử lý khi trễ tàu",
+    "vocabulary": [
+      {
+        "word": "経由",
+        "reading": "けいゆ",
+        "meaning_vi": "qua một trạm hoặc điểm trung gian"
+      },
+      {
+        "word": "乗り換える",
+        "reading": "のりかえる",
+        "meaning_vi": "chuyển tuyến"
+      },
+      {
+        "word": "各駅停車",
+        "reading": "かくえきていしゃ",
+        "meaning_vi": "tàu dừng mọi ga"
+      },
+      {
+        "word": "急行",
+        "reading": "きゅうこう",
+        "meaning_vi": "tàu nhanh, bỏ qua một số ga"
+      },
+      {
+        "word": "遅延",
+        "reading": "ちえん",
+        "meaning_vi": "trì hoãn, chậm giờ"
+      },
+      {
+        "word": "乗り過ごす",
+        "reading": "のりすごす",
+        "meaning_vi": "đi quá ga cần xuống"
+      },
+      {
+        "word": "乗り遅れる",
+        "reading": "のりおくれる",
+        "meaning_vi": "lỡ tàu, xe do đến muộn"
+      },
+      {
+        "word": "混雑",
+        "reading": "こんざつ",
+        "meaning_vi": "đông đúc, ùn tắc"
+      }
+    ]
+  },
+  {
+    "title": "Lái xe và tìm đường",
+    "vocabulary": [
+      {
+        "word": "運転免許証",
+        "reading": "うんてんめんきょしょう",
+        "meaning_vi": "giấy phép lái xe"
+      },
+      {
+        "word": "交差点",
+        "reading": "こうさてん",
+        "meaning_vi": "giao lộ"
+      },
+      {
+        "word": "車線",
+        "reading": "しゃせん",
+        "meaning_vi": "làn đường"
+      },
+      {
+        "word": "右折",
+        "reading": "うせつ",
+        "meaning_vi": "rẽ phải"
+      },
+      {
+        "word": "左折",
+        "reading": "させつ",
+        "meaning_vi": "rẽ trái"
+      },
+      {
+        "word": "一方通行",
+        "reading": "いっぽうつうこう",
+        "meaning_vi": "đường một chiều"
+      },
+      {
+        "word": "徐行する",
+        "reading": "じょこうする",
+        "meaning_vi": "chạy chậm"
+      },
+      {
+        "word": "標識",
+        "reading": "ひょうしき",
+        "meaning_vi": "biển báo"
+      }
+    ]
+  },
+  {
+    "title": "Đỗ xe và xử lý trên đường",
+    "vocabulary": [
+      {
+        "word": "駐車場",
+        "reading": "ちゅうしゃじょう",
+        "meaning_vi": "bãi đỗ xe"
+      },
+      {
+        "word": "渋滞",
+        "reading": "じゅうたい",
+        "meaning_vi": "ùn tắc giao thông"
+      },
+      {
+        "word": "追い越す",
+        "reading": "おいこす",
+        "meaning_vi": "vượt qua xe phía trước"
+      },
+      {
+        "word": "給油する",
+        "reading": "きゅうゆする",
+        "meaning_vi": "đổ nhiên liệu"
+      },
+      {
+        "word": "高速道路",
+        "reading": "こうそくどうろ",
+        "meaning_vi": "đường cao tốc"
+      },
+      {
+        "word": "駐車違反",
+        "reading": "ちゅうしゃいはん",
+        "meaning_vi": "vi phạm quy định đỗ xe"
+      },
+      {
+        "word": "故障",
+        "reading": "こしょう",
+        "meaning_vi": "hỏng hóc"
+      },
+      {
+        "word": "ブレーキをかける",
+        "reading": "ブレーキをかける",
+        "meaning_vi": "đạp phanh"
+      }
+    ]
+  },
+  {
+    "title": "Ngân hàng, bưu điện và việc vặt",
+    "vocabulary": [
+      {
+        "word": "振り込む",
+        "reading": "ふりこむ",
+        "meaning_vi": "chuyển tiền vào tài khoản"
+      },
+      {
+        "word": "引き出す",
+        "reading": "ひきだす",
+        "meaning_vi": "rút tiền"
+      },
+      {
+        "word": "預ける",
+        "reading": "あずける",
+        "meaning_vi": "gửi tiền, gửi giữ"
+      },
+      {
+        "word": "口座",
+        "reading": "こうざ",
+        "meaning_vi": "tài khoản ngân hàng"
+      },
+      {
+        "word": "窓口",
+        "reading": "まどぐち",
+        "meaning_vi": "quầy giao dịch"
+      },
+      {
+        "word": "書留",
+        "reading": "かきとめ",
+        "meaning_vi": "thư bảo đảm"
+      },
+      {
+        "word": "送料",
+        "reading": "そうりょう",
+        "meaning_vi": "phí gửi hàng"
+      },
+      {
+        "word": "受け取る",
+        "reading": "うけとる",
+        "meaning_vi": "nhận, lấy hàng"
+      }
+    ]
+  },
+  {
+    "title": "Ôn tập từ vựng trong tuần",
+    "vocabulary": [
+      {
+        "word": "日程",
+        "reading": "にってい",
+        "meaning_vi": "lịch trình"
+      },
+      {
+        "word": "都合",
+        "reading": "つごう",
+        "meaning_vi": "sự thuận tiện của lịch"
+      },
+      {
+        "word": "片道",
+        "reading": "かたみち",
+        "meaning_vi": "một chiều"
+      },
+      {
+        "word": "往復",
+        "reading": "おうふく",
+        "meaning_vi": "khứ hồi"
+      },
+      {
+        "word": "各駅停車",
+        "reading": "かくえきていしゃ",
+        "meaning_vi": "tàu dừng mọi ga"
+      },
+      {
+        "word": "急行",
+        "reading": "きゅうこう",
+        "meaning_vi": "tàu nhanh, bỏ qua một số ga"
+      },
+      {
+        "word": "右折",
+        "reading": "うせつ",
+        "meaning_vi": "rẽ phải"
+      },
+      {
+        "word": "左折",
+        "reading": "させつ",
+        "meaning_vi": "rẽ trái"
+      },
+      {
+        "word": "高速道路",
+        "reading": "こうそくどうろ",
+        "meaning_vi": "đường cao tốc"
+      },
+      {
+        "word": "駐車違反",
+        "reading": "ちゅうしゃいはん",
+        "meaning_vi": "vi phạm quy định đỗ xe"
+      },
+      {
+        "word": "書留",
+        "reading": "かきとめ",
+        "meaning_vi": "thư bảo đảm"
+      },
+      {
+        "word": "送料",
+        "reading": "そうりょう",
+        "meaning_vi": "phí gửi hàng"
+      }
+    ]
+  },
+  {
+    "title": "Rủ đi chơi và hẹn gặp",
+    "vocabulary": [
+      {
+        "word": "誘う",
+        "reading": "さそう",
+        "meaning_vi": "rủ, mời"
+      },
+      {
+        "word": "待ち合わせ",
+        "reading": "まちあわせ",
+        "meaning_vi": "cuộc hẹn gặp"
+      },
+      {
+        "word": "連絡を取る",
+        "reading": "れんらくをとる",
+        "meaning_vi": "liên lạc với nhau"
+      },
+      {
+        "word": "約束を取り消す",
+        "reading": "やくそくをとりけす",
+        "meaning_vi": "hủy cuộc hẹn"
+      },
+      {
+        "word": "付き合う",
+        "reading": "つきあう",
+        "meaning_vi": "hẹn hò, giao du"
+      },
+      {
+        "word": "気が合う",
+        "reading": "きがあう",
+        "meaning_vi": "hợp tính"
+      },
+      {
+        "word": "付き添う",
+        "reading": "つきそう",
+        "meaning_vi": "đi cùng để hỗ trợ"
+      },
+      {
+        "word": "打ち合わせる",
+        "reading": "うちあわせる",
+        "meaning_vi": "trao đổi trước để thống nhất"
+      }
+    ]
+  },
+  {
+    "title": "Sửa soạn ra ngoài",
+    "vocabulary": [
+      {
+        "word": "身支度",
+        "reading": "みじたく",
+        "meaning_vi": "việc chuẩn bị diện mạo"
+      },
+      {
+        "word": "着替える",
+        "reading": "きがえる",
+        "meaning_vi": "thay quần áo"
+      },
+      {
+        "word": "化粧をする",
+        "reading": "けしょうをする",
+        "meaning_vi": "trang điểm"
+      },
+      {
+        "word": "髪をとかす",
+        "reading": "かみをとかす",
+        "meaning_vi": "chải tóc"
+      },
+      {
+        "word": "身だしなみ",
+        "reading": "みだしなみ",
+        "meaning_vi": "tác phong gọn gàng, chỉnh tề"
+      },
+      {
+        "word": "持ち物",
+        "reading": "もちもの",
+        "meaning_vi": "đồ cần mang"
+      },
+      {
+        "word": "詰める",
+        "reading": "つめる",
+        "meaning_vi": "xếp đầy, nhét vào"
+      },
+      {
+        "word": "念のため",
+        "reading": "ねんのため",
+        "meaning_vi": "để đề phòng"
+      }
+    ]
+  },
+  {
+    "title": "Thử đồ và mua sắm",
+    "vocabulary": [
+      {
+        "word": "試着",
+        "reading": "しちゃく",
+        "meaning_vi": "mặc thử"
+      },
+      {
+        "word": "似合う",
+        "reading": "にあう",
+        "meaning_vi": "hợp với người mặc"
+      },
+      {
+        "word": "気に入る",
+        "reading": "きにいる",
+        "meaning_vi": "ưng ý"
+      },
+      {
+        "word": "値札",
+        "reading": "ねふだ",
+        "meaning_vi": "nhãn giá"
+      },
+      {
+        "word": "割引",
+        "reading": "わりびき",
+        "meaning_vi": "giảm giá"
+      },
+      {
+        "word": "売り切れる",
+        "reading": "うりきれる",
+        "meaning_vi": "bán hết"
+      },
+      {
+        "word": "交換",
+        "reading": "こうかん",
+        "meaning_vi": "đổi hàng"
+      },
+      {
+        "word": "返品",
+        "reading": "へんぴん",
+        "meaning_vi": "trả lại hàng"
+      }
+    ]
+  },
+  {
+    "title": "Đi ăn và gọi món",
+    "vocabulary": [
+      {
+        "word": "外食",
+        "reading": "がいしょく",
+        "meaning_vi": "ăn ở ngoài"
+      },
+      {
+        "word": "注文",
+        "reading": "ちゅうもん",
+        "meaning_vi": "gọi món, đặt hàng"
+      },
+      {
+        "word": "お勧め",
+        "reading": "おすすめ",
+        "meaning_vi": "món được gợi ý"
+      },
+      {
+        "word": "定食",
+        "reading": "ていしょく",
+        "meaning_vi": "suất ăn theo thực đơn cố định"
+      },
+      {
+        "word": "おかわり",
+        "reading": "おかわり",
+        "meaning_vi": "thêm một phần nữa"
+      },
+      {
+        "word": "品切れ",
+        "reading": "しなぎれ",
+        "meaning_vi": "hết món, hết hàng"
+      },
+      {
+        "word": "持ち帰り",
+        "reading": "もちかえり",
+        "meaning_vi": "mang về"
+      },
+      {
+        "word": "別々に頼む",
+        "reading": "べつべつにたのむ",
+        "meaning_vi": "gọi riêng từng người"
+      }
+    ]
+  },
+  {
+    "title": "Uống rượu và giao lưu",
+    "vocabulary": [
+      {
+        "word": "飲み会",
+        "reading": "のみかい",
+        "meaning_vi": "buổi tụ tập uống rượu"
+      },
+      {
+        "word": "乾杯",
+        "reading": "かんぱい",
+        "meaning_vi": "nâng ly"
+      },
+      {
+        "word": "注ぐ",
+        "reading": "つぐ",
+        "meaning_vi": "rót đồ uống"
+      },
+      {
+        "word": "酔う",
+        "reading": "よう",
+        "meaning_vi": "say"
+      },
+      {
+        "word": "酔いがさめる",
+        "reading": "よいがさめる",
+        "meaning_vi": "tỉnh rượu"
+      },
+      {
+        "word": "二日酔い",
+        "reading": "ふつかよい",
+        "meaning_vi": "mệt do uống rượu từ hôm trước"
+      },
+      {
+        "word": "おつまみ",
+        "reading": "おつまみ",
+        "meaning_vi": "món nhắm"
+      },
+      {
+        "word": "飲み放題",
+        "reading": "のみほうだい",
+        "meaning_vi": "uống không giới hạn theo gói"
+      }
+    ]
+  },
+  {
+    "title": "Thanh toán và chia hóa đơn",
+    "vocabulary": [
+      {
+        "word": "会計",
+        "reading": "かいけい",
+        "meaning_vi": "tính tiền, thanh toán"
+      },
+      {
+        "word": "割り勘",
+        "reading": "わりかん",
+        "meaning_vi": "chia tiền đều"
+      },
+      {
+        "word": "現金",
+        "reading": "げんきん",
+        "meaning_vi": "tiền mặt"
+      },
+      {
+        "word": "小銭",
+        "reading": "こぜに",
+        "meaning_vi": "tiền lẻ, tiền xu"
+      },
+      {
+        "word": "釣り銭",
+        "reading": "つりせん",
+        "meaning_vi": "tiền thối lại"
+      },
+      {
+        "word": "領収書",
+        "reading": "りょうしゅうしょ",
+        "meaning_vi": "biên nhận"
+      },
+      {
+        "word": "立て替える",
+        "reading": "たてかえる",
+        "meaning_vi": "trả hộ trước rồi nhận lại"
+      },
+      {
+        "word": "無駄遣い",
+        "reading": "むだづかい",
+        "meaning_vi": "tiêu xài lãng phí"
+      }
+    ]
+  },
+  {
+    "title": "Ôn tập từ vựng trong tuần",
+    "vocabulary": [
+      {
+        "word": "誘う",
+        "reading": "さそう",
+        "meaning_vi": "rủ, mời"
+      },
+      {
+        "word": "待ち合わせ",
+        "reading": "まちあわせ",
+        "meaning_vi": "cuộc hẹn gặp"
+      },
+      {
+        "word": "着替える",
+        "reading": "きがえる",
+        "meaning_vi": "thay quần áo"
+      },
+      {
+        "word": "化粧をする",
+        "reading": "けしょうをする",
+        "meaning_vi": "trang điểm"
+      },
+      {
+        "word": "気に入る",
+        "reading": "きにいる",
+        "meaning_vi": "ưng ý"
+      },
+      {
+        "word": "値札",
+        "reading": "ねふだ",
+        "meaning_vi": "nhãn giá"
+      },
+      {
+        "word": "定食",
+        "reading": "ていしょく",
+        "meaning_vi": "suất ăn theo thực đơn cố định"
+      },
+      {
+        "word": "おかわり",
+        "reading": "おかわり",
+        "meaning_vi": "thêm một phần nữa"
+      },
+      {
+        "word": "酔いがさめる",
+        "reading": "よいがさめる",
+        "meaning_vi": "tỉnh rượu"
+      },
+      {
+        "word": "二日酔い",
+        "reading": "ふつかよい",
+        "meaning_vi": "mệt do uống rượu từ hôm trước"
+      },
+      {
+        "word": "領収書",
+        "reading": "りょうしゅうしょ",
+        "meaning_vi": "biên nhận"
+      },
+      {
+        "word": "立て替える",
+        "reading": "たてかえる",
+        "meaning_vi": "trả hộ trước rồi nhận lại"
+      }
+    ]
+  },
+  {
+    "title": "Trường học và thủ tục nhập học",
+    "vocabulary": [
+      {
+        "word": "入学",
+        "reading": "にゅうがく",
+        "meaning_vi": "nhập học"
+      },
+      {
+        "word": "願書",
+        "reading": "がんしょ",
+        "meaning_vi": "đơn dự tuyển"
+      },
+      {
+        "word": "受験",
+        "reading": "じゅけん",
+        "meaning_vi": "dự thi"
+      },
+      {
+        "word": "入学金",
+        "reading": "にゅうがくきん",
+        "meaning_vi": "phí nhập học"
+      },
+      {
+        "word": "授業料",
+        "reading": "じゅぎょうりょう",
+        "meaning_vi": "học phí"
+      },
+      {
+        "word": "専攻",
+        "reading": "せんこう",
+        "meaning_vi": "chuyên ngành"
+      },
+      {
+        "word": "学期",
+        "reading": "がっき",
+        "meaning_vi": "học kỳ"
+      },
+      {
+        "word": "履修",
+        "reading": "りしゅう",
+        "meaning_vi": "đăng ký và học một môn"
+      }
+    ]
+  },
+  {
+    "title": "Bài giảng và học trên lớp",
+    "vocabulary": [
+      {
+        "word": "講義",
+        "reading": "こうぎ",
+        "meaning_vi": "bài giảng"
+      },
+      {
+        "word": "受講",
+        "reading": "じゅこう",
+        "meaning_vi": "tham dự buổi hoặc khóa học"
+      },
+      {
+        "word": "出席",
+        "reading": "しゅっせき",
+        "meaning_vi": "có mặt"
+      },
+      {
+        "word": "欠席",
+        "reading": "けっせき",
+        "meaning_vi": "vắng mặt"
+      },
+      {
+        "word": "遅刻",
+        "reading": "ちこく",
+        "meaning_vi": "đến muộn"
+      },
+      {
+        "word": "板書",
+        "reading": "ばんしょ",
+        "meaning_vi": "nội dung viết trên bảng"
+      },
+      {
+        "word": "予習",
+        "reading": "よしゅう",
+        "meaning_vi": "chuẩn bị bài trước"
+      },
+      {
+        "word": "復習",
+        "reading": "ふくしゅう",
+        "meaning_vi": "ôn lại bài"
+      }
+    ]
+  },
+  {
+    "title": "Bài tập, kỳ thi và kết quả",
+    "vocabulary": [
+      {
+        "word": "課題",
+        "reading": "かだい",
+        "meaning_vi": "bài tập, nhiệm vụ"
+      },
+      {
+        "word": "提出",
+        "reading": "ていしゅつ",
+        "meaning_vi": "nộp bài hoặc giấy tờ"
+      },
+      {
+        "word": "締め切り",
+        "reading": "しめきり",
+        "meaning_vi": "hạn chót"
+      },
+      {
+        "word": "成績",
+        "reading": "せいせき",
+        "meaning_vi": "kết quả học tập"
+      },
+      {
+        "word": "採点",
+        "reading": "さいてん",
+        "meaning_vi": "chấm điểm"
+      },
+      {
+        "word": "合格",
+        "reading": "ごうかく",
+        "meaning_vi": "thi đỗ"
+      },
+      {
+        "word": "追試",
+        "reading": "ついし",
+        "meaning_vi": "thi bổ sung"
+      },
+      {
+        "word": "単位",
+        "reading": "たんい",
+        "meaning_vi": "tín chỉ"
+      }
+    ]
+  },
+  {
+    "title": "Công việc và ca làm",
+    "vocabulary": [
+      {
+        "word": "勤務",
+        "reading": "きんむ",
+        "meaning_vi": "làm việc, công tác"
+      },
+      {
+        "word": "業務",
+        "reading": "ぎょうむ",
+        "meaning_vi": "công việc, nghiệp vụ"
+      },
+      {
+        "word": "担当",
+        "reading": "たんとう",
+        "meaning_vi": "phụ trách"
+      },
+      {
+        "word": "交代",
+        "reading": "こうたい",
+        "meaning_vi": "thay ca, thay phiên"
+      },
+      {
+        "word": "残業",
+        "reading": "ざんぎょう",
+        "meaning_vi": "làm ngoài giờ"
+      },
+      {
+        "word": "早退",
+        "reading": "そうたい",
+        "meaning_vi": "về sớm giữa buổi"
+      },
+      {
+        "word": "報告",
+        "reading": "ほうこく",
+        "meaning_vi": "báo cáo"
+      },
+      {
+        "word": "引き継ぐ",
+        "reading": "ひきつぐ",
+        "meaning_vi": "bàn giao, tiếp nhận công việc"
+      }
+    ]
+  },
+  {
+    "title": "Máy tính và tệp dữ liệu",
+    "vocabulary": [
+      {
+        "word": "入力",
+        "reading": "にゅうりょく",
+        "meaning_vi": "nhập dữ liệu"
+      },
+      {
+        "word": "保存",
+        "reading": "ほぞん",
+        "meaning_vi": "lưu dữ liệu"
+      },
+      {
+        "word": "削除",
+        "reading": "さくじょ",
+        "meaning_vi": "xóa dữ liệu"
+      },
+      {
+        "word": "設定",
+        "reading": "せってい",
+        "meaning_vi": "thiết lập"
+      },
+      {
+        "word": "接続",
+        "reading": "せつぞく",
+        "meaning_vi": "kết nối"
+      },
+      {
+        "word": "操作",
+        "reading": "そうさ",
+        "meaning_vi": "thao tác"
+      },
+      {
+        "word": "画面",
+        "reading": "がめん",
+        "meaning_vi": "màn hình"
+      },
+      {
+        "word": "印刷",
+        "reading": "いんさつ",
+        "meaning_vi": "in ấn"
+      }
+    ]
+  },
+  {
+    "title": "Gửi và trả lời email",
+    "vocabulary": [
+      {
+        "word": "宛先",
+        "reading": "あてさき",
+        "meaning_vi": "địa chỉ người nhận"
+      },
+      {
+        "word": "件名",
+        "reading": "けんめい",
+        "meaning_vi": "tiêu đề thư"
+      },
+      {
+        "word": "本文",
+        "reading": "ほんぶん",
+        "meaning_vi": "nội dung chính"
+      },
+      {
+        "word": "添付",
+        "reading": "てんぷ",
+        "meaning_vi": "đính kèm"
+      },
+      {
+        "word": "返信",
+        "reading": "へんしん",
+        "meaning_vi": "trả lời thư"
+      },
+      {
+        "word": "転送",
+        "reading": "てんそう",
+        "meaning_vi": "chuyển tiếp"
+      },
+      {
+        "word": "送信",
+        "reading": "そうしん",
+        "meaning_vi": "gửi thư hoặc dữ liệu"
+      },
+      {
+        "word": "受信",
+        "reading": "じゅしん",
+        "meaning_vi": "nhận thư hoặc dữ liệu"
+      }
+    ]
+  },
+  {
+    "title": "Ôn tập từ vựng trong tuần",
+    "vocabulary": [
+      {
+        "word": "入学",
+        "reading": "にゅうがく",
+        "meaning_vi": "nhập học"
+      },
+      {
+        "word": "願書",
+        "reading": "がんしょ",
+        "meaning_vi": "đơn dự tuyển"
+      },
+      {
+        "word": "受講",
+        "reading": "じゅこう",
+        "meaning_vi": "tham dự buổi hoặc khóa học"
+      },
+      {
+        "word": "出席",
+        "reading": "しゅっせき",
+        "meaning_vi": "có mặt"
+      },
+      {
+        "word": "締め切り",
+        "reading": "しめきり",
+        "meaning_vi": "hạn chót"
+      },
+      {
+        "word": "成績",
+        "reading": "せいせき",
+        "meaning_vi": "kết quả học tập"
+      },
+      {
+        "word": "交代",
+        "reading": "こうたい",
+        "meaning_vi": "thay ca, thay phiên"
+      },
+      {
+        "word": "残業",
+        "reading": "ざんぎょう",
+        "meaning_vi": "làm ngoài giờ"
+      },
+      {
+        "word": "接続",
+        "reading": "せつぞく",
+        "meaning_vi": "kết nối"
+      },
+      {
+        "word": "操作",
+        "reading": "そうさ",
+        "meaning_vi": "thao tác"
+      },
+      {
+        "word": "転送",
+        "reading": "てんそう",
+        "meaning_vi": "chuyển tiếp"
+      },
+      {
+        "word": "送信",
+        "reading": "そうしん",
+        "meaning_vi": "gửi thư hoặc dữ liệu"
+      }
+    ]
+  },
+  {
+    "title": "Gia đình và các mối quan hệ",
+    "vocabulary": [
+      {
+        "word": "親戚",
+        "reading": "しんせき",
+        "meaning_vi": "họ hàng"
+      },
+      {
+        "word": "知り合い",
+        "reading": "しりあい",
+        "meaning_vi": "người quen"
+      },
+      {
+        "word": "同僚",
+        "reading": "どうりょう",
+        "meaning_vi": "đồng nghiệp"
+      },
+      {
+        "word": "上司",
+        "reading": "じょうし",
+        "meaning_vi": "cấp trên"
+      },
+      {
+        "word": "部下",
+        "reading": "ぶか",
+        "meaning_vi": "cấp dưới"
+      },
+      {
+        "word": "仲良し",
+        "reading": "なかよし",
+        "meaning_vi": "bạn thân, người thân thiết"
+      },
+      {
+        "word": "幼なじみ",
+        "reading": "おさななじみ",
+        "meaning_vi": "bạn từ thuở nhỏ"
+      },
+      {
+        "word": "近所付き合い",
+        "reading": "きんじょづきあい",
+        "meaning_vi": "giao tiếp với hàng xóm"
+      }
+    ]
+  },
+  {
+    "title": "Chào hỏi và giao tiếp lịch sự",
+    "vocabulary": [
+      {
+        "word": "挨拶",
+        "reading": "あいさつ",
+        "meaning_vi": "lời chào, việc chào hỏi"
+      },
+      {
+        "word": "お辞儀",
+        "reading": "おじぎ",
+        "meaning_vi": "cúi chào"
+      },
+      {
+        "word": "見送る",
+        "reading": "みおくる",
+        "meaning_vi": "tiễn"
+      },
+      {
+        "word": "迎える",
+        "reading": "むかえる",
+        "meaning_vi": "đón"
+      },
+      {
+        "word": "名乗る",
+        "reading": "なのる",
+        "meaning_vi": "xưng tên"
+      },
+      {
+        "word": "遠慮する",
+        "reading": "えんりょする",
+        "meaning_vi": "giữ ý, ngại hoặc từ chối lịch sự"
+      },
+      {
+        "word": "失礼する",
+        "reading": "しつれいする",
+        "meaning_vi": "xin phép vào hoặc ra về"
+      },
+      {
+        "word": "気を遣う",
+        "reading": "きをつかう",
+        "meaning_vi": "để ý đến cảm xúc người khác"
+      }
+    ]
+  },
+  {
+    "title": "Nói về tính cách",
+    "vocabulary": [
+      {
+        "word": "素直",
+        "reading": "すなお",
+        "meaning_vi": "thật thà, dễ tiếp thu"
+      },
+      {
+        "word": "気さく",
+        "reading": "きさく",
+        "meaning_vi": "cởi mở, dễ gần"
+      },
+      {
+        "word": "まじめ",
+        "reading": "まじめ",
+        "meaning_vi": "nghiêm túc"
+      },
+      {
+        "word": "短気",
+        "reading": "たんき",
+        "meaning_vi": "nóng tính"
+      },
+      {
+        "word": "勝手",
+        "reading": "かって",
+        "meaning_vi": "tùy tiện, theo ý mình"
+      },
+      {
+        "word": "頑固",
+        "reading": "がんこ",
+        "meaning_vi": "cứng đầu, bảo thủ"
+      },
+      {
+        "word": "おとなしい",
+        "reading": "おとなしい",
+        "meaning_vi": "hiền, ít nói"
+      },
+      {
+        "word": "面倒見がいい",
+        "reading": "めんどうみがいい",
+        "meaning_vi": "hay quan tâm và giúp đỡ người khác"
+      }
+    ]
+  },
+  {
+    "title": "Triệu chứng và chăm sóc sức khỏe",
+    "vocabulary": [
+      {
+        "word": "症状",
+        "reading": "しょうじょう",
+        "meaning_vi": "triệu chứng"
+      },
+      {
+        "word": "診察",
+        "reading": "しんさつ",
+        "meaning_vi": "khám bệnh"
+      },
+      {
+        "word": "治療",
+        "reading": "ちりょう",
+        "meaning_vi": "điều trị"
+      },
+      {
+        "word": "処方",
+        "reading": "しょほう",
+        "meaning_vi": "kê đơn"
+      },
+      {
+        "word": "回復",
+        "reading": "かいふく",
+        "meaning_vi": "hồi phục"
+      },
+      {
+        "word": "食欲",
+        "reading": "しょくよく",
+        "meaning_vi": "cảm giác muốn ăn"
+      },
+      {
+        "word": "めまい",
+        "reading": "めまい",
+        "meaning_vi": "chóng mặt"
+      },
+      {
+        "word": "吐き気",
+        "reading": "はきけ",
+        "meaning_vi": "buồn nôn"
+      }
+    ]
+  },
+  {
+    "title": "Miêu tả cảm giác cơ thể",
+    "vocabulary": [
+      {
+        "word": "しびれる",
+        "reading": "しびれる",
+        "meaning_vi": "bị tê"
+      },
+      {
+        "word": "むくむ",
+        "reading": "むくむ",
+        "meaning_vi": "bị phù, sưng do giữ nước"
+      },
+      {
+        "word": "かゆい",
+        "reading": "かゆい",
+        "meaning_vi": "ngứa"
+      },
+      {
+        "word": "ひりひりする",
+        "reading": "ひりひりする",
+        "meaning_vi": "cảm thấy rát"
+      },
+      {
+        "word": "だるい",
+        "reading": "だるい",
+        "meaning_vi": "uể oải"
+      },
+      {
+        "word": "息切れ",
+        "reading": "いきぎれ",
+        "meaning_vi": "hụt hơi"
+      },
+      {
+        "word": "肩がこる",
+        "reading": "かたがこる",
+        "meaning_vi": "mỏi cứng vai"
+      },
+      {
+        "word": "汗ばむ",
+        "reading": "あせばむ",
+        "meaning_vi": "hơi đổ mồ hôi"
+      }
+    ]
+  },
+  {
+    "title": "Nói về dáng vẻ và trạng thái",
+    "vocabulary": [
+      {
+        "word": "落ち着く",
+        "reading": "おちつく",
+        "meaning_vi": "bình tĩnh lại, ổn định"
+      },
+      {
+        "word": "乱れる",
+        "reading": "みだれる",
+        "meaning_vi": "xộc xệch, rối loạn"
+      },
+      {
+        "word": "傾く",
+        "reading": "かたむく",
+        "meaning_vi": "nghiêng"
+      },
+      {
+        "word": "へこむ",
+        "reading": "へこむ",
+        "meaning_vi": "lõm xuống, nản lòng"
+      },
+      {
+        "word": "くたびれる",
+        "reading": "くたびれる",
+        "meaning_vi": "mệt rã rời"
+      },
+      {
+        "word": "色あせる",
+        "reading": "いろあせる",
+        "meaning_vi": "phai màu"
+      },
+      {
+        "word": "しわが寄る",
+        "reading": "しわがよる",
+        "meaning_vi": "bị nhăn"
+      },
+      {
+        "word": "ふくらむ",
+        "reading": "ふくらむ",
+        "meaning_vi": "phồng lên"
+      }
+    ]
+  },
+  {
+    "title": "Ôn tập từ vựng trong tuần",
+    "vocabulary": [
+      {
+        "word": "親戚",
+        "reading": "しんせき",
+        "meaning_vi": "họ hàng"
+      },
+      {
+        "word": "知り合い",
+        "reading": "しりあい",
+        "meaning_vi": "người quen"
+      },
+      {
+        "word": "お辞儀",
+        "reading": "おじぎ",
+        "meaning_vi": "cúi chào"
+      },
+      {
+        "word": "見送る",
+        "reading": "みおくる",
+        "meaning_vi": "tiễn"
+      },
+      {
+        "word": "まじめ",
+        "reading": "まじめ",
+        "meaning_vi": "nghiêm túc"
+      },
+      {
+        "word": "短気",
+        "reading": "たんき",
+        "meaning_vi": "nóng tính"
+      },
+      {
+        "word": "処方",
+        "reading": "しょほう",
+        "meaning_vi": "kê đơn"
+      },
+      {
+        "word": "回復",
+        "reading": "かいふく",
+        "meaning_vi": "hồi phục"
+      },
+      {
+        "word": "だるい",
+        "reading": "だるい",
+        "meaning_vi": "uể oải"
+      },
+      {
+        "word": "息切れ",
+        "reading": "いきぎれ",
+        "meaning_vi": "hụt hơi"
+      },
+      {
+        "word": "色あせる",
+        "reading": "いろあせる",
+        "meaning_vi": "phai màu"
+      },
+      {
+        "word": "しわが寄る",
+        "reading": "しわがよる",
+        "meaning_vi": "bị nhăn"
+      }
+    ]
+  },
+  {
+    "title": "Phó từ chỉ mức độ và diễn biến",
+    "vocabulary": [
+      {
+        "word": "かなり",
+        "reading": "かなり",
+        "meaning_vi": "khá, đáng kể"
+      },
+      {
+        "word": "だいぶ",
+        "reading": "だいぶ",
+        "meaning_vi": "khá nhiều, khác trước đáng kể"
+      },
+      {
+        "word": "急に",
+        "reading": "きゅうに",
+        "meaning_vi": "đột ngột"
+      },
+      {
+        "word": "ようやく",
+        "reading": "ようやく",
+        "meaning_vi": "cuối cùng cũng"
+      },
+      {
+        "word": "ついに",
+        "reading": "ついに",
+        "meaning_vi": "rốt cuộc, cuối cùng"
+      },
+      {
+        "word": "次第に",
+        "reading": "しだいに",
+        "meaning_vi": "dần dần"
+      },
+      {
+        "word": "せっかく",
+        "reading": "せっかく",
+        "meaning_vi": "hết công hoặc có dịp hiếm"
+      },
+      {
+        "word": "たまたま",
+        "reading": "たまたま",
+        "meaning_vi": "tình cờ"
+      }
+    ]
+  },
+  {
+    "title": "Phó từ chỉ cách thức và trạng thái",
+    "vocabulary": [
+      {
+        "word": "ちゃんと",
+        "reading": "ちゃんと",
+        "meaning_vi": "đàng hoàng, đúng cách"
+      },
+      {
+        "word": "うっかり",
+        "reading": "うっかり",
+        "meaning_vi": "lỡ do sơ ý"
+      },
+      {
+        "word": "すっかり",
+        "reading": "すっかり",
+        "meaning_vi": "hoàn toàn"
+      },
+      {
+        "word": "そっと",
+        "reading": "そっと",
+        "meaning_vi": "nhẹ nhàng, khẽ"
+      },
+      {
+        "word": "わざと",
+        "reading": "わざと",
+        "meaning_vi": "cố ý"
+      },
+      {
+        "word": "さっそく",
+        "reading": "さっそく",
+        "meaning_vi": "ngay sau đó"
+      },
+      {
+        "word": "どうしても",
+        "reading": "どうしても",
+        "meaning_vi": "dù thế nào cũng"
+      },
+      {
+        "word": "思わず",
+        "reading": "おもわず",
+        "meaning_vi": "bất giác, vô thức"
+      }
+    ]
+  },
+  {
+    "title": "Từ tượng thanh và tượng hình",
+    "vocabulary": [
+      {
+        "word": "どきどき",
+        "reading": "どきどき",
+        "meaning_vi": "tim đập thình thịch"
+      },
+      {
+        "word": "わくわく",
+        "reading": "わくわく",
+        "meaning_vi": "háo hức"
+      },
+      {
+        "word": "いらいら",
+        "reading": "いらいら",
+        "meaning_vi": "bực bội"
+      },
+      {
+        "word": "ぐっすり",
+        "reading": "ぐっすり",
+        "meaning_vi": "ngủ say"
+      },
+      {
+        "word": "すっきり",
+        "reading": "すっきり",
+        "meaning_vi": "nhẹ nhõm, gọn gàng"
+      },
+      {
+        "word": "がっかり",
+        "reading": "がっかり",
+        "meaning_vi": "thất vọng"
+      },
+      {
+        "word": "ぺこぺこ",
+        "reading": "ぺこぺこ",
+        "meaning_vi": "đói meo, bụng lép"
+      },
+      {
+        "word": "きらきら",
+        "reading": "きらきら",
+        "meaning_vi": "lấp lánh"
+      }
+    ]
+  },
+  {
+    "title": "Động từ ghép",
+    "vocabulary": [
+      {
+        "word": "見直す",
+        "reading": "みなおす",
+        "meaning_vi": "xem lại, đánh giá lại"
+      },
+      {
+        "word": "取り消す",
+        "reading": "とりけす",
+        "meaning_vi": "hủy bỏ"
+      },
+      {
+        "word": "書き直す",
+        "reading": "かきなおす",
+        "meaning_vi": "viết lại"
+      },
+      {
+        "word": "言い出す",
+        "reading": "いいだす",
+        "meaning_vi": "bắt đầu nói hoặc đề xuất"
+      },
+      {
+        "word": "飛び出す",
+        "reading": "とびだす",
+        "meaning_vi": "lao ra"
+      },
+      {
+        "word": "売り出す",
+        "reading": "うりだす",
+        "meaning_vi": "bắt đầu mở bán"
+      },
+      {
+        "word": "話し合う",
+        "reading": "はなしあう",
+        "meaning_vi": "trao đổi với nhau"
+      },
+      {
+        "word": "申し込む",
+        "reading": "もうしこむ",
+        "meaning_vi": "đăng ký"
+      }
+    ]
+  },
+  {
+    "title": "Động từ nhiều nghĩa và kết hợp thường gặp",
+    "vocabulary": [
+      {
+        "word": "電話をかける",
+        "reading": "でんわをかける",
+        "meaning_vi": "gọi điện"
+      },
+      {
+        "word": "鍵をかける",
+        "reading": "かぎをかける",
+        "meaning_vi": "khóa cửa"
+      },
+      {
+        "word": "保険に入る",
+        "reading": "ほけんにはいる",
+        "meaning_vi": "tham gia bảo hiểm"
+      },
+      {
+        "word": "予定が入る",
+        "reading": "よていがはいる",
+        "meaning_vi": "có lịch được thêm vào"
+      },
+      {
+        "word": "連絡がつく",
+        "reading": "れんらくがつく",
+        "meaning_vi": "liên lạc được"
+      },
+      {
+        "word": "差がつく",
+        "reading": "さがつく",
+        "meaning_vi": "xuất hiện chênh lệch"
+      },
+      {
+        "word": "時間を取る",
+        "reading": "じかんをとる",
+        "meaning_vi": "dành thời gian"
+      },
+      {
+        "word": "席を取る",
+        "reading": "せきをとる",
+        "meaning_vi": "giữ chỗ"
+      }
+    ]
+  },
+  {
+    "title": "Động từ nhiều nghĩa trong tình huống khác",
+    "vocabulary": [
+      {
+        "word": "声を出す",
+        "reading": "こえをだす",
+        "meaning_vi": "cất tiếng"
+      },
+      {
+        "word": "結論を出す",
+        "reading": "けつろんをだす",
+        "meaning_vi": "đưa ra kết luận"
+      },
+      {
+        "word": "風邪をひく",
+        "reading": "かぜをひく",
+        "meaning_vi": "bị cảm"
+      },
+      {
+        "word": "辞書を引く",
+        "reading": "じしょをひく",
+        "meaning_vi": "tra từ điển"
+      },
+      {
+        "word": "授業を受ける",
+        "reading": "じゅぎょうをうける",
+        "meaning_vi": "tham dự buổi học"
+      },
+      {
+        "word": "影響を受ける",
+        "reading": "えいきょうをうける",
+        "meaning_vi": "chịu ảnh hưởng"
+      },
+      {
+        "word": "時間がたつ",
+        "reading": "じかんがたつ",
+        "meaning_vi": "thời gian trôi qua"
+      },
+      {
+        "word": "役に立つ",
+        "reading": "やくにたつ",
+        "meaning_vi": "có ích"
+      }
+    ]
+  },
+  {
+    "title": "Ôn tập từ vựng trong tuần",
+    "vocabulary": [
+      {
+        "word": "かなり",
+        "reading": "かなり",
+        "meaning_vi": "khá, đáng kể"
+      },
+      {
+        "word": "だいぶ",
+        "reading": "だいぶ",
+        "meaning_vi": "khá nhiều, khác trước đáng kể"
+      },
+      {
+        "word": "うっかり",
+        "reading": "うっかり",
+        "meaning_vi": "lỡ do sơ ý"
+      },
+      {
+        "word": "すっかり",
+        "reading": "すっかり",
+        "meaning_vi": "hoàn toàn"
+      },
+      {
+        "word": "いらいら",
+        "reading": "いらいら",
+        "meaning_vi": "bực bội"
+      },
+      {
+        "word": "ぐっすり",
+        "reading": "ぐっすり",
+        "meaning_vi": "ngủ say"
+      },
+      {
+        "word": "言い出す",
+        "reading": "いいだす",
+        "meaning_vi": "bắt đầu nói hoặc đề xuất"
+      },
+      {
+        "word": "飛び出す",
+        "reading": "とびだす",
+        "meaning_vi": "lao ra"
+      },
+      {
+        "word": "連絡がつく",
+        "reading": "れんらくがつく",
+        "meaning_vi": "liên lạc được"
+      },
+      {
+        "word": "差がつく",
+        "reading": "さがつく",
+        "meaning_vi": "xuất hiện chênh lệch"
+      },
+      {
+        "word": "影響を受ける",
+        "reading": "えいきょうをうける",
+        "meaning_vi": "chịu ảnh hưởng"
+      },
+      {
+        "word": "時間がたつ",
+        "reading": "じかんがたつ",
+        "meaning_vi": "thời gian trôi qua"
+      }
+    ]
+  }
+]

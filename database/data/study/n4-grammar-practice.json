@@ -1,0 +1,877 @@
+{
+  "26": [
+    {
+      "prompt": "この漢字の読み方を教えて［　］。",
+      "options": [
+        "いただけませんか",
+        "しまいました",
+        "ございますか",
+        "ありますか"
+      ],
+      "correct": "いただけませんか",
+      "explanation": "～ていただけませんか dùng để lịch sự nhờ người nghe làm một việc."
+    },
+    {
+      "prompt": "山田さんは明日休む［　］。",
+      "options": [
+        "と言っていました",
+        "に言っていました",
+        "を言っていました",
+        "と言ってみました"
+      ],
+      "correct": "と言っていました",
+      "explanation": "Mệnh đề thể thông thường + と言っていました. Anh Yamada đã nói là ngày mai anh ấy nghỉ."
+    },
+    {
+      "prompt": "「どうして帰るんですか」「熱がある［　］」",
+      "options": [
+        "からです",
+        "あとです",
+        "はずです",
+        "ためます"
+      ],
+      "correct": "からです",
+      "explanation": "Mệnh đề thể thông thường + からです. Danh từ và tính từ な đi với だ. “Tại sao bạn về?” “Vì tôi đang sốt.”"
+    }
+  ],
+  "27": [
+    {
+      "prompt": "この店では現金しか［　］。",
+      "options": [
+        "使えません",
+        "使えます",
+        "使いました",
+        "使いましょう"
+      ],
+      "correct": "使えません",
+      "explanation": "～しか đi với vị ngữ phủ định, diễn đạt chỉ có một lựa chọn."
+    },
+    {
+      "prompt": "この図書館では本を借りる［　］。",
+      "options": [
+        "ことができます",
+        "ことにします",
+        "ことをできます",
+        "のができます"
+      ],
+      "correct": "ことができます",
+      "explanation": "Động từ thể từ điển + ことができます. Thư viện này cho mượn sách."
+    },
+    {
+      "prompt": "この部屋は隣の部屋［　］広くありません。",
+      "options": [
+        "ほど",
+        "だけで",
+        "までに",
+        "ごろ"
+      ],
+      "correct": "ほど",
+      "explanation": "A は B ほど + vị ngữ phủ định. Phòng này không rộng bằng phòng bên cạnh."
+    }
+  ],
+  "28": [
+    {
+      "prompt": "音楽を聞き［　］、宿題をしています。",
+      "options": [
+        "ながら",
+        "までに",
+        "のに",
+        "なら"
+      ],
+      "correct": "ながら",
+      "explanation": "Thân động từ thể ます + ながら diễn tả hai việc cùng lúc."
+    },
+    {
+      "prompt": "日曜日は映画を見たり、本を［　］します。",
+      "options": [
+        "読んだり",
+        "読むたり",
+        "読んでたりを",
+        "読みたり"
+      ],
+      "correct": "読んだり",
+      "explanation": "Động từ thể た + り, lặp lại rồi kết bằng します. Chủ nhật tôi làm những việc như xem phim, đọc sách."
+    },
+    {
+      "prompt": "毎朝電車に乗りますが、ときどきバスで行く［　］。",
+      "options": [
+        "こともあります",
+        "たことがあります",
+        "ことをあります",
+        "ことがします"
+      ],
+      "correct": "こともあります",
+      "explanation": "Động từ thể từ điển hoặc ない + ことがあります. Sáng nào tôi cũng đi tàu, nhưng đôi khi tôi cũng đi xe buýt."
+    }
+  ],
+  "29": [
+    {
+      "prompt": "大切な書類を間違って捨てて［　］。",
+      "options": [
+        "しまいました",
+        "あります",
+        "おきました",
+        "みました"
+      ],
+      "correct": "しまいました",
+      "explanation": "～てしまいました diễn tả việc đã lỡ làm, ở đây có dấu hiệu 間違って."
+    },
+    {
+      "prompt": "急いでいたので、帽子をかぶった［　］教室に入りました。",
+      "options": [
+        "まま",
+        "ままを",
+        "からで",
+        "ながらを"
+      ],
+      "correct": "まま",
+      "explanation": "Động từ thể た hoặc ない + まま. Vì vội, tôi vào lớp mà vẫn đội mũ."
+    },
+    {
+      "prompt": "会議のため、資料が机に並べて［　］。",
+      "options": [
+        "あります",
+        "いますのでか",
+        "おきますを",
+        "きましたがを"
+      ],
+      "correct": "あります",
+      "explanation": "Tự động từ + ている. Tha động từ + てある. Tài liệu đã được bày sẵn trên bàn cho cuộc họp."
+    }
+  ],
+  "30": [
+    {
+      "prompt": "ドアに案内が貼って［　］。読んでから入ってください。",
+      "options": [
+        "あります",
+        "おきます",
+        "しまいます",
+        "みます"
+      ],
+      "correct": "あります",
+      "explanation": "Tha động từ + てあります cho thấy ai đó đã dán bảng và bảng vẫn ở đó."
+    },
+    {
+      "prompt": "申込書は金曜日［　］出してください。",
+      "options": [
+        "までに",
+        "までを",
+        "まででに",
+        "をまで"
+      ],
+      "correct": "までに",
+      "explanation": "Mốc thời gian + までに + hành động hoàn thành. Hãy nộp đơn đăng ký muộn nhất vào thứ Sáu."
+    },
+    {
+      "prompt": "図書館は朝九時から夕方六時［　］開いています。",
+      "options": [
+        "まで",
+        "までに",
+        "ごろにまで",
+        "でまで"
+      ],
+      "correct": "まで",
+      "explanation": "Mốc thời gian + まで + hành động tiếp diễn. Thư viện mở cửa từ 9 giờ sáng đến 6 giờ chiều."
+    }
+  ],
+  "31": [
+    {
+      "prompt": "卒業したら、日本で働く［　］です。そのために勉強しています。",
+      "options": [
+        "つもり",
+        "ながら",
+        "そうに",
+        "ために"
+      ],
+      "correct": "つもり",
+      "explanation": "Thể từ điển + つもりです diễn tả ý định của người nói."
+    },
+    {
+      "prompt": "誰にも頼まれていませんが、自分で決めて、来月から車を使わない［　］。",
+      "options": [
+        "ことにしました",
+        "ことにされました",
+        "ことがしました",
+        "ことをなりました"
+      ],
+      "correct": "ことにしました",
+      "explanation": "Động từ thể từ điển hoặc ない + ことにします. Không ai yêu cầu, nhưng tôi tự quyết định từ tháng sau sẽ không dùng ô tô."
+    },
+    {
+      "prompt": "会社の決定で、来月から大阪で働く［　］。",
+      "options": [
+        "ことになりました",
+        "ことにならいました",
+        "ことがなりました",
+        "ことへなりました"
+      ],
+      "correct": "ことになりました",
+      "explanation": "Động từ thể từ điển hoặc ない + ことになります. Theo quyết định của công ty, tôi sẽ làm việc ở Osaka từ tháng sau."
+    }
+  ],
+  "32": [
+    {
+      "prompt": "疲れているなら、今日は早く寝た［　］がいいです。",
+      "options": [
+        "ほう",
+        "ほど",
+        "まで",
+        "よう"
+      ],
+      "correct": "ほう",
+      "explanation": "Thể た + ほうがいい dùng để đưa lời khuyên."
+    },
+    {
+      "prompt": "海に遊びに行くので、明日は晴れる［　］ね。",
+      "options": [
+        "といいです",
+        "をいいです",
+        "ならにいいです",
+        "までにいいです"
+      ],
+      "correct": "といいです",
+      "explanation": "Mệnh đề thể thông thường + といいです. Mai đi biển chơi nên mong trời nắng nhỉ."
+    },
+    {
+      "prompt": "もう夜の十一時です。明日は早いので、もう寝ない［　］。",
+      "options": [
+        "といけません",
+        "にいけません",
+        "をいけません",
+        "と寝ますを"
+      ],
+      "correct": "といけません",
+      "explanation": "Động từ thể ない + といけません. Khẩu ngữ có thể lược いけません. Đã 11 giờ đêm. Mai phải dậy sớm nên tôi phải đi ngủ thôi."
+    }
+  ],
+  "33": [
+    {
+      "prompt": "このマークは「ここに自転車を置いてはいけない」［　］です。",
+      "options": [
+        "という意味",
+        "をいう意味",
+        "というところに",
+        "がいう意味"
+      ],
+      "correct": "という意味",
+      "explanation": "Nội dung giải thích đặt trước ～という意味です."
+    },
+    {
+      "prompt": "試験の指示：「答えを一つ選び［　］。」",
+      "options": [
+        "なさい",
+        "てなさい",
+        "ようなさい",
+        "るなさい"
+      ],
+      "correct": "なさい",
+      "explanation": "Thân động từ thể ます + なさい. Chỉ dẫn đề thi: “Hãy chọn một đáp án.”"
+    },
+    {
+      "prompt": "この部屋では写真を撮って［　］。撮影禁止です。",
+      "options": [
+        "はいけません",
+        "もいいです",
+        "はいられます",
+        "はします"
+      ],
+      "correct": "はいけません",
+      "explanation": "Động từ thể て + はいけません. Không được chụp ảnh trong phòng này. Ở đây cấm chụp ảnh."
+    }
+  ],
+  "34": [
+    {
+      "prompt": "説明書に書いてある［　］に、部品を取り付けてください。",
+      "options": [
+        "とおり",
+        "ため",
+        "ところ",
+        "まま"
+      ],
+      "correct": "とおり",
+      "explanation": "～とおりに diễn tả làm đúng theo chỉ dẫn."
+    },
+    {
+      "prompt": "この機械はボタンを押し［　］使います。",
+      "options": [
+        "て",
+        "たを",
+        "てを",
+        "ようにを"
+      ],
+      "correct": "て",
+      "explanation": "Động từ thể て + hành động chính. Máy này dùng bằng cách bấm nút."
+    },
+    {
+      "prompt": "駅へ友達を迎え［　］行きます。",
+      "options": [
+        "に",
+        "で",
+        "へを",
+        "をに"
+      ],
+      "correct": "に",
+      "explanation": "Thân động từ thể ます + に + động từ di chuyển. Tôi ra ga để đón bạn."
+    }
+  ],
+  "35": [
+    {
+      "prompt": "時間があれ［　］、手伝ってください。",
+      "options": [
+        "ば",
+        "と",
+        "たら",
+        "なら"
+      ],
+      "correct": "ば",
+      "explanation": "ある chia thành あれば ở thể điều kiện ～ば."
+    },
+    {
+      "prompt": "駅に着い［　］、電話してください。",
+      "options": [
+        "たら",
+        "てれば",
+        "たならばを",
+        "たとを"
+      ],
+      "correct": "たら",
+      "explanation": "Thể た + ら. Khi đến ga, hãy gọi cho tôi."
+    },
+    {
+      "prompt": "このボタンを押す［　］、自動でドアが開きます。",
+      "options": [
+        "と",
+        "ば",
+        "たら",
+        "なさい"
+      ],
+      "correct": "と",
+      "explanation": "Động từ thể từ điển hoặc ない + と + kết quả. Ấn nút này thì cửa tự động mở."
+    }
+  ],
+  "36": [
+    {
+      "prompt": "毎日練習して、漢字が読める［　］なりました。",
+      "options": [
+        "ように",
+        "ために",
+        "ようを",
+        "ときに"
+      ],
+      "correct": "ように",
+      "explanation": "Thể khả năng + ようになりました diễn tả khả năng mới đạt được."
+    },
+    {
+      "prompt": "春になって、外が暖か［　］なりました。",
+      "options": [
+        "く",
+        "に",
+        "で",
+        "を"
+      ],
+      "correct": "く",
+      "explanation": "Tính từ い bỏ い + くなる. Tính từ な hoặc danh từ + になる. Mùa xuân đến và trời bên ngoài đã ấm lên."
+    },
+    {
+      "prompt": "健康のために、毎日薬を飲ま［　］。",
+      "options": [
+        "なければなりません",
+        "ないければなりません",
+        "なければなっています",
+        "ないでなります"
+      ],
+      "correct": "なければなりません",
+      "explanation": "Động từ thể ない bỏ い + ければなりません. Vì sức khỏe, tôi phải uống thuốc mỗi ngày."
+    }
+  ],
+  "37": [
+    {
+      "prompt": "私は作文を先生に［　］。",
+      "options": [
+        "褒められました",
+        "褒めさせました",
+        "褒めてみました",
+        "褒めておきました"
+      ],
+      "correct": "褒められました",
+      "explanation": "褒められる là thể bị động của 褒める. Người khen được đánh dấu bằng に."
+    },
+    {
+      "prompt": "駅で財布を誰かに［　］。",
+      "options": [
+        "盗まれました",
+        "盗ませました",
+        "盗んでおきました",
+        "盗まなければなりません"
+      ],
+      "correct": "盗まれました",
+      "explanation": "Người bị ảnh hưởng は + tác nhân に + đối tượng を + động từ bị động. Tôi bị ai đó lấy trộm ví ở ga."
+    },
+    {
+      "prompt": "来月、この町で音楽祭が［　］。",
+      "options": [
+        "開かれます",
+        "開けています",
+        "開かせます",
+        "開いてみます"
+      ],
+      "correct": "開かれます",
+      "explanation": "Đối tượng hoặc sự kiện が + động từ bị động. Tháng sau, lễ hội âm nhạc sẽ được tổ chức ở thị trấn này."
+    }
+  ],
+  "38": [
+    {
+      "prompt": "窓を閉める［　］を忘れて、部屋が寒くなりました。",
+      "options": [
+        "の",
+        "に",
+        "な",
+        "が"
+      ],
+      "correct": "の",
+      "explanation": "～の biến hành động thành danh từ, sau đó を đánh dấu tân ngữ của 忘れる."
+    },
+    {
+      "prompt": "私の趣味は山の写真を撮る［　］です。",
+      "options": [
+        "こと",
+        "に",
+        "を",
+        "と"
+      ],
+      "correct": "こと",
+      "explanation": "Động từ thể thông thường + こと. Sở thích của tôi là chụp ảnh núi."
+    },
+    {
+      "prompt": "弟は新しいゲームを買いた［　］。",
+      "options": [
+        "がっています",
+        "でいます",
+        "くなっています",
+        "たことがあります"
+      ],
+      "correct": "がっています",
+      "explanation": "Bỏ い của dạng ～たい hoặc tính từ い phù hợp rồi thêm がっています. Em trai tôi có vẻ rất muốn mua trò chơi mới."
+    }
+  ],
+  "39": [
+    {
+      "prompt": "雪で電車が止まった［　］、学校に遅れました。",
+      "options": [
+        "ので",
+        "のに",
+        "までに",
+        "そうに"
+      ],
+      "correct": "ので",
+      "explanation": "～ので nối nguyên nhân ở vế trước với kết quả ở vế sau."
+    },
+    {
+      "prompt": "外は寒いです［　］、上着を着てください。",
+      "options": [
+        "から",
+        "ので",
+        "のに",
+        "まで"
+      ],
+      "correct": "から",
+      "explanation": "Mệnh đề thông thường hoặc lịch sự + から. Vì ngoài trời lạnh nên hãy mặc áo khoác."
+    },
+    {
+      "prompt": "説明が難し［　］、よく分かりませんでした。",
+      "options": [
+        "くて",
+        "いて",
+        "で",
+        "にて"
+      ],
+      "correct": "くて",
+      "explanation": "Tính từ い bỏ い + くて. Tính từ な hoặc danh từ + で. Vì phần giải thích khó nên tôi không hiểu rõ."
+    }
+  ],
+  "40": [
+    {
+      "prompt": "明日雨が降る［　］、天気予報を見て確認します。",
+      "options": [
+        "かどうか",
+        "のために",
+        "たばかり",
+        "ところに"
+      ],
+      "correct": "かどうか",
+      "explanation": "～かどうか dùng khi điều cần xác nhận có hai khả năng có hoặc không."
+    },
+    {
+      "prompt": "あの店は日曜日も開いている［　］。",
+      "options": [
+        "と聞きました",
+        "に聞きました",
+        "を聞きました",
+        "で聞きますを"
+      ],
+      "correct": "と聞きました",
+      "explanation": "Mệnh đề thể thông thường + と聞きました. Tôi nghe nói cửa hàng đó mở cả Chủ nhật."
+    },
+    {
+      "prompt": "子どものころ、京都に行った［　］。",
+      "options": [
+        "ことがあります",
+        "がありますこと",
+        "ことをあります",
+        "ことにあります"
+      ],
+      "correct": "ことがあります",
+      "explanation": "Động từ thể た + ことがあります. Hồi nhỏ tôi từng đến Kyoto."
+    }
+  ],
+  "41": [
+    {
+      "prompt": "先生が推薦状を書いて［　］。本当にありがたいです。",
+      "options": [
+        "くださいました",
+        "いただきました",
+        "さしあげました",
+        "もらいました"
+      ],
+      "correct": "くださいました",
+      "explanation": "Chủ ngữ là người giúp mình nên dùng ～てくださいました."
+    },
+    {
+      "prompt": "妹が困っていたので、私が荷物を運んで［　］。",
+      "options": [
+        "あげました",
+        "くれました",
+        "もらいました",
+        "いただきました"
+      ],
+      "correct": "あげました",
+      "explanation": "Động từ thể て + あげます. Vì em gái đang gặp khó nên tôi xách đồ giúp em."
+    },
+    {
+      "prompt": "私は友達にパソコンを直して［　］。",
+      "options": [
+        "もらいました",
+        "くれました",
+        "いますを",
+        "おきましたを"
+      ],
+      "correct": "もらいました",
+      "explanation": "Người nhận は + người giúp に + động từ thể て + もらいます. Tôi được bạn sửa máy tính giúp."
+    }
+  ],
+  "42": [
+    {
+      "prompt": "新しいパソコンを買う［　］、毎月お金を貯めています。",
+      "options": [
+        "ために",
+        "ながら",
+        "ばかり",
+        "ほど"
+      ],
+      "correct": "ために",
+      "explanation": "Thể từ điển + ために nêu mục đích của hành động."
+    },
+    {
+      "prompt": "この油は料理［　］使います。",
+      "options": [
+        "に",
+        "が",
+        "を",
+        "までを"
+      ],
+      "correct": "に",
+      "explanation": "Danh từ diễn tả hoạt động + に使います. Dầu này dùng để nấu ăn."
+    },
+    {
+      "prompt": "千円札はありません。小銭［　］あります。",
+      "options": [
+        "だけ",
+        "しか",
+        "までに",
+        "ごろ"
+      ],
+      "correct": "だけ",
+      "explanation": "Danh từ hoặc lượng từ + だけ. Tôi không có tờ một nghìn yên. Tôi chỉ có tiền xu."
+    }
+  ],
+  "43": [
+    {
+      "prompt": "あのコップは台の端にあります。今にも落ち［　］です。",
+      "options": [
+        "そう",
+        "たい",
+        "たばかり",
+        "ながら"
+      ],
+      "correct": "そう",
+      "explanation": "Thân động từ thể ます + そう diễn tả dấu hiệu một việc sắp xảy ra."
+    },
+    {
+      "prompt": "出かける前にお茶を用意して、公園へ持って［　］。",
+      "options": [
+        "いきます",
+        "おりますを",
+        "きますに",
+        "ありますを"
+      ],
+      "correct": "いきます",
+      "explanation": "Động từ thể て + いきます. Trước khi ra ngoài tôi chuẩn bị trà rồi mang ra công viên."
+    },
+    {
+      "prompt": "子どもたちは楽し［　］歌っています。",
+      "options": [
+        "そうに",
+        "いそうに",
+        "そうな",
+        "そうだ"
+      ],
+      "correct": "そうに",
+      "explanation": "Dạng biểu hiện + そうに + động từ. Với tính từ い, bỏ い. Bọn trẻ trông có vẻ rất vui khi hát."
+    }
+  ],
+  "44": [
+    {
+      "prompt": "字が小さくて、この説明書は読み［　］です。",
+      "options": [
+        "にくい",
+        "たて",
+        "ながら",
+        "そうに"
+      ],
+      "correct": "にくい",
+      "explanation": "Thân động từ + にくい diễn tả việc khó làm vì đặc điểm của đối tượng."
+    },
+    {
+      "prompt": "飲み物は紅茶［　］します。",
+      "options": [
+        "に",
+        "が",
+        "でに",
+        "とを"
+      ],
+      "correct": "に",
+      "explanation": "Danh từ + にします. Đồ uống thì tôi chọn trà đen."
+    },
+    {
+      "prompt": "少し休んで、お茶［　］飲みませんか。",
+      "options": [
+        "でも",
+        "しか",
+        "ほどに",
+        "までにを"
+      ],
+      "correct": "でも",
+      "explanation": "Danh từ + でも + đề xuất. Nghỉ một lát rồi uống trà hay gì đó nhé?"
+    }
+  ],
+  "45": [
+    {
+      "prompt": "何度も電話した［　］、だれも出ませんでした。",
+      "options": [
+        "のに",
+        "ように",
+        "ために",
+        "とおり"
+      ],
+      "correct": "のに",
+      "explanation": "～のに diễn tả kết quả trái với điều mong đợi."
+    },
+    {
+      "prompt": "雨が降って［　］、試合は屋内なので予定どおり行います。",
+      "options": [
+        "も",
+        "のに",
+        "なら",
+        "からに"
+      ],
+      "correct": "も",
+      "explanation": "Động từ thể て + も. Tính từ い dùng ～くても; danh từ và tính từ な dùng ～でも. Dù trời mưa, trận đấu vẫn diễn ra theo kế hoạch vì tổ chức trong nhà."
+    },
+    {
+      "prompt": "この用紙には電話番号を書か［　］。空欄で大丈夫です。",
+      "options": [
+        "なくてもいいです",
+        "なければなりません",
+        "ないはいけません",
+        "なくてもなりません"
+      ],
+      "correct": "なくてもいいです",
+      "explanation": "Động từ thể ない bỏ い + くてもいいです. Không cần ghi số điện thoại trên mẫu này. Để trống cũng được."
+    }
+  ],
+  "46": [
+    {
+      "prompt": "予約したので、店には席がある［　］です。",
+      "options": [
+        "はず",
+        "ながら",
+        "のに",
+        "ために"
+      ],
+      "correct": "はず",
+      "explanation": "～はずです diễn tả suy luận có căn cứ, ở đây là việc đã đặt chỗ."
+    },
+    {
+      "prompt": "今、夕食を作っ［　］。あとで電話します。",
+      "options": [
+        "ているところです",
+        "たところです",
+        "るところです",
+        "てところです"
+      ],
+      "correct": "ているところです",
+      "explanation": "Động từ thể て + いるところです. Tôi đang nấu bữa tối. Lát nữa tôi gọi."
+    },
+    {
+      "prompt": "ベルが鳴って、今ちょうど授業が終わっ［　］。",
+      "options": [
+        "たところです",
+        "てところです",
+        "るところです",
+        "ているところです"
+      ],
+      "correct": "たところです",
+      "explanation": "Động từ thể た + ところです. Chuông reo và lớp vừa tan đúng lúc này."
+    }
+  ],
+  "47": [
+    {
+      "prompt": "天気予報によると、明日は雪が降る［　］です。",
+      "options": [
+        "そう",
+        "そうに",
+        "ながら",
+        "たばかり"
+      ],
+      "correct": "そう",
+      "explanation": "～そうです đi sau thể thông thường để thuật lại nguồn tin."
+    },
+    {
+      "prompt": "人の話では、あの店は来月閉店する［　］。",
+      "options": [
+        "らしいです",
+        "みたいなです",
+        "そうなです",
+        "らしくです"
+      ],
+      "correct": "らしいです",
+      "explanation": "Thể thông thường + らしいです. Danh từ và tính từ な nối trực tiếp. Nghe mọi người nói cửa hàng đó hình như sẽ đóng vào tháng sau."
+    },
+    {
+      "prompt": "電気が全部消えています。店は休み［　］。",
+      "options": [
+        "みたいです",
+        "のみたいです",
+        "だみたいです",
+        "なみたいです"
+      ],
+      "correct": "みたいです",
+      "explanation": "Thể thông thường + みたいです. Danh từ và tính từ な nối trực tiếp. Đèn tắt hết. Có vẻ cửa hàng nghỉ."
+    }
+  ],
+  "48": [
+    {
+      "prompt": "すみません、明日一時間早く帰らせて［　］か。",
+      "options": [
+        "いただけません",
+        "しまいません",
+        "おきません",
+        "あるません"
+      ],
+      "correct": "いただけません",
+      "explanation": "～させていただけませんか là cách lịch sự xin phép tự mình làm một việc."
+    },
+    {
+      "prompt": "子どものころ、私は父に毎日野菜を食べ［　］。",
+      "options": [
+        "させられました",
+        "させました",
+        "させてくれました",
+        "られさせました"
+      ],
+      "correct": "させられました",
+      "explanation": "Động từ chia thể sai khiến bị động. 食べる → 食べさせられる; 書く → 書かせられる hoặc 書かされる. Hồi nhỏ tôi bị bố bắt ăn rau mỗi ngày."
+    },
+    {
+      "prompt": "「ここに座って［　］か」「はい、どうぞ」",
+      "options": [
+        "もいいです",
+        "はいいでした",
+        "もいけません",
+        "までいいです"
+      ],
+      "correct": "もいいです",
+      "explanation": "Động từ thể て + もいいです. “Tôi ngồi đây được không?” “Vâng, xin mời.”"
+    }
+  ],
+  "49": [
+    {
+      "prompt": "部長はもうお帰り［　］。",
+      "options": [
+        "になりました",
+        "しました",
+        "いたしました",
+        "申し上げました"
+      ],
+      "correct": "になりました",
+      "explanation": "お + thân động từ + になります là tôn kính ngữ."
+    },
+    {
+      "prompt": "先生は校長先生に会わ［　］。",
+      "options": [
+        "れました",
+        "られました",
+        "させました",
+        "さりました"
+      ],
+      "correct": "れました",
+      "explanation": "Động từ nhóm 1 dùng ～れる, nhóm 2 dùng ～られる. する → される. Thầy/cô đã gặp hiệu trưởng."
+    },
+    {
+      "prompt": "新しい会議室［　］できました。来週から使えます。",
+      "options": [
+        "が",
+        "へ",
+        "を",
+        "に"
+      ],
+      "correct": "が",
+      "explanation": "Danh từ chỉ đối tượng hoặc việc chuẩn bị + ができる. Phòng họp mới đã xong. Có thể sử dụng từ tuần sau."
+    }
+  ],
+  "50": [
+    {
+      "prompt": "荷物は私がお持ち［　］。",
+      "options": [
+        "します",
+        "になります",
+        "くださいます",
+        "されます"
+      ],
+      "correct": "します",
+      "explanation": "お + thân động từ + します dùng để nói khiêm nhường về việc mình làm cho người khác."
+    },
+    {
+      "prompt": "来週、東京［　］参ります。",
+      "options": [
+        "に",
+        "で",
+        "と",
+        "を"
+      ],
+      "correct": "に",
+      "explanation": "Nơi diễn ra hành động + で. Đích đến + に. Tuần sau tôi sẽ đến Tokyo."
+    },
+    {
+      "prompt": "初めまして。田中［　］申します。",
+      "options": [
+        "と",
+        "を",
+        "で",
+        "の"
+      ],
+      "correct": "と",
+      "explanation": "Tên + と申します. Rất hân hạnh được gặp bạn. Tôi tên là Tanaka."
+    }
+  ]
+}

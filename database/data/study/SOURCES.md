@@ -13,3 +13,27 @@ N4 dùng nguồn thay thế vì [thư mục N4 trong kế hoạch](https://drive
 Bộ ôn N5 đối chiếu đủ 60 mục của tài liệu tổng hợp ngữ pháp. [Bảng đối chiếu theo số mục](n5-grammar-index.json) ghi số bài và tên mẫu tương ứng. Một số mẫu được tách thành thẻ riêng theo cách dùng, chẳng hạn に chỉ thời điểm và に chỉ đích đến.
 
 Bộ từ vựng riêng của N5 có 1.021 mục từ sổ tay 39 trang. Giữ thứ tự gốc của các mục và chia thành 25 bài theo chủ đề của Minna no Nihongo I. Tên bài trên web mô tả chủ đề bằng tiếng Việt. Các từ chỉ người, địa danh, cụm giao tiếp và ví dụ trợ số từ trong sổ tay vẫn được tính là một mục. [Sổ tay từ vựng](https://drive.google.com/file/d/1HwhB7oVplLuukt9vyu0P15QpRmd-xFMi/view) · [Mục tiêu 25 bài của nhà xuất bản](https://plus.3anet.co.jp/mnc/studygoals_en/)
+
+Bộ Hán tự N5 phân 82 chữ vào 25 bài theo Minna no Nihongo I. Mỗi chữ xuất hiện một lần trong bộ này. Ví dụ đầu tiên bám theo từ vựng cùng bài hoặc bổ sung theo chủ đề khi chữ chưa có trong danh sách từ vựng. Bìa tài liệu ghi “80 KANJI N5”. Phần âm đọc và số nét được đối chiếu với KANJIDIC2. Các ví dụ có cách đọc và nghĩa tiếng Việt. [Tổng hợp Kanji N5](https://drive.google.com/file/d/1KKrJZvaKLhXKMlgOnrK6bDvodNUto7o1/view) · [KANJIDIC](https://www.edrdg.org/kanjidic/kanjidic_legacy.html)
+
+## Minna no Nihongo II · N4
+
+Bài 26–50 gồm 116 điểm ngữ pháp, 425 mục từ vựng và 200 chữ Kanji. Chủ điểm và số bài được đối chiếu với VNJPCLUB. JP tự soạn nội dung giải thích và câu ví dụ tiếng Nhật, kèm cách đọc và bản dịch tiếng Việt. Âm On/Kun và số nét được kiểm tra bằng KANJIDIC2. [Giáo trình N4](https://www.vnjpclub.com/gioi-thieu/giao-trinh-n4.html) · [Mục lục ngữ pháp Minna N4](https://www.vnjpclub.com/ngu-phap-minna-so-cap-2-n4/)
+
+JP bổ sung 300 mục từ vựng dựa trên chủ điểm công khai của Speed Master N4, sắp theo 25 bài Minna II và tự biên soạn nghĩa tiếng Việt. [Mục lục của J Research](https://www.jresearch.co.jp/book/b670220.html)
+
+JP đối chiếu 150 chữ bổ sung với bảng Kanji công khai của Shinkanzen N4, phân bổ lại theo chủ điểm Minna II và tự biên soạn nghĩa, từ ví dụ. Âm đọc và số nét được đối chiếu với KANJIDIC2. [Bảng Kanji của 3A Network](https://www.3anet.co.jp/np/resrcs/362600/)
+
+JP bổ sung 50 điểm ngữ pháp theo các nhóm chức năng và phần ôn cấu trúc trong mục lục Shinkanzen N4, phân bổ theo chủ điểm 25 bài Minna II. Ví dụ, giải thích và 75 câu luyện được biên soạn cho JP. [Mục lục Shinkanzen Ngữ pháp N4 bản tiếng Việt](https://www.3anet.co.jp/np/books/3690/)
+
+## Ôn tập N3 theo chủ đề
+
+Mười hai bài ghép nhóm từ và mẫu câu từ Mimikara Oboeru với tình huống học chữ Hán trong Sōmatome, gồm đi lại, lưu trú, ăn uống, khám bệnh, mua sắm, nhà ở, thiết bị, học tập, công việc, thư từ, tin tức và thể thao. JP tự soạn lời giải, ví dụ và bài luyện. Âm đọc và số nét đối chiếu với KANJIDIC2.
+
+[Từ vựng Mimikara N3](https://drive.google.com/file/d/1fYbe6ctP856an1CRJHcHLcR_hDg_ujot/view) · [Ngữ pháp Mimikara N3](https://drive.google.com/file/d/1Zzqm8ucsX3Uiis4J0iU7CZNP9Wf-0RZa/view) · [Sōmatome Kanji N3](https://drive.google.com/file/d/1ovcZ3b5qGfgo7XM-Qq3FrK_q55Q6jp9m/view)
+
+## Từ vựng N3 theo Sōmatome
+
+Lộ trình theo 6 tuần của Sōmatome, mỗi tuần có 6 ngày học theo chủ đề và 1 ngày luyện tổng hợp. JP chọn lọc 288 mục từ và biên soạn nghĩa tiếng Việt. Bài luyện sử dụng danh sách từ của ngày học hoặc nhóm từ lấy từ sáu ngày trong tuần.
+
+[Mục lục Sōmatome N3 trên VNJPCLUB](https://www.vnjpclub.com/somatome-n3-tu-vung/) · [Giới thiệu Sōmatome của ASK](https://ask-books.com/somatome)

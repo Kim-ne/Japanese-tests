@@ -1,0 +1,7814 @@
+[
+  {
+    "number": 26,
+    "title": "Giải thích tình huống và nhờ giúp đỡ",
+    "grammar": [
+      {
+        "pattern": "～んです",
+        "meaning_vi": "Dùng để nêu lý do hoặc giải thích bối cảnh.",
+        "connection": "Thể thông thường + んです. Danh từ và tính từ な dùng な trước んです.",
+        "examples": [
+          {
+            "jp_text": "今日は遅れるんです。電車が止まったんです。",
+            "reading": "きょうは おくれるんです。でんしゃが とまったんです。",
+            "meaning_vi": "Hôm nay tôi sẽ đến muộn. Vì tàu đã dừng chạy."
+          }
+        ]
+      },
+      {
+        "pattern": "～ていただけませんか",
+        "meaning_vi": "Nhờ ai làm một việc bằng cách nói lịch sự.",
+        "connection": "Động từ thể て + いただけませんか.",
+        "examples": [
+          {
+            "jp_text": "この漢字の読み方を教えていただけませんか。",
+            "reading": "この かんじの よみかたを おしえて いただけませんか。",
+            "meaning_vi": "Anh chị chỉ giúp tôi cách đọc chữ Hán này được không?"
+          }
+        ]
+      },
+      {
+        "pattern": "疑問詞 + ～たらいいですか",
+        "meaning_vi": "Hỏi nên chọn cách làm nào hoặc nên làm gì.",
+        "connection": "Từ hỏi + động từ điều kiện ～たら + いいですか.",
+        "examples": [
+          {
+            "jp_text": "この荷物はどこに置いたらいいですか。",
+            "reading": "この にもつは どこに おいたら いいですか。",
+            "meaning_vi": "Tôi nên đặt hành lý này ở đâu?"
+          }
+        ]
+      },
+      {
+        "pattern": "～と言っていました",
+        "meaning_vi": "Thuật lại lời ai đó đã nói trước đó.",
+        "connection": "Mệnh đề thể thông thường + と言っていました.",
+        "examples": [
+          {
+            "jp_text": "山田さんは明日休むと言っていました。",
+            "reading": "やまださんは あした やすむと いっていました。",
+            "meaning_vi": "Anh Yamada đã nói là ngày mai anh ấy nghỉ."
+          }
+        ]
+      },
+      {
+        "pattern": "～からです",
+        "meaning_vi": "Nêu lý do để trả lời câu hỏi tại sao.",
+        "connection": "Mệnh đề thể thông thường + からです. Danh từ và tính từ な đi với だ.",
+        "examples": [
+          {
+            "jp_text": "「どうして帰るんですか」「熱があるからです」",
+            "reading": "「どうして かえるんですか」「ねつが あるからです」",
+            "meaning_vi": "“Tại sao bạn về?” “Vì tôi đang sốt.”"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "遅れる",
+        "reading": "おくれる",
+        "meaning_vi": "đến muộn",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "荷物",
+        "reading": "にもつ",
+        "meaning_vi": "hành lý"
+      },
+      {
+        "word": "案内",
+        "reading": "あんない",
+        "meaning_vi": "sự hướng dẫn"
+      },
+      {
+        "word": "受付",
+        "reading": "うけつけ",
+        "meaning_vi": "quầy tiếp nhận"
+      },
+      {
+        "word": "都合",
+        "reading": "つごう",
+        "meaning_vi": "hoàn cảnh, lịch có thuận tiện"
+      },
+      {
+        "word": "事情",
+        "reading": "じじょう",
+        "meaning_vi": "hoàn cảnh, tình hình"
+      },
+      {
+        "word": "用事",
+        "reading": "ようじ",
+        "meaning_vi": "việc cần làm"
+      },
+      {
+        "word": "急用",
+        "reading": "きゅうよう",
+        "meaning_vi": "việc gấp"
+      },
+      {
+        "word": "連絡",
+        "reading": "れんらく",
+        "meaning_vi": "sự liên lạc"
+      },
+      {
+        "word": "遅刻",
+        "reading": "ちこく",
+        "meaning_vi": "việc đến trễ"
+      },
+      {
+        "word": "間に合う",
+        "reading": "まにあう",
+        "meaning_vi": "kịp giờ"
+      },
+      {
+        "word": "届出",
+        "reading": "とどけで",
+        "meaning_vi": "việc khai báo"
+      },
+      {
+        "word": "書類",
+        "reading": "しょるい",
+        "meaning_vi": "giấy tờ, hồ sơ"
+      },
+      {
+        "word": "提出する",
+        "reading": "ていしゅつする",
+        "meaning_vi": "nộp giấy tờ hoặc bài làm"
+      },
+      {
+        "word": "問い合わせる",
+        "reading": "といあわせる",
+        "meaning_vi": "liên hệ hỏi thông tin"
+      },
+      {
+        "word": "頼む",
+        "reading": "たのむ",
+        "meaning_vi": "nhờ, yêu cầu"
+      },
+      {
+        "word": "手続き",
+        "reading": "てつづき",
+        "meaning_vi": "thủ tục"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "遅",
+        "han_viet": "Trì",
+        "meaning_vi": "chậm, trễ",
+        "stroke_count": 12,
+        "on_readings": [
+          "チ"
+        ],
+        "kun_readings": [
+          "おくれる",
+          "おそい"
+        ],
+        "words": [
+          {
+            "word": "遅れる",
+            "reading": "おくれる",
+            "meaning_vi": "đến trễ"
+          }
+        ]
+      },
+      {
+        "character": "受",
+        "han_viet": "Thụ",
+        "meaning_vi": "nhận",
+        "stroke_count": 8,
+        "on_readings": [
+          "ジュ"
+        ],
+        "kun_readings": [
+          "うける"
+        ],
+        "words": [
+          {
+            "word": "受付",
+            "reading": "うけつけ",
+            "meaning_vi": "quầy tiếp nhận"
+          }
+        ]
+      },
+      {
+        "character": "用",
+        "han_viet": "Dụng",
+        "meaning_vi": "dùng, việc cần làm",
+        "stroke_count": 5,
+        "on_readings": [
+          "ヨウ"
+        ],
+        "kun_readings": [
+          "もちいる"
+        ],
+        "words": [
+          {
+            "word": "用事",
+            "reading": "ようじ",
+            "meaning_vi": "việc cần làm"
+          }
+        ]
+      },
+      {
+        "character": "事",
+        "han_viet": "Sự",
+        "meaning_vi": "việc, sự việc",
+        "stroke_count": 8,
+        "on_readings": [
+          "ジ",
+          "ズ"
+        ],
+        "kun_readings": [
+          "こと",
+          "つかう",
+          "つかえる"
+        ],
+        "words": [
+          {
+            "word": "事故",
+            "reading": "じこ",
+            "meaning_vi": "tai nạn"
+          }
+        ]
+      },
+      {
+        "character": "写",
+        "han_viet": "Tả",
+        "meaning_vi": "chép, chụp",
+        "stroke_count": 5,
+        "on_readings": [
+          "シャ",
+          "ジャ"
+        ],
+        "kun_readings": [
+          "うつす",
+          "うつる",
+          "うつ"
+        ],
+        "words": [
+          {
+            "word": "写す",
+            "reading": "うつす",
+            "meaning_vi": "chép lại"
+          }
+        ]
+      },
+      {
+        "character": "急",
+        "han_viet": "Cấp",
+        "meaning_vi": "gấp, vội",
+        "stroke_count": 9,
+        "on_readings": [
+          "キュウ"
+        ],
+        "kun_readings": [
+          "いそぐ",
+          "いそぎ",
+          "せく"
+        ],
+        "words": [
+          {
+            "word": "急ぐ",
+            "reading": "いそぐ",
+            "meaning_vi": "vội"
+          }
+        ]
+      },
+      {
+        "character": "紙",
+        "han_viet": "Chỉ",
+        "meaning_vi": "giấy",
+        "stroke_count": 10,
+        "on_readings": [
+          "シ"
+        ],
+        "kun_readings": [
+          "かみ"
+        ],
+        "words": [
+          {
+            "word": "手紙",
+            "reading": "てがみ",
+            "meaning_vi": "thư"
+          }
+        ]
+      },
+      {
+        "character": "出",
+        "han_viet": "Xuất",
+        "meaning_vi": "ra, đưa ra",
+        "stroke_count": 5,
+        "on_readings": [
+          "シュツ",
+          "スイ"
+        ],
+        "kun_readings": [
+          "でる",
+          "だす",
+          "いでる"
+        ],
+        "words": [
+          {
+            "word": "出す",
+            "reading": "だす",
+            "meaning_vi": "đưa ra"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 27,
+    "title": "Nói khả năng và điều nghe thấy",
+    "grammar": [
+      {
+        "pattern": "可能形",
+        "meaning_vi": "Nói có thể làm một việc.",
+        "connection": "Nhóm I đổi âm cuối sang hàng え rồi thêm る. Nhóm II đổi る thành られる. する → できる, 来る → 来られる.",
+        "examples": [
+          {
+            "jp_text": "この図書館では夜まで勉強できます。",
+            "reading": "この としょかんでは よるまで べんきょうできます。",
+            "meaning_vi": "Ở thư viện này có thể học đến tối."
+          }
+        ]
+      },
+      {
+        "pattern": "見える／聞こえる",
+        "meaning_vi": "Miêu tả điều tự nhiên lọt vào tầm nhìn hoặc tai nghe.",
+        "connection": "Vật hay âm thanh + が + 見える／聞こえる.",
+        "examples": [
+          {
+            "jp_text": "窓を開けると、鳥の声が聞こえます。",
+            "reading": "まどを あけると、とりの こえが きこえます。",
+            "meaning_vi": "Mở cửa sổ ra thì nghe thấy tiếng chim."
+          }
+        ]
+      },
+      {
+        "pattern": "～しか～ない",
+        "meaning_vi": "Giới hạn số lượng hoặc lựa chọn đang có.",
+        "connection": "Danh từ hoặc số lượng + しか + vị ngữ phủ định.",
+        "examples": [
+          {
+            "jp_text": "今日は千円しか持っていません。",
+            "reading": "きょうは せんえんしか もっていません。",
+            "meaning_vi": "Hôm nay tôi chỉ mang theo một nghìn yên."
+          }
+        ]
+      },
+      {
+        "pattern": "～ことができます",
+        "meaning_vi": "Diễn đạt khả năng làm một việc.",
+        "connection": "Động từ thể từ điển + ことができます.",
+        "examples": [
+          {
+            "jp_text": "この図書館では本を借りることができます。",
+            "reading": "この としょかんでは ほんを かりることが できます。",
+            "meaning_vi": "Thư viện này cho mượn sách."
+          }
+        ]
+      },
+      {
+        "pattern": "～ほど～ません",
+        "meaning_vi": "So sánh, diễn đạt mức độ kém hơn một mốc.",
+        "connection": "A は B ほど + vị ngữ phủ định.",
+        "examples": [
+          {
+            "jp_text": "この部屋は隣の部屋ほど広くありません。",
+            "reading": "この へやは となりの へやほど ひろく ありません。",
+            "meaning_vi": "Phòng này không rộng bằng phòng bên cạnh."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "聞こえる",
+        "reading": "きこえる",
+        "meaning_vi": "nghe thấy",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "見える",
+        "reading": "みえる",
+        "meaning_vi": "nhìn thấy",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "屋上",
+        "reading": "おくじょう",
+        "meaning_vi": "sân thượng"
+      },
+      {
+        "word": "景色",
+        "reading": "けしき",
+        "meaning_vi": "phong cảnh"
+      },
+      {
+        "word": "声",
+        "reading": "こえ",
+        "meaning_vi": "tiếng, giọng"
+      },
+      {
+        "word": "眺め",
+        "reading": "ながめ",
+        "meaning_vi": "quang cảnh nhìn từ một vị trí"
+      },
+      {
+        "word": "周り",
+        "reading": "まわり",
+        "meaning_vi": "xung quanh"
+      },
+      {
+        "word": "向こう",
+        "reading": "むこう",
+        "meaning_vi": "phía bên kia"
+      },
+      {
+        "word": "遠く",
+        "reading": "とおく",
+        "meaning_vi": "nơi xa"
+      },
+      {
+        "word": "近所",
+        "reading": "きんじょ",
+        "meaning_vi": "khu lân cận"
+      },
+      {
+        "word": "坂",
+        "reading": "さか",
+        "meaning_vi": "con dốc"
+      },
+      {
+        "word": "橋",
+        "reading": "はし",
+        "meaning_vi": "cây cầu"
+      },
+      {
+        "word": "交差点",
+        "reading": "こうさてん",
+        "meaning_vi": "giao lộ"
+      },
+      {
+        "word": "踏切",
+        "reading": "ふみきり",
+        "meaning_vi": "đường ngang qua đường sắt"
+      },
+      {
+        "word": "港",
+        "reading": "みなと",
+        "meaning_vi": "bến cảng"
+      },
+      {
+        "word": "煙",
+        "reading": "けむり",
+        "meaning_vi": "khói"
+      },
+      {
+        "word": "光る",
+        "reading": "ひかる",
+        "meaning_vi": "phát sáng"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "声",
+        "han_viet": "Thanh",
+        "meaning_vi": "tiếng, giọng",
+        "stroke_count": 7,
+        "on_readings": [
+          "セイ"
+        ],
+        "kun_readings": [
+          "こえ"
+        ],
+        "words": [
+          {
+            "word": "声",
+            "reading": "こえ",
+            "meaning_vi": "giọng nói"
+          }
+        ]
+      },
+      {
+        "character": "景",
+        "han_viet": "Cảnh",
+        "meaning_vi": "cảnh vật",
+        "stroke_count": 12,
+        "on_readings": [
+          "ケイ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "景色",
+            "reading": "けしき",
+            "meaning_vi": "phong cảnh"
+          }
+        ]
+      },
+      {
+        "character": "町",
+        "han_viet": "Đinh",
+        "meaning_vi": "phố, thị trấn",
+        "stroke_count": 7,
+        "on_readings": [
+          "チョウ"
+        ],
+        "kun_readings": [
+          "まち"
+        ],
+        "words": [
+          {
+            "word": "町",
+            "reading": "まち",
+            "meaning_vi": "thị trấn"
+          }
+        ]
+      },
+      {
+        "character": "近",
+        "han_viet": "Cận",
+        "meaning_vi": "gần",
+        "stroke_count": 7,
+        "on_readings": [
+          "キン",
+          "コン"
+        ],
+        "kun_readings": [
+          "ちかい"
+        ],
+        "words": [
+          {
+            "word": "近所",
+            "reading": "きんじょ",
+            "meaning_vi": "khu lân cận"
+          }
+        ]
+      },
+      {
+        "character": "遠",
+        "han_viet": "Viễn",
+        "meaning_vi": "xa",
+        "stroke_count": 13,
+        "on_readings": [
+          "エン",
+          "オン"
+        ],
+        "kun_readings": [
+          "とおい"
+        ],
+        "words": [
+          {
+            "word": "遠い",
+            "reading": "とおい",
+            "meaning_vi": "xa"
+          }
+        ]
+      },
+      {
+        "character": "図",
+        "han_viet": "Đồ",
+        "meaning_vi": "hình, sơ đồ",
+        "stroke_count": 7,
+        "on_readings": [
+          "ズ",
+          "ト"
+        ],
+        "kun_readings": [
+          "え",
+          "はかる"
+        ],
+        "words": [
+          {
+            "word": "地図",
+            "reading": "ちず",
+            "meaning_vi": "bản đồ"
+          }
+        ]
+      },
+      {
+        "character": "方",
+        "han_viet": "Phương",
+        "meaning_vi": "hướng, phía",
+        "stroke_count": 4,
+        "on_readings": [
+          "ホウ"
+        ],
+        "kun_readings": [
+          "かた"
+        ],
+        "words": [
+          {
+            "word": "方向",
+            "reading": "ほうこう",
+            "meaning_vi": "phương hướng"
+          }
+        ]
+      },
+      {
+        "character": "地",
+        "han_viet": "Địa",
+        "meaning_vi": "đất, địa điểm",
+        "stroke_count": 6,
+        "on_readings": [
+          "チ",
+          "ジ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "地図",
+            "reading": "ちず",
+            "meaning_vi": "bản đồ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 28,
+    "title": "Làm hai việc cùng lúc và nêu lý do",
+    "grammar": [
+      {
+        "pattern": "～ながら",
+        "meaning_vi": "Hai hành động xảy ra cùng lúc và do cùng một người thực hiện.",
+        "connection": "Động từ bỏ ます + ながら + hành động chính.",
+        "examples": [
+          {
+            "jp_text": "ラジオを聞きながら、晩ご飯を作ります。",
+            "reading": "ラジオを ききながら、ばんごはんを つくります。",
+            "meaning_vi": "Tôi nấu bữa tối trong lúc nghe radio."
+          }
+        ]
+      },
+      {
+        "pattern": "～ています（習慣）",
+        "meaning_vi": "Nói về một thói quen hoặc hoạt động lặp lại hiện nay.",
+        "connection": "Động từ thể て + います, thường có từ chỉ tần suất.",
+        "examples": [
+          {
+            "jp_text": "毎週、近くの公園で走っています。",
+            "reading": "まいしゅう、ちかくの こうえんで はしっています。",
+            "meaning_vi": "Tuần nào tôi cũng chạy ở công viên gần đây."
+          }
+        ]
+      },
+      {
+        "pattern": "～し、～し",
+        "meaning_vi": "Nêu một số lý do hoặc đặc điểm song song.",
+        "connection": "Mệnh đề dạng thường + し. Danh từ và tính từ な dùng だし.",
+        "examples": [
+          {
+            "jp_text": "駅も近いし、部屋も明るいし、ここに住みたいです。",
+            "reading": "えきも ちかいし、へやも あかるいし、ここに すみたいです。",
+            "meaning_vi": "Ga gần, phòng lại sáng nên tôi muốn sống ở đây."
+          }
+        ]
+      },
+      {
+        "pattern": "～たり～たりします",
+        "meaning_vi": "Liệt kê vài hoạt động tiêu biểu.",
+        "connection": "Động từ thể た + り, lặp lại rồi kết bằng します.",
+        "examples": [
+          {
+            "jp_text": "日曜日は映画を見たり、本を読んだりします。",
+            "reading": "にちようびは えいがを みたり、ほんを よんだり します。",
+            "meaning_vi": "Chủ nhật tôi làm những việc như xem phim, đọc sách."
+          }
+        ]
+      },
+      {
+        "pattern": "～ことがあります（ときどき）",
+        "meaning_vi": "Nói một sự việc đôi khi xảy ra.",
+        "connection": "Động từ thể từ điển hoặc ない + ことがあります.",
+        "examples": [
+          {
+            "jp_text": "毎朝電車に乗りますが、ときどきバスで行くこともあります。",
+            "reading": "まいあさ でんしゃに のりますが、ときどき バスで いくことも あります。",
+            "meaning_vi": "Sáng nào tôi cũng đi tàu, nhưng đôi khi tôi cũng đi xe buýt."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "通う",
+        "reading": "かよう",
+        "meaning_vi": "đi lại thường xuyên",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "毎週",
+        "reading": "まいしゅう",
+        "meaning_vi": "hằng tuần"
+      },
+      {
+        "word": "両方",
+        "reading": "りょうほう",
+        "meaning_vi": "cả hai"
+      },
+      {
+        "word": "楽しい",
+        "reading": "たのしい",
+        "meaning_vi": "vui",
+        "part_of_speech": "Tính từ い"
+      },
+      {
+        "word": "習慣",
+        "reading": "しゅうかん",
+        "meaning_vi": "thói quen"
+      },
+      {
+        "word": "趣味",
+        "reading": "しゅみ",
+        "meaning_vi": "sở thích"
+      },
+      {
+        "word": "運動",
+        "reading": "うんどう",
+        "meaning_vi": "việc vận động"
+      },
+      {
+        "word": "水泳",
+        "reading": "すいえい",
+        "meaning_vi": "môn bơi lội"
+      },
+      {
+        "word": "柔道",
+        "reading": "じゅうどう",
+        "meaning_vi": "môn judo"
+      },
+      {
+        "word": "踊り",
+        "reading": "おどり",
+        "meaning_vi": "điệu múa"
+      },
+      {
+        "word": "漫画",
+        "reading": "まんが",
+        "meaning_vi": "truyện tranh"
+      },
+      {
+        "word": "番組",
+        "reading": "ばんぐみ",
+        "meaning_vi": "chương trình phát sóng"
+      },
+      {
+        "word": "動画",
+        "reading": "どうが",
+        "meaning_vi": "đoạn phim kỹ thuật số"
+      },
+      {
+        "word": "日記",
+        "reading": "にっき",
+        "meaning_vi": "nhật ký"
+      },
+      {
+        "word": "集める",
+        "reading": "あつめる",
+        "meaning_vi": "thu thập, sưu tầm"
+      },
+      {
+        "word": "楽しむ",
+        "reading": "たのしむ",
+        "meaning_vi": "tận hưởng"
+      },
+      {
+        "word": "たいてい",
+        "reading": "たいてい",
+        "meaning_vi": "thường thì"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "週",
+        "han_viet": "Chu",
+        "meaning_vi": "tuần",
+        "stroke_count": 11,
+        "on_readings": [
+          "シュウ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "毎週",
+            "reading": "まいしゅう",
+            "meaning_vi": "hằng tuần"
+          }
+        ]
+      },
+      {
+        "character": "楽",
+        "han_viet": "Lạc, nhạc",
+        "meaning_vi": "vui, nhạc",
+        "stroke_count": 13,
+        "on_readings": [
+          "ガク",
+          "ラク"
+        ],
+        "kun_readings": [
+          "たのしい"
+        ],
+        "words": [
+          {
+            "word": "音楽",
+            "reading": "おんがく",
+            "meaning_vi": "âm nhạc"
+          }
+        ]
+      },
+      {
+        "character": "運",
+        "han_viet": "Vận",
+        "meaning_vi": "vận chuyển, vận động",
+        "stroke_count": 12,
+        "on_readings": [
+          "ウン"
+        ],
+        "kun_readings": [
+          "はこぶ"
+        ],
+        "words": [
+          {
+            "word": "運動",
+            "reading": "うんどう",
+            "meaning_vi": "việc vận động"
+          }
+        ]
+      },
+      {
+        "character": "動",
+        "han_viet": "Động",
+        "meaning_vi": "chuyển động",
+        "stroke_count": 11,
+        "on_readings": [
+          "ドウ"
+        ],
+        "kun_readings": [
+          "うごく",
+          "うごかす"
+        ],
+        "words": [
+          {
+            "word": "動く",
+            "reading": "うごく",
+            "meaning_vi": "chuyển động"
+          }
+        ]
+      },
+      {
+        "character": "歌",
+        "han_viet": "Ca",
+        "meaning_vi": "hát, bài hát",
+        "stroke_count": 14,
+        "on_readings": [
+          "カ"
+        ],
+        "kun_readings": [
+          "うた",
+          "うたう"
+        ],
+        "words": [
+          {
+            "word": "歌う",
+            "reading": "うたう",
+            "meaning_vi": "hát"
+          }
+        ]
+      },
+      {
+        "character": "集",
+        "han_viet": "Tập",
+        "meaning_vi": "tập hợp",
+        "stroke_count": 12,
+        "on_readings": [
+          "シュウ"
+        ],
+        "kun_readings": [
+          "あつまる",
+          "あつめる",
+          "つどう"
+        ],
+        "words": [
+          {
+            "word": "集める",
+            "reading": "あつめる",
+            "meaning_vi": "thu thập"
+          }
+        ]
+      },
+      {
+        "character": "画",
+        "han_viet": "Họa",
+        "meaning_vi": "vẽ, hình ảnh",
+        "stroke_count": 8,
+        "on_readings": [
+          "ガ",
+          "カク",
+          "エ"
+        ],
+        "kun_readings": [
+          "えがく",
+          "かくする",
+          "かぎる"
+        ],
+        "words": [
+          {
+            "word": "映画",
+            "reading": "えいが",
+            "meaning_vi": "phim điện ảnh"
+          }
+        ]
+      },
+      {
+        "character": "映",
+        "han_viet": "Ánh",
+        "meaning_vi": "chiếu, phản chiếu",
+        "stroke_count": 9,
+        "on_readings": [
+          "エイ"
+        ],
+        "kun_readings": [
+          "うつる",
+          "うつす",
+          "はえる"
+        ],
+        "words": [
+          {
+            "word": "映画",
+            "reading": "えいが",
+            "meaning_vi": "phim điện ảnh"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 29,
+    "title": "Trạng thái còn lại và việc đã lỡ xảy ra",
+    "grammar": [
+      {
+        "pattern": "自動詞 ＋ ています",
+        "meaning_vi": "Nêu trạng thái còn lại sau khi một sự thay đổi xảy ra.",
+        "connection": "Vật + が + tự động từ thể て + います.",
+        "examples": [
+          {
+            "jp_text": "電気が消えています。",
+            "reading": "でんきが きえています。",
+            "meaning_vi": "Đèn đang tắt."
+          }
+        ]
+      },
+      {
+        "pattern": "～てしまいました",
+        "meaning_vi": "Nói việc đã hoàn tất hoặc đã lỡ xảy ra. Ngữ cảnh quyết định sắc thái.",
+        "connection": "Động từ thể て + しまいました.",
+        "examples": [
+          {
+            "jp_text": "バスに傘を忘れてしまいました。",
+            "reading": "バスに かさを わすれてしまいました。",
+            "meaning_vi": "Tôi lỡ để quên ô trên xe buýt."
+          }
+        ]
+      },
+      {
+        "pattern": "～まま",
+        "meaning_vi": "Giữ nguyên trạng thái đó khi làm việc khác.",
+        "connection": "Động từ thể た hoặc ない + まま.",
+        "examples": [
+          {
+            "jp_text": "急いでいたので、帽子をかぶったまま教室に入りました。",
+            "reading": "いそいで いたので、ぼうしを かぶったまま きょうしつに はいりました。",
+            "meaning_vi": "Vì vội, tôi vào lớp mà vẫn đội mũ."
+          }
+        ]
+      },
+      {
+        "pattern": "～ている／～てある",
+        "meaning_vi": "Phân biệt trạng thái tự xảy ra và kết quả của việc ai đó đã làm có chủ ý.",
+        "connection": "Tự động từ + ている. Tha động từ + てある.",
+        "examples": [
+          {
+            "jp_text": "会議のため、資料が机に並べてあります。",
+            "reading": "かいぎの ため、しりょうが つくえに ならべて あります。",
+            "meaning_vi": "Tài liệu đã được bày sẵn trên bàn cho cuộc họp."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "消える",
+        "reading": "きえる",
+        "meaning_vi": "tắt, biến mất",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "割れる",
+        "reading": "われる",
+        "meaning_vi": "vỡ",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "壊れる",
+        "reading": "こわれる",
+        "meaning_vi": "bị hỏng",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "傘",
+        "reading": "かさ",
+        "meaning_vi": "ô, dù"
+      },
+      {
+        "word": "落とす",
+        "reading": "おとす",
+        "meaning_vi": "làm rơi",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "破れる",
+        "reading": "やぶれる",
+        "meaning_vi": "bị rách"
+      },
+      {
+        "word": "折れる",
+        "reading": "おれる",
+        "meaning_vi": "bị gãy"
+      },
+      {
+        "word": "曲がる",
+        "reading": "まがる",
+        "meaning_vi": "cong, rẽ"
+      },
+      {
+        "word": "汚れる",
+        "reading": "よごれる",
+        "meaning_vi": "bị bẩn"
+      },
+      {
+        "word": "倒れる",
+        "reading": "たおれる",
+        "meaning_vi": "ngã, đổ"
+      },
+      {
+        "word": "外れる",
+        "reading": "はずれる",
+        "meaning_vi": "tuột khỏi chỗ gắn"
+      },
+      {
+        "word": "抜ける",
+        "reading": "ぬける",
+        "meaning_vi": "rụng, tuột ra"
+      },
+      {
+        "word": "こぼす",
+        "reading": "こぼす",
+        "meaning_vi": "làm tràn, làm đổ chất lỏng"
+      },
+      {
+        "word": "濡れる",
+        "reading": "ぬれる",
+        "meaning_vi": "bị ướt"
+      },
+      {
+        "word": "乾く",
+        "reading": "かわく",
+        "meaning_vi": "khô"
+      },
+      {
+        "word": "なくす",
+        "reading": "なくす",
+        "meaning_vi": "làm mất"
+      },
+      {
+        "word": "鍵",
+        "reading": "かぎ",
+        "meaning_vi": "chìa khóa"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "消",
+        "han_viet": "Tiêu",
+        "meaning_vi": "tắt, biến mất",
+        "stroke_count": 10,
+        "on_readings": [
+          "ショウ"
+        ],
+        "kun_readings": [
+          "きえる",
+          "けす"
+        ],
+        "words": [
+          {
+            "word": "消える",
+            "reading": "きえる",
+            "meaning_vi": "tắt"
+          }
+        ]
+      },
+      {
+        "character": "落",
+        "han_viet": "Lạc",
+        "meaning_vi": "rơi",
+        "stroke_count": 12,
+        "on_readings": [
+          "ラク"
+        ],
+        "kun_readings": [
+          "おちる",
+          "おとす"
+        ],
+        "words": [
+          {
+            "word": "落とす",
+            "reading": "おとす",
+            "meaning_vi": "làm rơi"
+          }
+        ]
+      },
+      {
+        "character": "洗",
+        "han_viet": "Tẩy",
+        "meaning_vi": "rửa, giặt",
+        "stroke_count": 9,
+        "on_readings": [
+          "セン"
+        ],
+        "kun_readings": [
+          "あらう"
+        ],
+        "words": [
+          {
+            "word": "洗う",
+            "reading": "あらう",
+            "meaning_vi": "rửa"
+          }
+        ]
+      },
+      {
+        "character": "転",
+        "han_viet": "Chuyển",
+        "meaning_vi": "lăn, ngã, chuyển",
+        "stroke_count": 11,
+        "on_readings": [
+          "テン"
+        ],
+        "kun_readings": [
+          "ころがる",
+          "ころげる",
+          "ころがす"
+        ],
+        "words": [
+          {
+            "word": "転ぶ",
+            "reading": "ころぶ",
+            "meaning_vi": "ngã"
+          }
+        ]
+      },
+      {
+        "character": "死",
+        "han_viet": "Tử",
+        "meaning_vi": "chết",
+        "stroke_count": 6,
+        "on_readings": [
+          "シ"
+        ],
+        "kun_readings": [
+          "しぬ",
+          "しに"
+        ],
+        "words": [
+          {
+            "word": "死ぬ",
+            "reading": "しぬ",
+            "meaning_vi": "chết"
+          }
+        ]
+      },
+      {
+        "character": "不",
+        "han_viet": "Bất",
+        "meaning_vi": "không, bất",
+        "stroke_count": 4,
+        "on_readings": [
+          "フ",
+          "ブ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "不便",
+            "reading": "ふべん",
+            "meaning_vi": "bất tiện"
+          }
+        ]
+      },
+      {
+        "character": "合",
+        "han_viet": "Hợp",
+        "meaning_vi": "hợp, khớp",
+        "stroke_count": 6,
+        "on_readings": [
+          "ゴウ",
+          "ガッ",
+          "カッ"
+        ],
+        "kun_readings": [
+          "あう",
+          "あい",
+          "あわす"
+        ],
+        "words": [
+          {
+            "word": "間に合う",
+            "reading": "まにあう",
+            "meaning_vi": "kịp giờ"
+          }
+        ]
+      },
+      {
+        "character": "開",
+        "han_viet": "Khai",
+        "meaning_vi": "mở",
+        "stroke_count": 12,
+        "on_readings": [
+          "カイ"
+        ],
+        "kun_readings": [
+          "ひらく",
+          "ひらき",
+          "ひらける"
+        ],
+        "words": [
+          {
+            "word": "開く",
+            "reading": "ひらく",
+            "meaning_vi": "mở ra"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 30,
+    "title": "Việc đã sắp sẵn và chuẩn bị trước",
+    "grammar": [
+      {
+        "pattern": "他動詞 ＋ てあります",
+        "meaning_vi": "Miêu tả trạng thái có được do ai đó chủ ý làm để lại.",
+        "connection": "Vật + が + tha động từ thể て + あります.",
+        "examples": [
+          {
+            "jp_text": "黒板に明日の予定が書いてあります。",
+            "reading": "こくばんに あしたの よていが かいてあります。",
+            "meaning_vi": "Lịch ngày mai đã được ghi sẵn trên bảng."
+          }
+        ]
+      },
+      {
+        "pattern": "～ておきます",
+        "meaning_vi": "Làm trước để chuẩn bị hoặc giữ một trạng thái cho việc sau.",
+        "connection": "Động từ thể て + おきます.",
+        "examples": [
+          {
+            "jp_text": "会議の前に資料を印刷しておきます。",
+            "reading": "かいぎの まえに しりょうを いんさつしておきます。",
+            "meaning_vi": "Tôi sẽ in sẵn tài liệu trước cuộc họp."
+          }
+        ]
+      },
+      {
+        "pattern": "～までに",
+        "meaning_vi": "Đặt hạn chót hoàn thành một việc.",
+        "connection": "Mốc thời gian + までに + hành động hoàn thành.",
+        "examples": [
+          {
+            "jp_text": "申込書は金曜日までに出してください。",
+            "reading": "もうしこみしょは きんようびまでに だして ください。",
+            "meaning_vi": "Hãy nộp đơn đăng ký muộn nhất vào thứ Sáu."
+          }
+        ]
+      },
+      {
+        "pattern": "～まで",
+        "meaning_vi": "Chỉ thời điểm một hành động hoặc trạng thái kéo dài tới.",
+        "connection": "Mốc thời gian + まで + hành động tiếp diễn.",
+        "examples": [
+          {
+            "jp_text": "図書館は朝九時から夕方六時まで開いています。",
+            "reading": "としょかんは あさ くじから ゆうがた ろくじまで あいて います。",
+            "meaning_vi": "Thư viện mở cửa từ 9 giờ sáng đến 6 giờ chiều."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "資料",
+        "reading": "しりょう",
+        "meaning_vi": "tài liệu"
+      },
+      {
+        "word": "黒板",
+        "reading": "こくばん",
+        "meaning_vi": "bảng đen"
+      },
+      {
+        "word": "印刷",
+        "reading": "いんさつ",
+        "meaning_vi": "in ấn"
+      },
+      {
+        "word": "片づける",
+        "reading": "かたづける",
+        "meaning_vi": "dọn dẹp",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "そのまま",
+        "reading": "そのまま",
+        "meaning_vi": "để nguyên như vậy"
+      },
+      {
+        "word": "整理する",
+        "reading": "せいりする",
+        "meaning_vi": "sắp xếp cho ngăn nắp"
+      },
+      {
+        "word": "並べる",
+        "reading": "ならべる",
+        "meaning_vi": "xếp thành hàng"
+      },
+      {
+        "word": "貼る",
+        "reading": "はる",
+        "meaning_vi": "dán lên"
+      },
+      {
+        "word": "掲示板",
+        "reading": "けいじばん",
+        "meaning_vi": "bảng thông báo"
+      },
+      {
+        "word": "引き出し",
+        "reading": "ひきだし",
+        "meaning_vi": "ngăn kéo"
+      },
+      {
+        "word": "棚",
+        "reading": "たな",
+        "meaning_vi": "kệ"
+      },
+      {
+        "word": "箱詰め",
+        "reading": "はこづめ",
+        "meaning_vi": "việc đóng vào hộp"
+      },
+      {
+        "word": "袋",
+        "reading": "ふくろ",
+        "meaning_vi": "túi, bao"
+      },
+      {
+        "word": "片付け",
+        "reading": "かたづけ",
+        "meaning_vi": "việc dọn dẹp"
+      },
+      {
+        "word": "机",
+        "reading": "つくえ",
+        "meaning_vi": "bàn làm việc"
+      },
+      {
+        "word": "残す",
+        "reading": "のこす",
+        "meaning_vi": "để lại, chừa lại"
+      },
+      {
+        "word": "補う",
+        "reading": "おぎなう",
+        "meaning_vi": "bù vào phần thiếu"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "黒",
+        "han_viet": "Hắc",
+        "meaning_vi": "đen",
+        "stroke_count": 11,
+        "on_readings": [
+          "コク"
+        ],
+        "kun_readings": [
+          "くろ",
+          "くろい"
+        ],
+        "words": [
+          {
+            "word": "黒板",
+            "reading": "こくばん",
+            "meaning_vi": "bảng đen"
+          }
+        ]
+      },
+      {
+        "character": "予",
+        "han_viet": "Dự",
+        "meaning_vi": "trước, dự định",
+        "stroke_count": 4,
+        "on_readings": [
+          "ヨ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "予定",
+            "reading": "よてい",
+            "meaning_vi": "lịch dự kiến"
+          }
+        ]
+      },
+      {
+        "character": "書",
+        "han_viet": "Thư",
+        "meaning_vi": "viết, sách",
+        "stroke_count": 10,
+        "on_readings": [
+          "ショ"
+        ],
+        "kun_readings": [
+          "かく"
+        ],
+        "words": [
+          {
+            "word": "書く",
+            "reading": "かく",
+            "meaning_vi": "viết"
+          }
+        ]
+      },
+      {
+        "character": "理",
+        "han_viet": "Lý",
+        "meaning_vi": "lý lẽ, xử lý",
+        "stroke_count": 11,
+        "on_readings": [
+          "リ"
+        ],
+        "kun_readings": [
+          "ことわり"
+        ],
+        "words": [
+          {
+            "word": "料理",
+            "reading": "りょうり",
+            "meaning_vi": "món ăn, việc nấu nướng"
+          }
+        ]
+      },
+      {
+        "character": "入",
+        "han_viet": "Nhập",
+        "meaning_vi": "vào, đưa vào",
+        "stroke_count": 2,
+        "on_readings": [
+          "ニュウ",
+          "ジュ"
+        ],
+        "kun_readings": [
+          "いる",
+          "いれる",
+          "はいる"
+        ],
+        "words": [
+          {
+            "word": "入れる",
+            "reading": "いれる",
+            "meaning_vi": "cho vào"
+          }
+        ]
+      },
+      {
+        "character": "引",
+        "han_viet": "Dẫn",
+        "meaning_vi": "kéo",
+        "stroke_count": 4,
+        "on_readings": [
+          "イン"
+        ],
+        "kun_readings": [
+          "ひく",
+          "ひける"
+        ],
+        "words": [
+          {
+            "word": "引き出し",
+            "reading": "ひきだし",
+            "meaning_vi": "ngăn kéo"
+          }
+        ]
+      },
+      {
+        "character": "使",
+        "han_viet": "Sử",
+        "meaning_vi": "dùng",
+        "stroke_count": 8,
+        "on_readings": [
+          "シ"
+        ],
+        "kun_readings": [
+          "つかう",
+          "つかい"
+        ],
+        "words": [
+          {
+            "word": "使う",
+            "reading": "つかう",
+            "meaning_vi": "sử dụng"
+          }
+        ]
+      },
+      {
+        "character": "所",
+        "han_viet": "Sở",
+        "meaning_vi": "nơi, chỗ",
+        "stroke_count": 8,
+        "on_readings": [
+          "ショ"
+        ],
+        "kun_readings": [
+          "ところ",
+          "どころ",
+          "とこ"
+        ],
+        "words": [
+          {
+            "word": "場所",
+            "reading": "ばしょ",
+            "meaning_vi": "địa điểm"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 31,
+    "title": "Ý định cá nhân và lịch đã định",
+    "grammar": [
+      {
+        "pattern": "意向形＋と思っています",
+        "meaning_vi": "Nói về ý định đã có từ trước.",
+        "connection": "Động từ thể ý chí + と思っています.",
+        "examples": [
+          {
+            "jp_text": "春から料理を習おうと思っています。",
+            "reading": "はるから りょうりを ならおうと おもっています。",
+            "meaning_vi": "Tôi định học nấu ăn từ mùa xuân."
+          }
+        ]
+      },
+      {
+        "pattern": "～つもりです",
+        "meaning_vi": "Nói quyết định cá nhân sẽ làm hoặc không làm.",
+        "connection": "Động từ thể từ điển hay thể ない + つもりです.",
+        "examples": [
+          {
+            "jp_text": "今度の休みは遠くへ行かないつもりです。",
+            "reading": "こんどの やすみは とおくへ いかない つもりです。",
+            "meaning_vi": "Kỳ nghỉ tới tôi định không đi xa."
+          }
+        ]
+      },
+      {
+        "pattern": "～予定です",
+        "meaning_vi": "Nói việc đã có trong kế hoạch hoặc lịch trình.",
+        "connection": "Động từ thể từ điển + 予定です, hoặc danh từ + の予定です.",
+        "examples": [
+          {
+            "jp_text": "工事は来月に終わる予定です。",
+            "reading": "こうじは らいげつに おわる よていです。",
+            "meaning_vi": "Công trình dự kiến kết thúc vào tháng sau."
+          }
+        ]
+      },
+      {
+        "pattern": "～ことにします",
+        "meaning_vi": "Diễn đạt quyết định do chính người nói đưa ra.",
+        "connection": "Động từ thể từ điển hoặc ない + ことにします.",
+        "examples": [
+          {
+            "jp_text": "誰にも頼まれていませんが、自分で決めて、来月から車を使わないことにしました。",
+            "reading": "だれにも たのまれて いませんが、じぶんで きめて、らいげつから くるまを つかわないことに しました。",
+            "meaning_vi": "Không ai yêu cầu, nhưng tôi tự quyết định từ tháng sau sẽ không dùng ô tô."
+          }
+        ]
+      },
+      {
+        "pattern": "～ことになります",
+        "meaning_vi": "Diễn đạt việc đã được sắp xếp hoặc quyết định do hoàn cảnh hoặc người khác.",
+        "connection": "Động từ thể từ điển hoặc ない + ことになります.",
+        "examples": [
+          {
+            "jp_text": "会社の決定で、来月から大阪で働くことになりました。",
+            "reading": "かいしゃの けっていで、らいげつから おおさかで はたらくことに なりました。",
+            "meaning_vi": "Theo quyết định của công ty, tôi sẽ làm việc ở Osaka từ tháng sau."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "始める",
+        "reading": "はじめる",
+        "meaning_vi": "bắt đầu",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "計画",
+        "reading": "けいかく",
+        "meaning_vi": "kế hoạch"
+      },
+      {
+        "word": "工事",
+        "reading": "こうじ",
+        "meaning_vi": "thi công"
+      },
+      {
+        "word": "予定",
+        "reading": "よてい",
+        "meaning_vi": "lịch dự kiến"
+      },
+      {
+        "word": "続ける",
+        "reading": "つづける",
+        "meaning_vi": "tiếp tục",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "予定表",
+        "reading": "よていひょう",
+        "meaning_vi": "bảng lịch dự kiến"
+      },
+      {
+        "word": "申し込む",
+        "reading": "もうしこむ",
+        "meaning_vi": "đăng ký, nộp đơn"
+      },
+      {
+        "word": "予約する",
+        "reading": "よやくする",
+        "meaning_vi": "đặt trước"
+      },
+      {
+        "word": "延期する",
+        "reading": "えんきする",
+        "meaning_vi": "dời sang lúc muộn hơn"
+      },
+      {
+        "word": "変更する",
+        "reading": "へんこうする",
+        "meaning_vi": "thay đổi"
+      },
+      {
+        "word": "決まる",
+        "reading": "きまる",
+        "meaning_vi": "được quyết định"
+      },
+      {
+        "word": "出発",
+        "reading": "しゅっぱつ",
+        "meaning_vi": "sự khởi hành"
+      },
+      {
+        "word": "到着",
+        "reading": "とうちゃく",
+        "meaning_vi": "sự đến nơi"
+      },
+      {
+        "word": "将来",
+        "reading": "しょうらい",
+        "meaning_vi": "tương lai"
+      },
+      {
+        "word": "目標",
+        "reading": "もくひょう",
+        "meaning_vi": "mục tiêu"
+      },
+      {
+        "word": "卒業",
+        "reading": "そつぎょう",
+        "meaning_vi": "việc tốt nghiệp"
+      },
+      {
+        "word": "就職",
+        "reading": "しゅうしょく",
+        "meaning_vi": "việc đi làm, tìm được việc"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "計",
+        "han_viet": "Kế",
+        "meaning_vi": "tính, lập kế hoạch",
+        "stroke_count": 9,
+        "on_readings": [
+          "ケイ"
+        ],
+        "kun_readings": [
+          "はかる"
+        ],
+        "words": [
+          {
+            "word": "計画",
+            "reading": "けいかく",
+            "meaning_vi": "kế hoạch"
+          }
+        ]
+      },
+      {
+        "character": "続",
+        "han_viet": "Tục",
+        "meaning_vi": "tiếp tục",
+        "stroke_count": 13,
+        "on_readings": [
+          "ゾク"
+        ],
+        "kun_readings": [
+          "つづく",
+          "つづける"
+        ],
+        "words": [
+          {
+            "word": "続ける",
+            "reading": "つづける",
+            "meaning_vi": "tiếp tục"
+          }
+        ]
+      },
+      {
+        "character": "次",
+        "han_viet": "Thứ",
+        "meaning_vi": "tiếp theo",
+        "stroke_count": 6,
+        "on_readings": [
+          "ジ",
+          "シ"
+        ],
+        "kun_readings": [
+          "つぐ",
+          "つぎ"
+        ],
+        "words": [
+          {
+            "word": "次",
+            "reading": "つぎ",
+            "meaning_vi": "tiếp theo"
+          }
+        ]
+      },
+      {
+        "character": "待",
+        "han_viet": "Đãi",
+        "meaning_vi": "chờ",
+        "stroke_count": 9,
+        "on_readings": [
+          "タイ"
+        ],
+        "kun_readings": [
+          "まつ"
+        ],
+        "words": [
+          {
+            "word": "待つ",
+            "reading": "まつ",
+            "meaning_vi": "đợi"
+          }
+        ]
+      },
+      {
+        "character": "着",
+        "han_viet": "Trước",
+        "meaning_vi": "đến nơi, mặc",
+        "stroke_count": 12,
+        "on_readings": [
+          "チャク",
+          "ジャク"
+        ],
+        "kun_readings": [
+          "きる",
+          "きせる",
+          "つく"
+        ],
+        "words": [
+          {
+            "word": "到着",
+            "reading": "とうちゃく",
+            "meaning_vi": "sự đến nơi"
+          }
+        ]
+      },
+      {
+        "character": "始",
+        "han_viet": "Thủy",
+        "meaning_vi": "bắt đầu",
+        "stroke_count": 8,
+        "on_readings": [
+          "シ"
+        ],
+        "kun_readings": [
+          "はじめる",
+          "はじまる"
+        ],
+        "words": [
+          {
+            "word": "始める",
+            "reading": "はじめる",
+            "meaning_vi": "bắt đầu"
+          }
+        ]
+      },
+      {
+        "character": "終",
+        "han_viet": "Chung",
+        "meaning_vi": "kết thúc",
+        "stroke_count": 11,
+        "on_readings": [
+          "シュウ"
+        ],
+        "kun_readings": [
+          "おわる",
+          "おえる",
+          "つい"
+        ],
+        "words": [
+          {
+            "word": "終わる",
+            "reading": "おわる",
+            "meaning_vi": "kết thúc"
+          }
+        ]
+      },
+      {
+        "character": "工",
+        "han_viet": "Công",
+        "meaning_vi": "kỹ nghệ, thi công",
+        "stroke_count": 3,
+        "on_readings": [
+          "コウ",
+          "ク",
+          "グ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "工事",
+            "reading": "こうじ",
+            "meaning_vi": "việc thi công"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 32,
+    "title": "Khuyên nhủ và nói điều có thể xảy ra",
+    "grammar": [
+      {
+        "pattern": "～ほうがいいです",
+        "meaning_vi": "Khuyên nên hoặc không nên làm gì.",
+        "connection": "Thể た + ほうがいいです khi khuyên làm. Thể ない + ほうがいいです khi khuyên tránh.",
+        "examples": [
+          {
+            "jp_text": "今日は早く帰ったほうがいいですよ。",
+            "reading": "きょうは はやく かえったほうが いいですよ。",
+            "meaning_vi": "Hôm nay bạn nên về sớm."
+          }
+        ]
+      },
+      {
+        "pattern": "～でしょう",
+        "meaning_vi": "Nêu dự đoán về tình huống.",
+        "connection": "Mệnh đề thường + でしょう. Bỏ だ sau danh từ và tính từ な ở hiện tại khẳng định.",
+        "examples": [
+          {
+            "jp_text": "夕方には風が弱くなるでしょう。",
+            "reading": "ゆうがたには かぜが よわくなるでしょう。",
+            "meaning_vi": "Có lẽ đến chiều tối gió sẽ yếu đi."
+          }
+        ]
+      },
+      {
+        "pattern": "～かもしれません",
+        "meaning_vi": "Nêu một khả năng còn chưa chắc chắn.",
+        "connection": "Mệnh đề thường + かもしれません. Bỏ だ ở hiện tại khẳng định của danh từ và tính từ な.",
+        "examples": [
+          {
+            "jp_text": "帰りのバスは混むかもしれません。",
+            "reading": "かえりの バスは こむかもしれません。",
+            "meaning_vi": "Chuyến xe buýt lượt về có thể đông."
+          }
+        ]
+      },
+      {
+        "pattern": "～といいです",
+        "meaning_vi": "Bày tỏ mong muốn một điều sẽ xảy ra.",
+        "connection": "Mệnh đề thể thông thường + といいです.",
+        "examples": [
+          {
+            "jp_text": "海に遊びに行くので、明日は晴れるといいですね。",
+            "reading": "うみに あそびに いくので、あしたは はれると いいですね。",
+            "meaning_vi": "Mai đi biển chơi nên mong trời nắng nhỉ."
+          }
+        ]
+      },
+      {
+        "pattern": "～ないと（いけません）",
+        "meaning_vi": "Nói cần làm việc gì để tránh hậu quả bất lợi.",
+        "connection": "Động từ thể ない + といけません. Khẩu ngữ có thể lược いけません.",
+        "examples": [
+          {
+            "jp_text": "もう夜の十一時です。明日は早いので、もう寝ないといけません。",
+            "reading": "もう よるの じゅういちじです。あしたは はやいので、もう ねないと いけません。",
+            "meaning_vi": "Đã 11 giờ đêm. Mai phải dậy sớm nên tôi phải đi ngủ thôi."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "天気予報",
+        "reading": "てんきよほう",
+        "meaning_vi": "dự báo thời tiết"
+      },
+      {
+        "word": "曇る",
+        "reading": "くもる",
+        "meaning_vi": "trời nhiều mây",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "混む",
+        "reading": "こむ",
+        "meaning_vi": "đông người",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "夕方",
+        "reading": "ゆうがた",
+        "meaning_vi": "chiều tối"
+      },
+      {
+        "word": "相談",
+        "reading": "そうだん",
+        "meaning_vi": "trao đổi, xin lời khuyên"
+      },
+      {
+        "word": "予報",
+        "reading": "よほう",
+        "meaning_vi": "bản dự báo"
+      },
+      {
+        "word": "台風",
+        "reading": "たいふう",
+        "meaning_vi": "bão nhiệt đới"
+      },
+      {
+        "word": "大雨",
+        "reading": "おおあめ",
+        "meaning_vi": "mưa lớn"
+      },
+      {
+        "word": "気温",
+        "reading": "きおん",
+        "meaning_vi": "nhiệt độ không khí"
+      },
+      {
+        "word": "雷",
+        "reading": "かみなり",
+        "meaning_vi": "sấm sét"
+      },
+      {
+        "word": "風邪",
+        "reading": "かぜ",
+        "meaning_vi": "cảm lạnh"
+      },
+      {
+        "word": "熱",
+        "reading": "ねつ",
+        "meaning_vi": "sốt; nhiệt"
+      },
+      {
+        "word": "せき",
+        "reading": "せき",
+        "meaning_vi": "cơn ho"
+      },
+      {
+        "word": "のど",
+        "reading": "のど",
+        "meaning_vi": "cổ họng"
+      },
+      {
+        "word": "治る",
+        "reading": "なおる",
+        "meaning_vi": "khỏi bệnh"
+      },
+      {
+        "word": "無理",
+        "reading": "むり",
+        "meaning_vi": "quá sức, khó thực hiện"
+      },
+      {
+        "word": "十分",
+        "reading": "じゅうぶん",
+        "meaning_vi": "đủ, đầy đủ"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "風",
+        "han_viet": "Phong",
+        "meaning_vi": "gió",
+        "stroke_count": 9,
+        "on_readings": [
+          "フウ"
+        ],
+        "kun_readings": [
+          "かぜ"
+        ],
+        "words": [
+          {
+            "word": "風",
+            "reading": "かぜ",
+            "meaning_vi": "gió"
+          }
+        ]
+      },
+      {
+        "character": "弱",
+        "han_viet": "Nhược",
+        "meaning_vi": "yếu",
+        "stroke_count": 10,
+        "on_readings": [
+          "ジャク"
+        ],
+        "kun_readings": [
+          "よわい"
+        ],
+        "words": [
+          {
+            "word": "弱い",
+            "reading": "よわい",
+            "meaning_vi": "yếu"
+          }
+        ]
+      },
+      {
+        "character": "天",
+        "han_viet": "Thiên",
+        "meaning_vi": "trời",
+        "stroke_count": 4,
+        "on_readings": [
+          "テン"
+        ],
+        "kun_readings": [
+          "あまつ",
+          "あめ",
+          "あま"
+        ],
+        "words": [
+          {
+            "word": "天気",
+            "reading": "てんき",
+            "meaning_vi": "thời tiết"
+          }
+        ]
+      },
+      {
+        "character": "寒",
+        "han_viet": "Hàn",
+        "meaning_vi": "lạnh",
+        "stroke_count": 12,
+        "on_readings": [
+          "カン"
+        ],
+        "kun_readings": [
+          "さむい"
+        ],
+        "words": [
+          {
+            "word": "寒い",
+            "reading": "さむい",
+            "meaning_vi": "lạnh"
+          }
+        ]
+      },
+      {
+        "character": "薬",
+        "han_viet": "Dược",
+        "meaning_vi": "thuốc",
+        "stroke_count": 16,
+        "on_readings": [
+          "ヤク"
+        ],
+        "kun_readings": [
+          "くすり"
+        ],
+        "words": [
+          {
+            "word": "薬",
+            "reading": "くすり",
+            "meaning_vi": "thuốc"
+          }
+        ]
+      },
+      {
+        "character": "体",
+        "han_viet": "Thể",
+        "meaning_vi": "cơ thể",
+        "stroke_count": 7,
+        "on_readings": [
+          "タイ",
+          "テイ"
+        ],
+        "kun_readings": [
+          "からだ",
+          "かたち"
+        ],
+        "words": [
+          {
+            "word": "体",
+            "reading": "からだ",
+            "meaning_vi": "cơ thể"
+          }
+        ]
+      },
+      {
+        "character": "病",
+        "han_viet": "Bệnh",
+        "meaning_vi": "bệnh",
+        "stroke_count": 10,
+        "on_readings": [
+          "ビョウ",
+          "ヘイ"
+        ],
+        "kun_readings": [
+          "やむ",
+          "やまい"
+        ],
+        "words": [
+          {
+            "word": "病気",
+            "reading": "びょうき",
+            "meaning_vi": "bệnh tật"
+          }
+        ]
+      },
+      {
+        "character": "院",
+        "han_viet": "Viện",
+        "meaning_vi": "cơ sở, viện",
+        "stroke_count": 10,
+        "on_readings": [
+          "イン"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "病院",
+            "reading": "びょういん",
+            "meaning_vi": "bệnh viện"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 33,
+    "title": "Hiểu biển báo và nhắn lại lời",
+    "grammar": [
+      {
+        "pattern": "命令形／禁止形",
+        "meaning_vi": "Nhận ra mệnh lệnh mạnh và lời cấm thường gặp ở biển báo hoặc tình huống gấp.",
+        "connection": "Nhóm I đổi cuối sang hàng え, nhóm II thêm ろ vào gốc. Dạng cấm dùng thể từ điển + な.",
+        "examples": [
+          {
+            "jp_text": "ここで止まるな。",
+            "reading": "ここで とまるな。",
+            "meaning_vi": "Cấm dừng ở đây."
+          }
+        ]
+      },
+      {
+        "pattern": "～という意味です",
+        "meaning_vi": "Giải nghĩa từ hoặc biển báo.",
+        "connection": "Nội dung trích dẫn + という意味です.",
+        "examples": [
+          {
+            "jp_text": "「使用中」は、今使っているという意味です。",
+            "reading": "「しようちゅう」は、いま つかっているという いみです。",
+            "meaning_vi": "“Đang sử dụng” nghĩa là hiện có người dùng."
+          }
+        ]
+      },
+      {
+        "pattern": "～と伝えていただけませんか",
+        "meaning_vi": "Lịch sự nhờ người khác chuyển lời.",
+        "connection": "Lời nhắn + と伝えていただけませんか.",
+        "examples": [
+          {
+            "jp_text": "山田さんに五時に戻ると伝えていただけませんか。",
+            "reading": "やまださんに ごじに もどると つたえていただけませんか。",
+            "meaning_vi": "Anh chị nhắn giúp anh Yamada là tôi sẽ quay lại lúc 5 giờ được không?"
+          }
+        ]
+      },
+      {
+        "pattern": "～なさい",
+        "meaning_vi": "Chỉ dẫn trực tiếp, thường từ người lớn, giáo viên hoặc đề thi.",
+        "connection": "Thân động từ thể ます + なさい.",
+        "examples": [
+          {
+            "jp_text": "試験の指示：「答えを一つ選びなさい。」",
+            "reading": "しけんの しじ：「こたえを ひとつ えらびなさい。」",
+            "meaning_vi": "Chỉ dẫn đề thi: “Hãy chọn một đáp án.”"
+          }
+        ]
+      },
+      {
+        "pattern": "～てはいけません",
+        "meaning_vi": "Nêu việc bị cấm.",
+        "connection": "Động từ thể て + はいけません.",
+        "examples": [
+          {
+            "jp_text": "この部屋では写真を撮ってはいけません。撮影禁止です。",
+            "reading": "この へやでは しゃしんを とっては いけません。さつえいきんしです。",
+            "meaning_vi": "Không được chụp ảnh trong phòng này. Ở đây cấm chụp ảnh."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "標識",
+        "reading": "ひょうしき",
+        "meaning_vi": "biển báo"
+      },
+      {
+        "word": "使用中",
+        "reading": "しようちゅう",
+        "meaning_vi": "đang sử dụng"
+      },
+      {
+        "word": "伝える",
+        "reading": "つたえる",
+        "meaning_vi": "truyền đạt",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "戻る",
+        "reading": "もどる",
+        "meaning_vi": "quay lại",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "意味",
+        "reading": "いみ",
+        "meaning_vi": "ý nghĩa"
+      },
+      {
+        "word": "禁止",
+        "reading": "きんし",
+        "meaning_vi": "sự cấm"
+      },
+      {
+        "word": "立入禁止",
+        "reading": "たちいりきんし",
+        "meaning_vi": "cấm vào khu vực này"
+      },
+      {
+        "word": "徐行",
+        "reading": "じょこう",
+        "meaning_vi": "chạy chậm"
+      },
+      {
+        "word": "入口",
+        "reading": "いりぐち",
+        "meaning_vi": "lối vào"
+      },
+      {
+        "word": "出口",
+        "reading": "でぐち",
+        "meaning_vi": "lối ra"
+      },
+      {
+        "word": "注目",
+        "reading": "ちゅうもく",
+        "meaning_vi": "sự chú ý"
+      },
+      {
+        "word": "危険",
+        "reading": "きけん",
+        "meaning_vi": "nguy hiểm"
+      },
+      {
+        "word": "警察",
+        "reading": "けいさつ",
+        "meaning_vi": "cảnh sát"
+      },
+      {
+        "word": "係員",
+        "reading": "かかりいん",
+        "meaning_vi": "nhân viên phụ trách"
+      },
+      {
+        "word": "伝言",
+        "reading": "でんごん",
+        "meaning_vi": "lời nhắn"
+      },
+      {
+        "word": "留守",
+        "reading": "るす",
+        "meaning_vi": "vắng nhà"
+      },
+      {
+        "word": "連絡先",
+        "reading": "れんらくさき",
+        "meaning_vi": "thông tin liên hệ"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "止",
+        "han_viet": "Chỉ",
+        "meaning_vi": "dừng",
+        "stroke_count": 4,
+        "on_readings": [
+          "シ"
+        ],
+        "kun_readings": [
+          "とまる",
+          "とめる"
+        ],
+        "words": [
+          {
+            "word": "止まる",
+            "reading": "とまる",
+            "meaning_vi": "dừng lại"
+          }
+        ]
+      },
+      {
+        "character": "伝",
+        "han_viet": "Truyền",
+        "meaning_vi": "truyền đạt",
+        "stroke_count": 6,
+        "on_readings": [
+          "デン"
+        ],
+        "kun_readings": [
+          "つたえる"
+        ],
+        "words": [
+          {
+            "word": "伝える",
+            "reading": "つたえる",
+            "meaning_vi": "truyền đạt"
+          }
+        ]
+      },
+      {
+        "character": "険",
+        "han_viet": "Hiểm",
+        "meaning_vi": "nguy hiểm, hiểm trở",
+        "stroke_count": 11,
+        "on_readings": [
+          "ケン"
+        ],
+        "kun_readings": [
+          "けわしい"
+        ],
+        "words": [
+          {
+            "word": "危険",
+            "reading": "きけん",
+            "meaning_vi": "nguy hiểm"
+          }
+        ]
+      },
+      {
+        "character": "危",
+        "han_viet": "Nguy",
+        "meaning_vi": "nguy hiểm",
+        "stroke_count": 6,
+        "on_readings": [
+          "キ"
+        ],
+        "kun_readings": [
+          "あぶない",
+          "あやうい",
+          "あやぶむ"
+        ],
+        "words": [
+          {
+            "word": "危ない",
+            "reading": "あぶない",
+            "meaning_vi": "nguy hiểm"
+          }
+        ]
+      },
+      {
+        "character": "注",
+        "han_viet": "Chú",
+        "meaning_vi": "lưu ý, rót",
+        "stroke_count": 8,
+        "on_readings": [
+          "チュウ"
+        ],
+        "kun_readings": [
+          "そそぐ",
+          "さす",
+          "つぐ"
+        ],
+        "words": [
+          {
+            "word": "注意",
+            "reading": "ちゅうい",
+            "meaning_vi": "sự chú ý"
+          }
+        ]
+      },
+      {
+        "character": "意",
+        "han_viet": "Ý",
+        "meaning_vi": "ý, suy nghĩ",
+        "stroke_count": 13,
+        "on_readings": [
+          "イ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "意味",
+            "reading": "いみ",
+            "meaning_vi": "ý nghĩa"
+          }
+        ]
+      },
+      {
+        "character": "味",
+        "han_viet": "Vị",
+        "meaning_vi": "vị, hương vị",
+        "stroke_count": 8,
+        "on_readings": [
+          "ミ"
+        ],
+        "kun_readings": [
+          "あじ",
+          "あじわう"
+        ],
+        "words": [
+          {
+            "word": "味",
+            "reading": "あじ",
+            "meaning_vi": "hương vị"
+          }
+        ]
+      },
+      {
+        "character": "口",
+        "han_viet": "Khẩu",
+        "meaning_vi": "miệng, lối mở",
+        "stroke_count": 3,
+        "on_readings": [
+          "コウ",
+          "ク"
+        ],
+        "kun_readings": [
+          "くち"
+        ],
+        "words": [
+          {
+            "word": "入口",
+            "reading": "いりぐち",
+            "meaning_vi": "lối vào"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 34,
+    "title": "Làm theo chỉ dẫn và nói trình tự",
+    "grammar": [
+      {
+        "pattern": "～とおりに",
+        "meaning_vi": "Làm theo đúng mẫu, chỉ dẫn hoặc điều đã thấy.",
+        "connection": "Động từ thể từ điển hoặc thể た + とおりに. Danh từ + のとおりに.",
+        "examples": [
+          {
+            "jp_text": "説明書のとおりに机を組み立てました。",
+            "reading": "せつめいしょの とおりに つくえを くみたてました。",
+            "meaning_vi": "Tôi đã lắp bàn theo tờ hướng dẫn."
+          }
+        ]
+      },
+      {
+        "pattern": "～たあとで",
+        "meaning_vi": "Nói việc B diễn ra sau khi A hoàn thành.",
+        "connection": "Động từ thể た hoặc danh từ + の, rồi thêm あとで.",
+        "examples": [
+          {
+            "jp_text": "名前を書いたあとで、この紙を出してください。",
+            "reading": "なまえを かいた あとで、この かみを だしてください。",
+            "meaning_vi": "Viết tên xong thì nộp tờ giấy này."
+          }
+        ]
+      },
+      {
+        "pattern": "～ないで",
+        "meaning_vi": "Thực hiện việc sau trong khi bỏ qua việc đứng trước.",
+        "connection": "Động từ thể ない + で + hành động chính.",
+        "examples": [
+          {
+            "jp_text": "砂糖を入れないで、紅茶を飲みます。",
+            "reading": "さとうを いれないで、こうちゃを のみます。",
+            "meaning_vi": "Tôi uống trà đen mà không thêm đường."
+          }
+        ]
+      },
+      {
+        "pattern": "～て（手段）",
+        "meaning_vi": "Nêu cách thức thực hiện hành động sau.",
+        "connection": "Động từ thể て + hành động chính.",
+        "examples": [
+          {
+            "jp_text": "この機械はボタンを押して使います。",
+            "reading": "この きかいは ボタンを おして つかいます。",
+            "meaning_vi": "Máy này dùng bằng cách bấm nút."
+          }
+        ]
+      },
+      {
+        "pattern": "～に（目的）",
+        "meaning_vi": "Chỉ mục đích khi đi đến một nơi hoặc rời đi.",
+        "connection": "Thân động từ thể ます + に + động từ di chuyển.",
+        "examples": [
+          {
+            "jp_text": "駅へ友達を迎えに行きます。",
+            "reading": "えきへ ともだちを むかえに いきます。",
+            "meaning_vi": "Tôi ra ga để đón bạn."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "説明書",
+        "reading": "せつめいしょ",
+        "meaning_vi": "tờ hướng dẫn"
+      },
+      {
+        "word": "組み立てる",
+        "reading": "くみたてる",
+        "meaning_vi": "lắp ráp",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "砂糖",
+        "reading": "さとう",
+        "meaning_vi": "đường"
+      },
+      {
+        "word": "線",
+        "reading": "せん",
+        "meaning_vi": "đường kẻ"
+      },
+      {
+        "word": "順番",
+        "reading": "じゅんばん",
+        "meaning_vi": "thứ tự"
+      },
+      {
+        "word": "材料",
+        "reading": "ざいりょう",
+        "meaning_vi": "nguyên liệu, vật liệu"
+      },
+      {
+        "word": "手順",
+        "reading": "てじゅん",
+        "meaning_vi": "trình tự thao tác"
+      },
+      {
+        "word": "方法",
+        "reading": "ほうほう",
+        "meaning_vi": "phương pháp"
+      },
+      {
+        "word": "分量",
+        "reading": "ぶんりょう",
+        "meaning_vi": "lượng cần dùng"
+      },
+      {
+        "word": "加える",
+        "reading": "くわえる",
+        "meaning_vi": "thêm vào"
+      },
+      {
+        "word": "混ぜる",
+        "reading": "まぜる",
+        "meaning_vi": "trộn lẫn"
+      },
+      {
+        "word": "焼く",
+        "reading": "やく",
+        "meaning_vi": "nướng, áp chảo"
+      },
+      {
+        "word": "煮る",
+        "reading": "にる",
+        "meaning_vi": "nấu trong chất lỏng"
+      },
+      {
+        "word": "ゆでる",
+        "reading": "ゆでる",
+        "meaning_vi": "luộc"
+      },
+      {
+        "word": "蒸す",
+        "reading": "むす",
+        "meaning_vi": "hấp"
+      },
+      {
+        "word": "沸く",
+        "reading": "わく",
+        "meaning_vi": "sôi"
+      },
+      {
+        "word": "冷ます",
+        "reading": "さます",
+        "meaning_vi": "để nguội"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "組",
+        "han_viet": "Tổ",
+        "meaning_vi": "nhóm, ghép",
+        "stroke_count": 11,
+        "on_readings": [
+          "ソ"
+        ],
+        "kun_readings": [
+          "くむ"
+        ],
+        "words": [
+          {
+            "word": "組み立てる",
+            "reading": "くみたてる",
+            "meaning_vi": "lắp ráp"
+          }
+        ]
+      },
+      {
+        "character": "順",
+        "han_viet": "Thuận",
+        "meaning_vi": "thứ tự",
+        "stroke_count": 12,
+        "on_readings": [
+          "ジュン"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "順番",
+            "reading": "じゅんばん",
+            "meaning_vi": "thứ tự"
+          }
+        ]
+      },
+      {
+        "character": "料",
+        "han_viet": "Liệu",
+        "meaning_vi": "nguyên liệu, khoản phí",
+        "stroke_count": 10,
+        "on_readings": [
+          "リョウ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "材料",
+            "reading": "ざいりょう",
+            "meaning_vi": "nguyên liệu"
+          }
+        ]
+      },
+      {
+        "character": "肉",
+        "han_viet": "Nhục",
+        "meaning_vi": "thịt",
+        "stroke_count": 6,
+        "on_readings": [
+          "ニク"
+        ],
+        "kun_readings": [
+          "しし"
+        ],
+        "words": [
+          {
+            "word": "肉",
+            "reading": "にく",
+            "meaning_vi": "thịt"
+          }
+        ]
+      },
+      {
+        "character": "魚",
+        "han_viet": "Ngư",
+        "meaning_vi": "cá",
+        "stroke_count": 11,
+        "on_readings": [
+          "ギョ"
+        ],
+        "kun_readings": [
+          "うお",
+          "さかな"
+        ],
+        "words": [
+          {
+            "word": "魚",
+            "reading": "さかな",
+            "meaning_vi": "cá"
+          }
+        ]
+      },
+      {
+        "character": "茶",
+        "han_viet": "Trà",
+        "meaning_vi": "trà",
+        "stroke_count": 9,
+        "on_readings": [
+          "チャ",
+          "サ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "お茶",
+            "reading": "おちゃ",
+            "meaning_vi": "trà"
+          }
+        ]
+      },
+      {
+        "character": "飯",
+        "han_viet": "Phạn",
+        "meaning_vi": "cơm, bữa ăn",
+        "stroke_count": 12,
+        "on_readings": [
+          "ハン"
+        ],
+        "kun_readings": [
+          "めし"
+        ],
+        "words": [
+          {
+            "word": "夕飯",
+            "reading": "ゆうはん",
+            "meaning_vi": "bữa tối"
+          }
+        ]
+      },
+      {
+        "character": "菜",
+        "han_viet": "Thái",
+        "meaning_vi": "rau",
+        "stroke_count": 11,
+        "on_readings": [
+          "サイ"
+        ],
+        "kun_readings": [
+          "な"
+        ],
+        "words": [
+          {
+            "word": "野菜",
+            "reading": "やさい",
+            "meaning_vi": "rau củ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 35,
+    "title": "Đặt điều kiện với ば và なら",
+    "grammar": [
+      {
+        "pattern": "～ば",
+        "meaning_vi": "Nêu điều kiện dẫn tới kết quả.",
+        "connection": "Động từ đổi theo thể điều kiện. Tính từ い đổi い thành ければ.",
+        "examples": [
+          {
+            "jp_text": "時間があれば、図書館に寄ります。",
+            "reading": "じかんが あれば、としょかんに よります。",
+            "meaning_vi": "Nếu có thời gian, tôi sẽ ghé thư viện."
+          }
+        ]
+      },
+      {
+        "pattern": "～なら",
+        "meaning_vi": "Dựa vào điều người nghe vừa nêu để đưa lời khuyên hoặc lựa chọn.",
+        "connection": "Danh từ hoặc mệnh đề + なら.",
+        "examples": [
+          {
+            "jp_text": "静かな店なら、駅の裏にありますよ。",
+            "reading": "しずかな みせなら、えきの うらに ありますよ。",
+            "meaning_vi": "Nếu tìm quán yên tĩnh thì có một quán sau ga đấy."
+          }
+        ]
+      },
+      {
+        "pattern": "～ばいいですか",
+        "meaning_vi": "Hỏi nên thực hiện việc gì.",
+        "connection": "Từ hỏi + động từ thể điều kiện + いいですか.",
+        "examples": [
+          {
+            "jp_text": "どのボタンを押せばいいですか。",
+            "reading": "どの ボタンを おせば いいですか。",
+            "meaning_vi": "Tôi nên bấm nút nào?"
+          }
+        ]
+      },
+      {
+        "pattern": "～たら",
+        "meaning_vi": "Đặt điều kiện hoặc xác định hành động sau khi việc trước hoàn tất.",
+        "connection": "Thể た + ら.",
+        "examples": [
+          {
+            "jp_text": "駅に着いたら、電話してください。",
+            "reading": "えきに ついたら、でんわして ください。",
+            "meaning_vi": "Khi đến ga, hãy gọi cho tôi."
+          }
+        ]
+      },
+      {
+        "pattern": "～と（条件）",
+        "meaning_vi": "Chỉ quan hệ tự động hoặc lặp lại giữa điều kiện và kết quả.",
+        "connection": "Động từ thể từ điển hoặc ない + と + kết quả.",
+        "examples": [
+          {
+            "jp_text": "このボタンを押すと、自動でドアが開きます。",
+            "reading": "この ボタンを おすと、じどうで ドアが あきます。",
+            "meaning_vi": "Ấn nút này thì cửa tự động mở."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "押す",
+        "reading": "おす",
+        "meaning_vi": "bấm, đẩy",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "寄る",
+        "reading": "よる",
+        "meaning_vi": "ghé qua",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "裏",
+        "reading": "うら",
+        "meaning_vi": "phía sau, mặt trái"
+      },
+      {
+        "word": "条件",
+        "reading": "じょうけん",
+        "meaning_vi": "điều kiện"
+      },
+      {
+        "word": "場所",
+        "reading": "ばしょ",
+        "meaning_vi": "địa điểm"
+      },
+      {
+        "word": "必要条件",
+        "reading": "ひつようじょうけん",
+        "meaning_vi": "điều kiện cần"
+      },
+      {
+        "word": "向き",
+        "reading": "むき",
+        "meaning_vi": "hướng quay"
+      },
+      {
+        "word": "角",
+        "reading": "かど",
+        "meaning_vi": "góc đường, góc vật"
+      },
+      {
+        "word": "道順",
+        "reading": "みちじゅん",
+        "meaning_vi": "đường đi theo từng chặng"
+      },
+      {
+        "word": "横断歩道",
+        "reading": "おうだんほどう",
+        "meaning_vi": "vạch sang đường"
+      },
+      {
+        "word": "進む",
+        "reading": "すすむ",
+        "meaning_vi": "tiến về phía trước"
+      },
+      {
+        "word": "通る",
+        "reading": "とおる",
+        "meaning_vi": "đi qua"
+      },
+      {
+        "word": "渡る",
+        "reading": "わたる",
+        "meaning_vi": "băng qua"
+      },
+      {
+        "word": "選ぶ",
+        "reading": "えらぶ",
+        "meaning_vi": "chọn"
+      },
+      {
+        "word": "比べる",
+        "reading": "くらべる",
+        "meaning_vi": "so sánh"
+      },
+      {
+        "word": "試す",
+        "reading": "ためす",
+        "meaning_vi": "thử để kiểm tra"
+      },
+      {
+        "word": "もし",
+        "reading": "もし",
+        "meaning_vi": "nếu"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "押",
+        "han_viet": "Áp",
+        "meaning_vi": "ấn, đẩy",
+        "stroke_count": 8,
+        "on_readings": [
+          "オウ"
+        ],
+        "kun_readings": [
+          "おす"
+        ],
+        "words": [
+          {
+            "word": "押す",
+            "reading": "おす",
+            "meaning_vi": "bấm"
+          }
+        ]
+      },
+      {
+        "character": "裏",
+        "han_viet": "Lý",
+        "meaning_vi": "mặt sau",
+        "stroke_count": 13,
+        "on_readings": [
+          "リ"
+        ],
+        "kun_readings": [
+          "うら"
+        ],
+        "words": [
+          {
+            "word": "裏口",
+            "reading": "うらぐち",
+            "meaning_vi": "cửa sau"
+          }
+        ]
+      },
+      {
+        "character": "右",
+        "han_viet": "Hữu",
+        "meaning_vi": "phải",
+        "stroke_count": 5,
+        "on_readings": [
+          "ウ",
+          "ユウ"
+        ],
+        "kun_readings": [
+          "みぎ"
+        ],
+        "words": [
+          {
+            "word": "右",
+            "reading": "みぎ",
+            "meaning_vi": "bên phải"
+          }
+        ]
+      },
+      {
+        "character": "左",
+        "han_viet": "Tả",
+        "meaning_vi": "trái",
+        "stroke_count": 5,
+        "on_readings": [
+          "サ",
+          "シャ"
+        ],
+        "kun_readings": [
+          "ひだり"
+        ],
+        "words": [
+          {
+            "word": "左",
+            "reading": "ひだり",
+            "meaning_vi": "bên trái"
+          }
+        ]
+      },
+      {
+        "character": "進",
+        "han_viet": "Tiến",
+        "meaning_vi": "tiến lên",
+        "stroke_count": 11,
+        "on_readings": [
+          "シン"
+        ],
+        "kun_readings": [
+          "すすむ",
+          "すすめる"
+        ],
+        "words": [
+          {
+            "word": "進む",
+            "reading": "すすむ",
+            "meaning_vi": "tiến lên"
+          }
+        ]
+      },
+      {
+        "character": "通",
+        "han_viet": "Thông",
+        "meaning_vi": "đi qua, đi lại",
+        "stroke_count": 10,
+        "on_readings": [
+          "ツウ",
+          "ツ"
+        ],
+        "kun_readings": [
+          "とおる",
+          "とおり",
+          "とおす"
+        ],
+        "words": [
+          {
+            "word": "通る",
+            "reading": "とおる",
+            "meaning_vi": "đi qua"
+          }
+        ]
+      },
+      {
+        "character": "交",
+        "han_viet": "Giao",
+        "meaning_vi": "giao nhau, giao tiếp",
+        "stroke_count": 6,
+        "on_readings": [
+          "コウ"
+        ],
+        "kun_readings": [
+          "まじわる",
+          "まじえる",
+          "まじる"
+        ],
+        "words": [
+          {
+            "word": "交通",
+            "reading": "こうつう",
+            "meaning_vi": "giao thông"
+          }
+        ]
+      },
+      {
+        "character": "道",
+        "han_viet": "Đạo",
+        "meaning_vi": "đường",
+        "stroke_count": 12,
+        "on_readings": [
+          "ドウ",
+          "トウ"
+        ],
+        "kun_readings": [
+          "みち",
+          "いう"
+        ],
+        "words": [
+          {
+            "word": "道",
+            "reading": "みち",
+            "meaning_vi": "đường đi"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 36,
+    "title": "Mục tiêu, khả năng mới và thói quen",
+    "grammar": [
+      {
+        "pattern": "～ように",
+        "meaning_vi": "Nêu mục tiêu, thường với khả năng hoặc trạng thái mong muốn.",
+        "connection": "Động từ khả năng hoặc thể ない + ように + hành động.",
+        "examples": [
+          {
+            "jp_text": "忘れないように、机にメモを置きました。",
+            "reading": "わすれない ように、つくえに メモを おきました。",
+            "meaning_vi": "Tôi để giấy nhắc trên bàn để khỏi quên."
+          }
+        ]
+      },
+      {
+        "pattern": "～ようになります",
+        "meaning_vi": "Nói rằng một khả năng hoặc thói quen đã thay đổi.",
+        "connection": "Động từ thể từ điển, khả năng hoặc phủ định + ようになります.",
+        "examples": [
+          {
+            "jp_text": "駅まで一人で行けるようになりました。",
+            "reading": "えきまで ひとりで いけるように なりました。",
+            "meaning_vi": "Tôi đã có thể tự đi đến ga."
+          }
+        ]
+      },
+      {
+        "pattern": "～ようにしています",
+        "meaning_vi": "Nói điều mình có ý thức duy trì như một thói quen.",
+        "connection": "Động từ thể từ điển hoặc thể ない + ようにしています.",
+        "examples": [
+          {
+            "jp_text": "昼休みに少し歩くようにしています。",
+            "reading": "ひるやすみに すこし あるくように しています。",
+            "meaning_vi": "Tôi cố duy trì việc đi bộ một chút vào giờ nghỉ trưa."
+          }
+        ]
+      },
+      {
+        "pattern": "～く／～になります",
+        "meaning_vi": "Nói về sự thay đổi trạng thái.",
+        "connection": "Tính từ い bỏ い + くなる. Tính từ な hoặc danh từ + になる.",
+        "examples": [
+          {
+            "jp_text": "春になって、外が暖かくなりました。",
+            "reading": "はるに なって、そとが あたたかく なりました。",
+            "meaning_vi": "Mùa xuân đến và trời bên ngoài đã ấm lên."
+          }
+        ]
+      },
+      {
+        "pattern": "～なければなりません",
+        "meaning_vi": "Diễn đạt nghĩa vụ hoặc việc bắt buộc phải làm.",
+        "connection": "Động từ thể ない bỏ い + ければなりません.",
+        "examples": [
+          {
+            "jp_text": "健康のために、毎日薬を飲まなければなりません。",
+            "reading": "けんこうの ために、まいにち くすりを のまなければ なりません。",
+            "meaning_vi": "Vì sức khỏe, tôi phải uống thuốc mỗi ngày."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "忘れる",
+        "reading": "わすれる",
+        "meaning_vi": "quên",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "練習",
+        "reading": "れんしゅう",
+        "meaning_vi": "luyện tập"
+      },
+      {
+        "word": "利用",
+        "reading": "りよう",
+        "meaning_vi": "sử dụng"
+      },
+      {
+        "word": "なるべく",
+        "reading": "なるべく",
+        "meaning_vi": "cố gắng hết mức có thể"
+      },
+      {
+        "word": "昼休み",
+        "reading": "ひるやすみ",
+        "meaning_vi": "giờ nghỉ trưa"
+      },
+      {
+        "word": "勉強法",
+        "reading": "べんきょうほう",
+        "meaning_vi": "phương pháp học"
+      },
+      {
+        "word": "復習",
+        "reading": "ふくしゅう",
+        "meaning_vi": "việc ôn lại bài"
+      },
+      {
+        "word": "予習",
+        "reading": "よしゅう",
+        "meaning_vi": "việc chuẩn bị bài trước"
+      },
+      {
+        "word": "覚える",
+        "reading": "おぼえる",
+        "meaning_vi": "ghi nhớ"
+      },
+      {
+        "word": "繰り返す",
+        "reading": "くりかえす",
+        "meaning_vi": "lặp lại"
+      },
+      {
+        "word": "慣れる",
+        "reading": "なれる",
+        "meaning_vi": "quen với"
+      },
+      {
+        "word": "続く",
+        "reading": "つづく",
+        "meaning_vi": "tiếp diễn"
+      },
+      {
+        "word": "増える",
+        "reading": "ふえる",
+        "meaning_vi": "tăng lên"
+      },
+      {
+        "word": "減る",
+        "reading": "へる",
+        "meaning_vi": "giảm xuống"
+      },
+      {
+        "word": "毎日",
+        "reading": "まいにち",
+        "meaning_vi": "mỗi ngày"
+      },
+      {
+        "word": "徐々に",
+        "reading": "じょじょに",
+        "meaning_vi": "dần dần"
+      },
+      {
+        "word": "できるだけ",
+        "reading": "できるだけ",
+        "meaning_vi": "hết mức có thể"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "習",
+        "han_viet": "Tập",
+        "meaning_vi": "học, rèn luyện",
+        "stroke_count": 11,
+        "on_readings": [
+          "シュウ"
+        ],
+        "kun_readings": [
+          "ならう"
+        ],
+        "words": [
+          {
+            "word": "練習",
+            "reading": "れんしゅう",
+            "meaning_vi": "luyện tập"
+          }
+        ]
+      },
+      {
+        "character": "歩",
+        "han_viet": "Bộ",
+        "meaning_vi": "bước, đi bộ",
+        "stroke_count": 8,
+        "on_readings": [
+          "ホ",
+          "ブ"
+        ],
+        "kun_readings": [
+          "あるく",
+          "あゆむ"
+        ],
+        "words": [
+          {
+            "word": "歩く",
+            "reading": "あるく",
+            "meaning_vi": "đi bộ"
+          }
+        ]
+      },
+      {
+        "character": "読",
+        "han_viet": "Độc",
+        "meaning_vi": "đọc",
+        "stroke_count": 14,
+        "on_readings": [
+          "ドク",
+          "トク",
+          "トウ"
+        ],
+        "kun_readings": [
+          "よむ"
+        ],
+        "words": [
+          {
+            "word": "読む",
+            "reading": "よむ",
+            "meaning_vi": "đọc"
+          }
+        ]
+      },
+      {
+        "character": "題",
+        "han_viet": "Đề",
+        "meaning_vi": "đề bài, chủ đề",
+        "stroke_count": 18,
+        "on_readings": [
+          "ダイ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "宿題",
+            "reading": "しゅくだい",
+            "meaning_vi": "bài tập về nhà"
+          }
+        ]
+      },
+      {
+        "character": "強",
+        "han_viet": "Cường",
+        "meaning_vi": "mạnh",
+        "stroke_count": 11,
+        "on_readings": [
+          "キョウ",
+          "ゴウ"
+        ],
+        "kun_readings": [
+          "つよい",
+          "つよまる",
+          "つよめる"
+        ],
+        "words": [
+          {
+            "word": "勉強",
+            "reading": "べんきょう",
+            "meaning_vi": "việc học"
+          }
+        ]
+      },
+      {
+        "character": "勉",
+        "han_viet": "Miễn",
+        "meaning_vi": "cố gắng",
+        "stroke_count": 10,
+        "on_readings": [
+          "ベン"
+        ],
+        "kun_readings": [
+          "つとめる"
+        ],
+        "words": [
+          {
+            "word": "勉強",
+            "reading": "べんきょう",
+            "meaning_vi": "việc học"
+          }
+        ]
+      },
+      {
+        "character": "教",
+        "han_viet": "Giáo",
+        "meaning_vi": "dạy, chỉ bảo",
+        "stroke_count": 11,
+        "on_readings": [
+          "キョウ"
+        ],
+        "kun_readings": [
+          "おしえる",
+          "おそわる"
+        ],
+        "words": [
+          {
+            "word": "教える",
+            "reading": "おしえる",
+            "meaning_vi": "dạy, chỉ"
+          }
+        ]
+      },
+      {
+        "character": "考",
+        "han_viet": "Khảo",
+        "meaning_vi": "suy nghĩ",
+        "stroke_count": 6,
+        "on_readings": [
+          "コウ"
+        ],
+        "kun_readings": [
+          "かんがえる",
+          "かんがえ"
+        ],
+        "words": [
+          {
+            "word": "考える",
+            "reading": "かんがえる",
+            "meaning_vi": "cân nhắc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 37,
+    "title": "Thể bị động và tác giả của công trình",
+    "grammar": [
+      {
+        "pattern": "N は N に V（受身）",
+        "meaning_vi": "Đặt người chịu tác động làm chủ đề của câu.",
+        "connection": "Người chịu tác động + は, tác nhân + に, động từ bị động. Ví dụ 書く → 書かれる, 見る → 見られる.",
+        "examples": [
+          {
+            "jp_text": "私は先生にほめられました。",
+            "reading": "わたしは せんせいに ほめられました。",
+            "meaning_vi": "Tôi được thầy cô khen."
+          }
+        ]
+      },
+      {
+        "pattern": "～によって + V（受身）",
+        "meaning_vi": "Nêu người hoặc tổ chức thực hiện trong câu bị động nói về tác phẩm, phát minh hay công trình.",
+        "connection": "Tác nhân + によって + động từ bị động.",
+        "examples": [
+          {
+            "jp_text": "この建物は地元の会社によって建てられました。",
+            "reading": "この たてものは じもとの かいしゃによって たてられました。",
+            "meaning_vi": "Tòa nhà này do một công ty địa phương xây dựng."
+          }
+        ]
+      },
+      {
+        "pattern": "～を～にV（迷惑の受身）",
+        "meaning_vi": "Nói việc người khác làm với người thân hoặc đồ vật của mình gây ảnh hưởng đến mình.",
+        "connection": "Người bị ảnh hưởng は + tác nhân に + đối tượng を + động từ bị động.",
+        "examples": [
+          {
+            "jp_text": "駅で財布を誰かに盗まれました。",
+            "reading": "えきで さいふを だれかに ぬすまれました。",
+            "meaning_vi": "Tôi bị ai đó lấy trộm ví ở ga."
+          }
+        ]
+      },
+      {
+        "pattern": "～がV（受身）",
+        "meaning_vi": "Nói một sự kiện được tổ chức hoặc một vật được làm ra mà có thể lược tác nhân.",
+        "connection": "Đối tượng hoặc sự kiện が + động từ bị động.",
+        "examples": [
+          {
+            "jp_text": "来月、この町で音楽祭が開かれます。",
+            "reading": "らいげつ、この まちで おんがくさいが ひらかれます。",
+            "meaning_vi": "Tháng sau, lễ hội âm nhạc sẽ được tổ chức ở thị trấn này."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "褒める",
+        "reading": "ほめる",
+        "meaning_vi": "khen",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "建物",
+        "reading": "たてもの",
+        "meaning_vi": "tòa nhà"
+      },
+      {
+        "word": "建てる",
+        "reading": "たてる",
+        "meaning_vi": "xây dựng",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "発明",
+        "reading": "はつめい",
+        "meaning_vi": "phát minh"
+      },
+      {
+        "word": "地元",
+        "reading": "じもと",
+        "meaning_vi": "địa phương"
+      },
+      {
+        "word": "研究",
+        "reading": "けんきゅう",
+        "meaning_vi": "sự nghiên cứu"
+      },
+      {
+        "word": "発見",
+        "reading": "はっけん",
+        "meaning_vi": "sự phát hiện"
+      },
+      {
+        "word": "開発",
+        "reading": "かいはつ",
+        "meaning_vi": "sự phát triển sản phẩm"
+      },
+      {
+        "word": "製品",
+        "reading": "せいひん",
+        "meaning_vi": "sản phẩm chế tạo"
+      },
+      {
+        "word": "生産",
+        "reading": "せいさん",
+        "meaning_vi": "sự sản xuất"
+      },
+      {
+        "word": "設計",
+        "reading": "せっけい",
+        "meaning_vi": "sự thiết kế"
+      },
+      {
+        "word": "建築",
+        "reading": "けんちく",
+        "meaning_vi": "việc kiến trúc, xây dựng"
+      },
+      {
+        "word": "工場",
+        "reading": "こうじょう",
+        "meaning_vi": "nhà máy"
+      },
+      {
+        "word": "作品",
+        "reading": "さくひん",
+        "meaning_vi": "tác phẩm"
+      },
+      {
+        "word": "作家",
+        "reading": "さっか",
+        "meaning_vi": "nhà văn, tác giả"
+      },
+      {
+        "word": "紹介する",
+        "reading": "しょうかいする",
+        "meaning_vi": "giới thiệu"
+      },
+      {
+        "word": "盗む",
+        "reading": "ぬすむ",
+        "meaning_vi": "đánh cắp"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "建",
+        "han_viet": "Kiến",
+        "meaning_vi": "xây, dựng",
+        "stroke_count": 9,
+        "on_readings": [
+          "ケン"
+        ],
+        "kun_readings": [
+          "たてる",
+          "たつ"
+        ],
+        "words": [
+          {
+            "word": "建物",
+            "reading": "たてもの",
+            "meaning_vi": "tòa nhà"
+          }
+        ]
+      },
+      {
+        "character": "発",
+        "han_viet": "Phát",
+        "meaning_vi": "phát ra, khởi đầu",
+        "stroke_count": 9,
+        "on_readings": [
+          "ハツ",
+          "ホツ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "発明",
+            "reading": "はつめい",
+            "meaning_vi": "phát minh"
+          }
+        ]
+      },
+      {
+        "character": "研",
+        "han_viet": "Nghiên",
+        "meaning_vi": "mài, nghiên cứu",
+        "stroke_count": 9,
+        "on_readings": [
+          "ケン"
+        ],
+        "kun_readings": [
+          "とぐ"
+        ],
+        "words": [
+          {
+            "word": "研究",
+            "reading": "けんきゅう",
+            "meaning_vi": "sự nghiên cứu"
+          }
+        ]
+      },
+      {
+        "character": "究",
+        "han_viet": "Cứu",
+        "meaning_vi": "tìm hiểu đến cùng",
+        "stroke_count": 7,
+        "on_readings": [
+          "キュウ",
+          "ク"
+        ],
+        "kun_readings": [
+          "きわめる"
+        ],
+        "words": [
+          {
+            "word": "研究",
+            "reading": "けんきゅう",
+            "meaning_vi": "sự nghiên cứu"
+          }
+        ]
+      },
+      {
+        "character": "産",
+        "han_viet": "Sản",
+        "meaning_vi": "sinh, sản xuất",
+        "stroke_count": 11,
+        "on_readings": [
+          "サン"
+        ],
+        "kun_readings": [
+          "うむ",
+          "うまれる",
+          "うぶ"
+        ],
+        "words": [
+          {
+            "word": "生産",
+            "reading": "せいさん",
+            "meaning_vi": "sự sản xuất"
+          }
+        ]
+      },
+      {
+        "character": "品",
+        "han_viet": "Phẩm",
+        "meaning_vi": "món, sản phẩm",
+        "stroke_count": 9,
+        "on_readings": [
+          "ヒン",
+          "ホン"
+        ],
+        "kun_readings": [
+          "しな"
+        ],
+        "words": [
+          {
+            "word": "作品",
+            "reading": "さくひん",
+            "meaning_vi": "tác phẩm"
+          }
+        ]
+      },
+      {
+        "character": "作",
+        "han_viet": "Tác",
+        "meaning_vi": "làm, sáng tác",
+        "stroke_count": 7,
+        "on_readings": [
+          "サク",
+          "サ"
+        ],
+        "kun_readings": [
+          "つくる",
+          "つくり"
+        ],
+        "words": [
+          {
+            "word": "作る",
+            "reading": "つくる",
+            "meaning_vi": "làm ra"
+          }
+        ]
+      },
+      {
+        "character": "業",
+        "han_viet": "Nghiệp",
+        "meaning_vi": "công việc, ngành nghề",
+        "stroke_count": 13,
+        "on_readings": [
+          "ギョウ",
+          "ゴウ"
+        ],
+        "kun_readings": [
+          "わざ"
+        ],
+        "words": [
+          {
+            "word": "工業",
+            "reading": "こうぎょう",
+            "meaning_vi": "công nghiệp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 38,
+    "title": "Đưa hành động vào vị trí danh từ",
+    "grammar": [
+      {
+        "pattern": "～のは／～のが",
+        "meaning_vi": "Biến hành động thành chủ đề hoặc chủ ngữ để nhận xét.",
+        "connection": "Mệnh đề thông thường + のは hoặc のが + vị ngữ.",
+        "examples": [
+          {
+            "jp_text": "新しい町を歩くのは楽しいです。",
+            "reading": "あたらしい まちを あるくのは たのしいです。",
+            "meaning_vi": "Đi bộ quanh một thị trấn mới rất thú vị."
+          }
+        ]
+      },
+      {
+        "pattern": "～のを忘れる／知っている",
+        "meaning_vi": "Đặt hành động hoặc sự việc làm đối tượng của quên hay biết.",
+        "connection": "Mệnh đề thường + のを + động từ. Danh từ và tính từ な ở dạng khẳng định hiện tại thường thêm な trước の.",
+        "examples": [
+          {
+            "jp_text": "会議の時間が変わったのを知っていますか。",
+            "reading": "かいぎの じかんが かわったのを しっていますか。",
+            "meaning_vi": "Bạn có biết giờ họp đã thay đổi không?"
+          }
+        ]
+      },
+      {
+        "pattern": "～こと（名詞化）",
+        "meaning_vi": "Biến hành động thành danh từ để diễn đạt nội dung, sở thích hoặc quy định.",
+        "connection": "Động từ thể thông thường + こと.",
+        "examples": [
+          {
+            "jp_text": "私の趣味は山の写真を撮ることです。",
+            "reading": "わたしの しゅみは やまの しゃしんを とることです。",
+            "meaning_vi": "Sở thích của tôi là chụp ảnh núi."
+          }
+        ]
+      },
+      {
+        "pattern": "～がっています",
+        "meaning_vi": "Miêu tả mong muốn hoặc cảm xúc quan sát được của người khác.",
+        "connection": "Bỏ い của dạng ～たい hoặc tính từ い phù hợp rồi thêm がっています.",
+        "examples": [
+          {
+            "jp_text": "弟は新しいゲームを買いたがっています。",
+            "reading": "おとうとは あたらしい ゲームを かいたがって います。",
+            "meaning_vi": "Em trai tôi có vẻ rất muốn mua trò chơi mới."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "知る",
+        "reading": "しる",
+        "meaning_vi": "biết",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "忘れる",
+        "reading": "わすれる",
+        "meaning_vi": "quên",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "変わる",
+        "reading": "かわる",
+        "meaning_vi": "thay đổi",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "準備",
+        "reading": "じゅんび",
+        "meaning_vi": "chuẩn bị"
+      },
+      {
+        "word": "知らせ",
+        "reading": "しらせ",
+        "meaning_vi": "thông báo"
+      },
+      {
+        "word": "気づく",
+        "reading": "きづく",
+        "meaning_vi": "nhận ra"
+      },
+      {
+        "word": "思い出す",
+        "reading": "おもいだす",
+        "meaning_vi": "nhớ lại"
+      },
+      {
+        "word": "決める",
+        "reading": "きめる",
+        "meaning_vi": "quyết định"
+      },
+      {
+        "word": "考える",
+        "reading": "かんがえる",
+        "meaning_vi": "suy nghĩ, cân nhắc"
+      },
+      {
+        "word": "選択",
+        "reading": "せんたく",
+        "meaning_vi": "sự lựa chọn"
+      },
+      {
+        "word": "習う",
+        "reading": "ならう",
+        "meaning_vi": "học từ người dạy"
+      },
+      {
+        "word": "得意",
+        "reading": "とくい",
+        "meaning_vi": "có sở trường"
+      },
+      {
+        "word": "苦手",
+        "reading": "にがて",
+        "meaning_vi": "không giỏi, ngại làm"
+      },
+      {
+        "word": "大切",
+        "reading": "たいせつ",
+        "meaning_vi": "quan trọng, quý giá"
+      },
+      {
+        "word": "自由",
+        "reading": "じゆう",
+        "meaning_vi": "tự do"
+      },
+      {
+        "word": "健康",
+        "reading": "けんこう",
+        "meaning_vi": "sức khỏe"
+      },
+      {
+        "word": "生活",
+        "reading": "せいかつ",
+        "meaning_vi": "đời sống, sinh hoạt"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "知",
+        "han_viet": "Tri",
+        "meaning_vi": "biết",
+        "stroke_count": 8,
+        "on_readings": [
+          "チ"
+        ],
+        "kun_readings": [
+          "しる"
+        ],
+        "words": [
+          {
+            "word": "知らせ",
+            "reading": "しらせ",
+            "meaning_vi": "tin thông báo"
+          }
+        ]
+      },
+      {
+        "character": "変",
+        "han_viet": "Biến",
+        "meaning_vi": "thay đổi",
+        "stroke_count": 9,
+        "on_readings": [
+          "ヘン"
+        ],
+        "kun_readings": [
+          "かわる",
+          "かえる"
+        ],
+        "words": [
+          {
+            "word": "変わる",
+            "reading": "かわる",
+            "meaning_vi": "thay đổi"
+          }
+        ]
+      },
+      {
+        "character": "思",
+        "han_viet": "Tư",
+        "meaning_vi": "nghĩ, nhớ",
+        "stroke_count": 9,
+        "on_readings": [
+          "シ"
+        ],
+        "kun_readings": [
+          "おもう",
+          "おもえらく",
+          "おぼす"
+        ],
+        "words": [
+          {
+            "word": "思い出す",
+            "reading": "おもいだす",
+            "meaning_vi": "nhớ lại"
+          }
+        ]
+      },
+      {
+        "character": "好",
+        "han_viet": "Hảo",
+        "meaning_vi": "thích",
+        "stroke_count": 6,
+        "on_readings": [
+          "コウ"
+        ],
+        "kun_readings": [
+          "このむ",
+          "すく",
+          "よい"
+        ],
+        "words": [
+          {
+            "word": "好き",
+            "reading": "すき",
+            "meaning_vi": "yêu thích"
+          }
+        ]
+      },
+      {
+        "character": "持",
+        "han_viet": "Trì",
+        "meaning_vi": "cầm, mang",
+        "stroke_count": 9,
+        "on_readings": [
+          "ジ"
+        ],
+        "kun_readings": [
+          "もつ",
+          "もてる"
+        ],
+        "words": [
+          {
+            "word": "持つ",
+            "reading": "もつ",
+            "meaning_vi": "cầm, mang"
+          }
+        ]
+      },
+      {
+        "character": "心",
+        "han_viet": "Tâm",
+        "meaning_vi": "lòng, tim",
+        "stroke_count": 4,
+        "on_readings": [
+          "シン"
+        ],
+        "kun_readings": [
+          "こころ"
+        ],
+        "words": [
+          {
+            "word": "心配",
+            "reading": "しんぱい",
+            "meaning_vi": "sự lo lắng"
+          }
+        ]
+      },
+      {
+        "character": "別",
+        "han_viet": "Biệt",
+        "meaning_vi": "khác, chia ra",
+        "stroke_count": 7,
+        "on_readings": [
+          "ベツ"
+        ],
+        "kun_readings": [
+          "わかれる",
+          "わける"
+        ],
+        "words": [
+          {
+            "word": "別れる",
+            "reading": "わかれる",
+            "meaning_vi": "chia tay"
+          }
+        ]
+      },
+      {
+        "character": "自",
+        "han_viet": "Tự",
+        "meaning_vi": "bản thân, tự mình",
+        "stroke_count": 6,
+        "on_readings": [
+          "ジ",
+          "シ"
+        ],
+        "kun_readings": [
+          "みずから",
+          "おのずから",
+          "おのずと"
+        ],
+        "words": [
+          {
+            "word": "自分",
+            "reading": "じぶん",
+            "meaning_vi": "bản thân"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 39,
+    "title": "Nêu lý do và kết quả",
+    "grammar": [
+      {
+        "pattern": "～て／～で",
+        "meaning_vi": "Nêu nguyên nhân gây cảm xúc hoặc kết quả đã xảy ra.",
+        "connection": "Động từ thể て hoặc tính từ い dạng くて. Danh từ và tính từ な dùng で.",
+        "examples": [
+          {
+            "jp_text": "強い雨で試合が中止になりました。",
+            "reading": "つよい あめで しあいが ちゅうしに なりました。",
+            "meaning_vi": "Trận đấu bị hủy vì mưa lớn."
+          }
+        ]
+      },
+      {
+        "pattern": "～なくて",
+        "meaning_vi": "Dùng tình trạng không có hoặc không làm được làm nguyên nhân.",
+        "connection": "Động từ thể ない đổi thành なくて.",
+        "examples": [
+          {
+            "jp_text": "近くに店がなくて困りました。",
+            "reading": "ちかくに みせが なくて こまりました。",
+            "meaning_vi": "Tôi gặp khó vì gần đó không có cửa hàng."
+          }
+        ]
+      },
+      {
+        "pattern": "～ので",
+        "meaning_vi": "Giải thích lý do với giọng nhẹ nhàng.",
+        "connection": "Mệnh đề thường + ので. Danh từ và tính từ な dùng なので.",
+        "examples": [
+          {
+            "jp_text": "頭が痛いので、今日は早く帰ります。",
+            "reading": "あたまが いたいので、きょうは はやく かえります。",
+            "meaning_vi": "Vì đau đầu nên hôm nay tôi về sớm."
+          }
+        ]
+      },
+      {
+        "pattern": "～から（理由）",
+        "meaning_vi": "Nêu nguyên nhân trực tiếp, có thể đi với yêu cầu hoặc quyết định phía sau.",
+        "connection": "Mệnh đề thông thường hoặc lịch sự + から.",
+        "examples": [
+          {
+            "jp_text": "外は寒いですから、上着を着てください。",
+            "reading": "そとは さむいですから、うわぎを きて ください。",
+            "meaning_vi": "Vì ngoài trời lạnh nên hãy mặc áo khoác."
+          }
+        ]
+      },
+      {
+        "pattern": "～くて／～で（理由）",
+        "meaning_vi": "Nêu nguyên nhân gắn với cảm xúc hoặc hệ quả.",
+        "connection": "Tính từ い bỏ い + くて. Tính từ な hoặc danh từ + で.",
+        "examples": [
+          {
+            "jp_text": "説明が難しくて、よく分かりませんでした。",
+            "reading": "せつめいが むずかしくて、よく わかりませんでした。",
+            "meaning_vi": "Vì phần giải thích khó nên tôi không hiểu rõ."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "試合",
+        "reading": "しあい",
+        "meaning_vi": "trận đấu"
+      },
+      {
+        "word": "中止",
+        "reading": "ちゅうし",
+        "meaning_vi": "hủy, dừng"
+      },
+      {
+        "word": "困る",
+        "reading": "こまる",
+        "meaning_vi": "gặp khó khăn",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "理由",
+        "reading": "りゆう",
+        "meaning_vi": "lý do"
+      },
+      {
+        "word": "頭痛",
+        "reading": "ずつう",
+        "meaning_vi": "đau đầu"
+      },
+      {
+        "word": "原因",
+        "reading": "げんいん",
+        "meaning_vi": "nguyên nhân"
+      },
+      {
+        "word": "結果",
+        "reading": "けっか",
+        "meaning_vi": "kết quả"
+      },
+      {
+        "word": "事故",
+        "reading": "じこ",
+        "meaning_vi": "tai nạn"
+      },
+      {
+        "word": "停電",
+        "reading": "ていでん",
+        "meaning_vi": "mất điện"
+      },
+      {
+        "word": "断水",
+        "reading": "だんすい",
+        "meaning_vi": "mất nước máy"
+      },
+      {
+        "word": "渋滞",
+        "reading": "じゅうたい",
+        "meaning_vi": "ùn tắc giao thông"
+      },
+      {
+        "word": "欠席",
+        "reading": "けっせき",
+        "meaning_vi": "vắng mặt"
+      },
+      {
+        "word": "欠航",
+        "reading": "けっこう",
+        "meaning_vi": "hủy chuyến bay hoặc tàu"
+      },
+      {
+        "word": "残念",
+        "reading": "ざんねん",
+        "meaning_vi": "đáng tiếc"
+      },
+      {
+        "word": "安心する",
+        "reading": "あんしんする",
+        "meaning_vi": "yên tâm"
+      },
+      {
+        "word": "驚く",
+        "reading": "おどろく",
+        "meaning_vi": "ngạc nhiên"
+      },
+      {
+        "word": "悔しい",
+        "reading": "くやしい",
+        "meaning_vi": "ấm ức, tiếc vì thua hoặc thất bại"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "試",
+        "han_viet": "Thí",
+        "meaning_vi": "thử, thi",
+        "stroke_count": 13,
+        "on_readings": [
+          "シ"
+        ],
+        "kun_readings": [
+          "ためす",
+          "こころみる"
+        ],
+        "words": [
+          {
+            "word": "試合",
+            "reading": "しあい",
+            "meaning_vi": "trận đấu"
+          }
+        ]
+      },
+      {
+        "character": "由",
+        "han_viet": "Do",
+        "meaning_vi": "nguyên do",
+        "stroke_count": 5,
+        "on_readings": [
+          "ユ",
+          "ユウ"
+        ],
+        "kun_readings": [
+          "よし"
+        ],
+        "words": [
+          {
+            "word": "理由",
+            "reading": "りゆう",
+            "meaning_vi": "lý do"
+          }
+        ]
+      },
+      {
+        "character": "気",
+        "han_viet": "Khí",
+        "meaning_vi": "khí, tinh thần",
+        "stroke_count": 6,
+        "on_readings": [
+          "キ",
+          "ケ"
+        ],
+        "kun_readings": [
+          "いき",
+          "き"
+        ],
+        "words": [
+          {
+            "word": "病気",
+            "reading": "びょうき",
+            "meaning_vi": "bệnh tật"
+          }
+        ]
+      },
+      {
+        "character": "疲",
+        "han_viet": "Bì",
+        "meaning_vi": "mệt",
+        "stroke_count": 10,
+        "on_readings": [
+          "ヒ"
+        ],
+        "kun_readings": [
+          "つかれる",
+          "つからす"
+        ],
+        "words": [
+          {
+            "word": "疲れる",
+            "reading": "つかれる",
+            "meaning_vi": "mệt mỏi"
+          }
+        ]
+      },
+      {
+        "character": "医",
+        "han_viet": "Y",
+        "meaning_vi": "y học",
+        "stroke_count": 7,
+        "on_readings": [
+          "イ"
+        ],
+        "kun_readings": [
+          "いやす",
+          "いする",
+          "くすし"
+        ],
+        "words": [
+          {
+            "word": "医者",
+            "reading": "いしゃ",
+            "meaning_vi": "bác sĩ"
+          }
+        ]
+      },
+      {
+        "character": "火",
+        "han_viet": "Hỏa",
+        "meaning_vi": "lửa",
+        "stroke_count": 4,
+        "on_readings": [
+          "カ"
+        ],
+        "kun_readings": [
+          "ひ",
+          "ほ"
+        ],
+        "words": [
+          {
+            "word": "火事",
+            "reading": "かじ",
+            "meaning_vi": "hỏa hoạn"
+          }
+        ]
+      },
+      {
+        "character": "首",
+        "han_viet": "Thủ",
+        "meaning_vi": "cổ, đứng đầu",
+        "stroke_count": 9,
+        "on_readings": [
+          "シュ"
+        ],
+        "kun_readings": [
+          "くび"
+        ],
+        "words": [
+          {
+            "word": "首",
+            "reading": "くび",
+            "meaning_vi": "cái cổ"
+          }
+        ]
+      },
+      {
+        "character": "頭",
+        "han_viet": "Đầu",
+        "meaning_vi": "đầu",
+        "stroke_count": 16,
+        "on_readings": [
+          "トウ",
+          "ズ",
+          "ト"
+        ],
+        "kun_readings": [
+          "あたま",
+          "かしら",
+          "かぶり"
+        ],
+        "words": [
+          {
+            "word": "頭痛",
+            "reading": "ずつう",
+            "meaning_vi": "đau đầu"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 40,
+    "title": "Hỏi gián tiếp và thử làm",
+    "grammar": [
+      {
+        "pattern": "疑問詞 + ～か",
+        "meaning_vi": "Đưa câu hỏi có từ hỏi vào một câu lớn hơn.",
+        "connection": "Từ hỏi + mệnh đề thông thường + か + động từ như 知る, 聞く, 確かめる.",
+        "examples": [
+          {
+            "jp_text": "次の電車が何時に出るか、調べます。",
+            "reading": "つぎの でんしゃが なんじに でるか、しらべます。",
+            "meaning_vi": "Tôi sẽ tra xem chuyến tàu tới khởi hành mấy giờ."
+          }
+        ]
+      },
+      {
+        "pattern": "～かどうか",
+        "meaning_vi": "Nói cần biết một việc có đúng hoặc có xảy ra hay không.",
+        "connection": "Mệnh đề thường + かどうか, bỏ だ trước かどうか.",
+        "examples": [
+          {
+            "jp_text": "明日店が開いているかどうか、電話で聞きます。",
+            "reading": "あした みせが あいているかどうか、でんわで ききます。",
+            "meaning_vi": "Tôi sẽ gọi hỏi ngày mai cửa hàng có mở không."
+          }
+        ]
+      },
+      {
+        "pattern": "～てみます",
+        "meaning_vi": "Thử làm để xem kết quả hoặc cảm nhận.",
+        "connection": "Động từ thể て + みます.",
+        "examples": [
+          {
+            "jp_text": "この靴を履いてみてもいいですか。",
+            "reading": "この くつを はいてみても いいですか。",
+            "meaning_vi": "Tôi thử đôi giày này được không?"
+          }
+        ]
+      },
+      {
+        "pattern": "～と聞きました",
+        "meaning_vi": "Dẫn lại nội dung nghe được.",
+        "connection": "Mệnh đề thể thông thường + と聞きました.",
+        "examples": [
+          {
+            "jp_text": "あの店は日曜日も開いていると聞きました。",
+            "reading": "あの みせは にちようびも あいて いると ききました。",
+            "meaning_vi": "Tôi nghe nói cửa hàng đó mở cả Chủ nhật."
+          }
+        ]
+      },
+      {
+        "pattern": "～たことがあります",
+        "meaning_vi": "Nói kinh nghiệm đã từng trải qua.",
+        "connection": "Động từ thể た + ことがあります.",
+        "examples": [
+          {
+            "jp_text": "子どものころ、京都に行ったことがあります。",
+            "reading": "こどもの ころ、きょうとに いったことが あります。",
+            "meaning_vi": "Hồi nhỏ tôi từng đến Kyoto."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "調べる",
+        "reading": "しらべる",
+        "meaning_vi": "tra cứu",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "確かめる",
+        "reading": "たしかめる",
+        "meaning_vi": "kiểm tra lại",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "履く",
+        "reading": "はく",
+        "meaning_vi": "mang giày, mặc đồ phần dưới",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "答え",
+        "reading": "こたえ",
+        "meaning_vi": "câu trả lời"
+      },
+      {
+        "word": "確認",
+        "reading": "かくにん",
+        "meaning_vi": "xác nhận"
+      },
+      {
+        "word": "質問",
+        "reading": "しつもん",
+        "meaning_vi": "câu hỏi"
+      },
+      {
+        "word": "疑問",
+        "reading": "ぎもん",
+        "meaning_vi": "điều thắc mắc"
+      },
+      {
+        "word": "調査",
+        "reading": "ちょうさ",
+        "meaning_vi": "cuộc khảo sát, điều tra"
+      },
+      {
+        "word": "案",
+        "reading": "あん",
+        "meaning_vi": "phương án, đề xuất"
+      },
+      {
+        "word": "試着",
+        "reading": "しちゃく",
+        "meaning_vi": "việc mặc thử"
+      },
+      {
+        "word": "試食",
+        "reading": "ししょく",
+        "meaning_vi": "việc ăn thử"
+      },
+      {
+        "word": "測る",
+        "reading": "はかる",
+        "meaning_vi": "đo kích thước hoặc chỉ số"
+      },
+      {
+        "word": "数える",
+        "reading": "かぞえる",
+        "meaning_vi": "đếm"
+      },
+      {
+        "word": "記録",
+        "reading": "きろく",
+        "meaning_vi": "bản ghi chép"
+      },
+      {
+        "word": "正しい",
+        "reading": "ただしい",
+        "meaning_vi": "đúng đắn, chính xác"
+      },
+      {
+        "word": "間違う",
+        "reading": "まちがう",
+        "meaning_vi": "nhầm, sai"
+      },
+      {
+        "word": "読み方",
+        "reading": "よみかた",
+        "meaning_vi": "cách đọc"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "調",
+        "han_viet": "Điều",
+        "meaning_vi": "điều chỉnh, tra cứu",
+        "stroke_count": 15,
+        "on_readings": [
+          "チョウ"
+        ],
+        "kun_readings": [
+          "しらべる"
+        ],
+        "words": [
+          {
+            "word": "調べる",
+            "reading": "しらべる",
+            "meaning_vi": "tra cứu"
+          }
+        ]
+      },
+      {
+        "character": "確",
+        "han_viet": "Xác",
+        "meaning_vi": "chắc chắn",
+        "stroke_count": 15,
+        "on_readings": [
+          "カク"
+        ],
+        "kun_readings": [
+          "たしか",
+          "たしかめる"
+        ],
+        "words": [
+          {
+            "word": "確かめる",
+            "reading": "たしかめる",
+            "meaning_vi": "kiểm tra lại"
+          }
+        ]
+      },
+      {
+        "character": "問",
+        "han_viet": "Vấn",
+        "meaning_vi": "hỏi, câu hỏi",
+        "stroke_count": 11,
+        "on_readings": [
+          "モン"
+        ],
+        "kun_readings": [
+          "とう",
+          "とい",
+          "とん"
+        ],
+        "words": [
+          {
+            "word": "質問",
+            "reading": "しつもん",
+            "meaning_vi": "câu hỏi"
+          }
+        ]
+      },
+      {
+        "character": "質",
+        "han_viet": "Chất",
+        "meaning_vi": "chất lượng, nội dung",
+        "stroke_count": 15,
+        "on_readings": [
+          "シツ",
+          "シチ",
+          "チ"
+        ],
+        "kun_readings": [
+          "たち",
+          "ただす",
+          "もと"
+        ],
+        "words": [
+          {
+            "word": "品質",
+            "reading": "ひんしつ",
+            "meaning_vi": "chất lượng"
+          }
+        ]
+      },
+      {
+        "character": "答",
+        "han_viet": "Đáp",
+        "meaning_vi": "trả lời",
+        "stroke_count": 12,
+        "on_readings": [
+          "トウ"
+        ],
+        "kun_readings": [
+          "こたえる",
+          "こたえ"
+        ],
+        "words": [
+          {
+            "word": "答える",
+            "reading": "こたえる",
+            "meaning_vi": "trả lời"
+          }
+        ]
+      },
+      {
+        "character": "正",
+        "han_viet": "Chính",
+        "meaning_vi": "đúng, chính xác",
+        "stroke_count": 5,
+        "on_readings": [
+          "セイ",
+          "ショウ"
+        ],
+        "kun_readings": [
+          "ただしい",
+          "ただす",
+          "まさ"
+        ],
+        "words": [
+          {
+            "word": "正しい",
+            "reading": "ただしい",
+            "meaning_vi": "chính xác"
+          }
+        ]
+      },
+      {
+        "character": "度",
+        "han_viet": "Độ",
+        "meaning_vi": "lần, mức độ",
+        "stroke_count": 9,
+        "on_readings": [
+          "ド",
+          "ト",
+          "タク"
+        ],
+        "kun_readings": [
+          "たび"
+        ],
+        "words": [
+          {
+            "word": "一度",
+            "reading": "いちど",
+            "meaning_vi": "một lần"
+          }
+        ]
+      },
+      {
+        "character": "験",
+        "han_viet": "Nghiệm",
+        "meaning_vi": "thử, kiểm nghiệm",
+        "stroke_count": 18,
+        "on_readings": [
+          "ケン",
+          "ゲン"
+        ],
+        "kun_readings": [
+          "あかし",
+          "しるし",
+          "ためす"
+        ],
+        "words": [
+          {
+            "word": "試験",
+            "reading": "しけん",
+            "meaning_vi": "kỳ thi"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 41,
+    "title": "Cho nhận và cảm ơn người giúp mình",
+    "grammar": [
+      {
+        "pattern": "いただく／くださる",
+        "meaning_vi": "Dùng cách nói lịch sự khi nhận từ người được kính trọng hoặc khi họ cho mình.",
+        "connection": "A に N をいただく. A が私に N をくださる.",
+        "examples": [
+          {
+            "jp_text": "先生に古い辞書をいただきました。",
+            "reading": "せんせいに ふるい じしょを いただきました。",
+            "meaning_vi": "Tôi được thầy cô tặng một cuốn từ điển cũ."
+          }
+        ]
+      },
+      {
+        "pattern": "～ていただく／～てくださる",
+        "meaning_vi": "Nói mình nhận được sự giúp đỡ hoặc người khác đã giúp mình.",
+        "connection": "Động từ thể て + いただく hoặc くださる, tùy góc nhìn.",
+        "examples": [
+          {
+            "jp_text": "先生が発音を直してくださいました。",
+            "reading": "せんせいが はつおんを なおしてくださいました。",
+            "meaning_vi": "Thầy cô đã sửa phát âm giúp tôi."
+          }
+        ]
+      },
+      {
+        "pattern": "～をやる",
+        "meaning_vi": "Dùng やる khi cho động vật hoặc cây cối thứ chúng cần.",
+        "connection": "Người cho + は, đối tượng + に, vật + をやる.",
+        "examples": [
+          {
+            "jp_text": "朝、花に水をやります。",
+            "reading": "あさ、はなに みずを やります。",
+            "meaning_vi": "Buổi sáng tôi tưới nước cho hoa."
+          }
+        ]
+      },
+      {
+        "pattern": "～てあげます",
+        "meaning_vi": "Nói ai đó làm việc có ích cho người khác.",
+        "connection": "Động từ thể て + あげます.",
+        "examples": [
+          {
+            "jp_text": "妹が困っていたので、私が荷物を運んであげました。",
+            "reading": "いもうとが こまって いたので、わたしが にもつを はこんで あげました。",
+            "meaning_vi": "Vì em gái đang gặp khó nên tôi xách đồ giúp em."
+          }
+        ]
+      },
+      {
+        "pattern": "～てもらいます",
+        "meaning_vi": "Diễn đạt việc mình nhận sự giúp đỡ từ người khác.",
+        "connection": "Người nhận は + người giúp に + động từ thể て + もらいます.",
+        "examples": [
+          {
+            "jp_text": "私は友達にパソコンを直してもらいました。",
+            "reading": "わたしは ともだちに パソコンを なおして もらいました。",
+            "meaning_vi": "Tôi được bạn sửa máy tính giúp."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "贈り物",
+        "reading": "おくりもの",
+        "meaning_vi": "quà biếu"
+      },
+      {
+        "word": "発音",
+        "reading": "はつおん",
+        "meaning_vi": "phát âm"
+      },
+      {
+        "word": "直す",
+        "reading": "なおす",
+        "meaning_vi": "sửa lại",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "お礼",
+        "reading": "おれい",
+        "meaning_vi": "lời cảm ơn"
+      },
+      {
+        "word": "手伝う",
+        "reading": "てつだう",
+        "meaning_vi": "giúp đỡ",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "招く",
+        "reading": "まねく",
+        "meaning_vi": "mời đến"
+      },
+      {
+        "word": "招待",
+        "reading": "しょうたい",
+        "meaning_vi": "lời mời, sự mời"
+      },
+      {
+        "word": "贈る",
+        "reading": "おくる",
+        "meaning_vi": "tặng"
+      },
+      {
+        "word": "届ける",
+        "reading": "とどける",
+        "meaning_vi": "chuyển đến, giao tận nơi"
+      },
+      {
+        "word": "受け取る",
+        "reading": "うけとる",
+        "meaning_vi": "nhận lấy"
+      },
+      {
+        "word": "貸す",
+        "reading": "かす",
+        "meaning_vi": "cho mượn"
+      },
+      {
+        "word": "借りる",
+        "reading": "かりる",
+        "meaning_vi": "mượn"
+      },
+      {
+        "word": "返す",
+        "reading": "かえす",
+        "meaning_vi": "trả lại"
+      },
+      {
+        "word": "助ける",
+        "reading": "たすける",
+        "meaning_vi": "giúp đỡ, cứu"
+      },
+      {
+        "word": "お祝い",
+        "reading": "おいわい",
+        "meaning_vi": "lời chúc hoặc quà mừng"
+      },
+      {
+        "word": "感謝",
+        "reading": "かんしゃ",
+        "meaning_vi": "lòng biết ơn"
+      },
+      {
+        "word": "遠慮",
+        "reading": "えんりょ",
+        "meaning_vi": "sự giữ ý, ngại nhận"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "礼",
+        "han_viet": "Lễ",
+        "meaning_vi": "lễ phép, lời cảm ơn",
+        "stroke_count": 5,
+        "on_readings": [
+          "レイ",
+          "ライ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "お礼",
+            "reading": "おれい",
+            "meaning_vi": "lời cảm ơn"
+          }
+        ]
+      },
+      {
+        "character": "直",
+        "han_viet": "Trực",
+        "meaning_vi": "thẳng, sửa",
+        "stroke_count": 8,
+        "on_readings": [
+          "チョク",
+          "ジキ"
+        ],
+        "kun_readings": [
+          "なおす",
+          "なおる"
+        ],
+        "words": [
+          {
+            "word": "直す",
+            "reading": "なおす",
+            "meaning_vi": "sửa"
+          }
+        ]
+      },
+      {
+        "character": "貸",
+        "han_viet": "Thải",
+        "meaning_vi": "cho mượn",
+        "stroke_count": 12,
+        "on_readings": [
+          "タイ"
+        ],
+        "kun_readings": [
+          "かす",
+          "かし"
+        ],
+        "words": [
+          {
+            "word": "貸す",
+            "reading": "かす",
+            "meaning_vi": "cho mượn"
+          }
+        ]
+      },
+      {
+        "character": "借",
+        "han_viet": "Tá",
+        "meaning_vi": "mượn",
+        "stroke_count": 10,
+        "on_readings": [
+          "シャク"
+        ],
+        "kun_readings": [
+          "かりる"
+        ],
+        "words": [
+          {
+            "word": "借りる",
+            "reading": "かりる",
+            "meaning_vi": "mượn"
+          }
+        ]
+      },
+      {
+        "character": "手",
+        "han_viet": "Thủ",
+        "meaning_vi": "tay",
+        "stroke_count": 4,
+        "on_readings": [
+          "シュ",
+          "ズ"
+        ],
+        "kun_readings": [
+          "て",
+          "た"
+        ],
+        "words": [
+          {
+            "word": "手伝う",
+            "reading": "てつだう",
+            "meaning_vi": "giúp một tay"
+          }
+        ]
+      },
+      {
+        "character": "話",
+        "han_viet": "Thoại",
+        "meaning_vi": "nói, câu chuyện",
+        "stroke_count": 13,
+        "on_readings": [
+          "ワ"
+        ],
+        "kun_readings": [
+          "はなす",
+          "はなし"
+        ],
+        "words": [
+          {
+            "word": "話す",
+            "reading": "はなす",
+            "meaning_vi": "nói chuyện"
+          }
+        ]
+      },
+      {
+        "character": "取",
+        "han_viet": "Thủ",
+        "meaning_vi": "lấy",
+        "stroke_count": 8,
+        "on_readings": [
+          "シュ"
+        ],
+        "kun_readings": [
+          "とる",
+          "とり"
+        ],
+        "words": [
+          {
+            "word": "取る",
+            "reading": "とる",
+            "meaning_vi": "lấy"
+          }
+        ]
+      },
+      {
+        "character": "親",
+        "han_viet": "Thân",
+        "meaning_vi": "cha mẹ, thân thiết",
+        "stroke_count": 16,
+        "on_readings": [
+          "シン"
+        ],
+        "kun_readings": [
+          "おや",
+          "したしい",
+          "したしむ"
+        ],
+        "words": [
+          {
+            "word": "親",
+            "reading": "おや",
+            "meaning_vi": "cha mẹ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 42,
+    "title": "Mục đích, công dụng và thời gian cần thiết",
+    "grammar": [
+      {
+        "pattern": "～ために",
+        "meaning_vi": "Nêu mục đích người nói chủ động muốn đạt tới.",
+        "connection": "Động từ thể từ điển hoặc danh từ + の, rồi thêm ために.",
+        "examples": [
+          {
+            "jp_text": "旅行のためにお金を貯めています。",
+            "reading": "りょこうの ために おかねを ためています。",
+            "meaning_vi": "Tôi đang dành tiền để đi du lịch."
+          }
+        ]
+      },
+      {
+        "pattern": "～のに使う／かかる",
+        "meaning_vi": "Nói đồ dùng để làm gì, hoặc một việc tốn bao nhiêu công sức, thời gian.",
+        "connection": "Động từ thể từ điển + のに, rồi dùng 使う, かかる hoặc 必要だ.",
+        "examples": [
+          {
+            "jp_text": "この箱は写真を入れるのに使います。",
+            "reading": "この はこは しゃしんを いれるのに つかいます。",
+            "meaning_vi": "Tôi dùng hộp này để đựng ảnh."
+          }
+        ]
+      },
+      {
+        "pattern": "～に使います",
+        "meaning_vi": "Nói mục đích trực tiếp khi dùng một vật.",
+        "connection": "Danh từ diễn tả hoạt động + に使います.",
+        "examples": [
+          {
+            "jp_text": "この油は料理に使います。",
+            "reading": "この あぶらは りょうりに つかいます。",
+            "meaning_vi": "Dầu này dùng để nấu ăn."
+          }
+        ]
+      },
+      {
+        "pattern": "～だけ",
+        "meaning_vi": "Giới hạn phạm vi vào một đối tượng hoặc một lượng.",
+        "connection": "Danh từ hoặc lượng từ + だけ.",
+        "examples": [
+          {
+            "jp_text": "千円札はありません。小銭だけあります。",
+            "reading": "せんえんさつは ありません。こぜにだけ あります。",
+            "meaning_vi": "Tôi không có tờ một nghìn yên. Tôi chỉ có tiền xu."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "貯める",
+        "reading": "ためる",
+        "meaning_vi": "để dành",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "道具",
+        "reading": "どうぐ",
+        "meaning_vi": "dụng cụ"
+      },
+      {
+        "word": "箱",
+        "reading": "はこ",
+        "meaning_vi": "hộp"
+      },
+      {
+        "word": "必要",
+        "reading": "ひつよう",
+        "meaning_vi": "cần thiết"
+      },
+      {
+        "word": "費用",
+        "reading": "ひよう",
+        "meaning_vi": "chi phí"
+      },
+      {
+        "word": "目的",
+        "reading": "もくてき",
+        "meaning_vi": "mục đích"
+      },
+      {
+        "word": "貯金",
+        "reading": "ちょきん",
+        "meaning_vi": "tiền tiết kiệm"
+      },
+      {
+        "word": "家賃",
+        "reading": "やちん",
+        "meaning_vi": "tiền thuê nhà"
+      },
+      {
+        "word": "生活費",
+        "reading": "せいかつひ",
+        "meaning_vi": "chi phí sinh hoạt"
+      },
+      {
+        "word": "料金",
+        "reading": "りょうきん",
+        "meaning_vi": "phí sử dụng dịch vụ"
+      },
+      {
+        "word": "値段",
+        "reading": "ねだん",
+        "meaning_vi": "giá bán"
+      },
+      {
+        "word": "予算",
+        "reading": "よさん",
+        "meaning_vi": "ngân sách"
+      },
+      {
+        "word": "電池",
+        "reading": "でんち",
+        "meaning_vi": "pin"
+      },
+      {
+        "word": "はさみ",
+        "reading": "はさみ",
+        "meaning_vi": "cái kéo"
+      },
+      {
+        "word": "定規",
+        "reading": "じょうぎ",
+        "meaning_vi": "thước kẻ"
+      },
+      {
+        "word": "鍵穴",
+        "reading": "かぎあな",
+        "meaning_vi": "lỗ khóa"
+      },
+      {
+        "word": "包む",
+        "reading": "つつむ",
+        "meaning_vi": "bọc, gói"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "要",
+        "han_viet": "Yếu",
+        "meaning_vi": "cần, quan trọng",
+        "stroke_count": 9,
+        "on_readings": [
+          "ヨウ"
+        ],
+        "kun_readings": [
+          "いる"
+        ],
+        "words": [
+          {
+            "word": "必要",
+            "reading": "ひつよう",
+            "meaning_vi": "cần thiết"
+          }
+        ]
+      },
+      {
+        "character": "費",
+        "han_viet": "Phí",
+        "meaning_vi": "chi phí",
+        "stroke_count": 12,
+        "on_readings": [
+          "ヒ"
+        ],
+        "kun_readings": [
+          "ついやす"
+        ],
+        "words": [
+          {
+            "word": "費用",
+            "reading": "ひよう",
+            "meaning_vi": "chi phí"
+          }
+        ]
+      },
+      {
+        "character": "家",
+        "han_viet": "Gia",
+        "meaning_vi": "nhà, gia đình",
+        "stroke_count": 10,
+        "on_readings": [
+          "カ",
+          "ケ"
+        ],
+        "kun_readings": [
+          "いえ",
+          "や",
+          "うち"
+        ],
+        "words": [
+          {
+            "word": "家族",
+            "reading": "かぞく",
+            "meaning_vi": "gia đình"
+          }
+        ]
+      },
+      {
+        "character": "代",
+        "han_viet": "Đại",
+        "meaning_vi": "thay, đời, khoản tiền",
+        "stroke_count": 5,
+        "on_readings": [
+          "ダイ",
+          "タイ"
+        ],
+        "kun_readings": [
+          "かわる",
+          "かわり",
+          "かえる"
+        ],
+        "words": [
+          {
+            "word": "電気代",
+            "reading": "でんきだい",
+            "meaning_vi": "tiền điện"
+          }
+        ]
+      },
+      {
+        "character": "金",
+        "han_viet": "Kim",
+        "meaning_vi": "tiền, kim loại",
+        "stroke_count": 8,
+        "on_readings": [
+          "キン",
+          "コン",
+          "ゴン"
+        ],
+        "kun_readings": [
+          "かね",
+          "かな"
+        ],
+        "words": [
+          {
+            "word": "お金",
+            "reading": "おかね",
+            "meaning_vi": "tiền"
+          }
+        ]
+      },
+      {
+        "character": "円",
+        "han_viet": "Viên",
+        "meaning_vi": "tròn, đồng yên",
+        "stroke_count": 4,
+        "on_readings": [
+          "エン"
+        ],
+        "kun_readings": [
+          "まるい",
+          "まる",
+          "まど"
+        ],
+        "words": [
+          {
+            "word": "百円",
+            "reading": "ひゃくえん",
+            "meaning_vi": "một trăm yên"
+          }
+        ]
+      },
+      {
+        "character": "池",
+        "han_viet": "Trì",
+        "meaning_vi": "ao",
+        "stroke_count": 6,
+        "on_readings": [
+          "チ"
+        ],
+        "kun_readings": [
+          "いけ"
+        ],
+        "words": [
+          {
+            "word": "電池",
+            "reading": "でんち",
+            "meaning_vi": "pin"
+          }
+        ]
+      },
+      {
+        "character": "物",
+        "han_viet": "Vật",
+        "meaning_vi": "vật, đồ",
+        "stroke_count": 8,
+        "on_readings": [
+          "ブツ",
+          "モツ"
+        ],
+        "kun_readings": [
+          "もの"
+        ],
+        "words": [
+          {
+            "word": "買い物",
+            "reading": "かいもの",
+            "meaning_vi": "việc mua sắm"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 43,
+    "title": "Nhìn biểu hiện và đi làm rồi quay lại",
+    "grammar": [
+      {
+        "pattern": "～そうです（様態）",
+        "meaning_vi": "Đoán qua vẻ bề ngoài hoặc dấu hiệu thấy ngay.",
+        "connection": "Động từ bỏ ます, tính từ い bỏ い, tính từ な bỏ な rồi thêm そうです. いい → よさそう.",
+        "examples": [
+          {
+            "jp_text": "あの荷物は重そうです。",
+            "reading": "あの にもつは おもそうです。",
+            "meaning_vi": "Kiện hành lý kia trông có vẻ nặng."
+          }
+        ]
+      },
+      {
+        "pattern": "～てきます",
+        "meaning_vi": "Đi làm một việc rồi quay lại nơi đang nói tới.",
+        "connection": "Động từ thể て + きます.",
+        "examples": [
+          {
+            "jp_text": "少し待ってください。水を買ってきます。",
+            "reading": "すこし まってください。みずを かってきます。",
+            "meaning_vi": "Chờ một chút nhé. Tôi đi mua nước rồi quay lại."
+          }
+        ]
+      },
+      {
+        "pattern": "～ていきます（移動）",
+        "meaning_vi": "Nói làm một việc rồi di chuyển đi hoặc mang theo trong hướng rời đi.",
+        "connection": "Động từ thể て + いきます.",
+        "examples": [
+          {
+            "jp_text": "出かける前にお茶を用意して、公園へ持っていきます。",
+            "reading": "でかける まえに おちゃを よういして、こうえんへ もって いきます。",
+            "meaning_vi": "Trước khi ra ngoài tôi chuẩn bị trà rồi mang ra công viên."
+          }
+        ]
+      },
+      {
+        "pattern": "～そうに（様態）",
+        "meaning_vi": "Miêu tả dáng vẻ khi ai đó thực hiện một hành động.",
+        "connection": "Dạng biểu hiện + そうに + động từ. Với tính từ い, bỏ い.",
+        "examples": [
+          {
+            "jp_text": "子どもたちは楽しそうに歌っています。",
+            "reading": "こどもたちは たのしそうに うたって います。",
+            "meaning_vi": "Bọn trẻ trông có vẻ rất vui khi hát."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "重い",
+        "reading": "おもい",
+        "meaning_vi": "nặng",
+        "part_of_speech": "Tính từ い"
+      },
+      {
+        "word": "軽い",
+        "reading": "かるい",
+        "meaning_vi": "nhẹ",
+        "part_of_speech": "Tính từ い"
+      },
+      {
+        "word": "荷物",
+        "reading": "にもつ",
+        "meaning_vi": "hành lý"
+      },
+      {
+        "word": "運ぶ",
+        "reading": "はこぶ",
+        "meaning_vi": "vận chuyển",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "様子",
+        "reading": "ようす",
+        "meaning_vi": "tình hình, vẻ ngoài"
+      },
+      {
+        "word": "傾く",
+        "reading": "かたむく",
+        "meaning_vi": "nghiêng"
+      },
+      {
+        "word": "揺れる",
+        "reading": "ゆれる",
+        "meaning_vi": "rung, lắc"
+      },
+      {
+        "word": "沈む",
+        "reading": "しずむ",
+        "meaning_vi": "chìm xuống"
+      },
+      {
+        "word": "浮く",
+        "reading": "うく",
+        "meaning_vi": "nổi lên"
+      },
+      {
+        "word": "溶ける",
+        "reading": "とける",
+        "meaning_vi": "tan chảy, hòa tan"
+      },
+      {
+        "word": "崩れる",
+        "reading": "くずれる",
+        "meaning_vi": "sụp, đổ vỡ"
+      },
+      {
+        "word": "こぼれる",
+        "reading": "こぼれる",
+        "meaning_vi": "tràn ra"
+      },
+      {
+        "word": "滑る",
+        "reading": "すべる",
+        "meaning_vi": "trượt"
+      },
+      {
+        "word": "拾う",
+        "reading": "ひろう",
+        "meaning_vi": "nhặt lên"
+      },
+      {
+        "word": "動く",
+        "reading": "うごく",
+        "meaning_vi": "chuyển động"
+      },
+      {
+        "word": "下ろす",
+        "reading": "おろす",
+        "meaning_vi": "dỡ xuống, hạ xuống"
+      },
+      {
+        "word": "積む",
+        "reading": "つむ",
+        "meaning_vi": "chất lên, xếp chồng"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "重",
+        "han_viet": "Trọng",
+        "meaning_vi": "nặng",
+        "stroke_count": 9,
+        "on_readings": [
+          "ジュウ",
+          "チョウ"
+        ],
+        "kun_readings": [
+          "おもい"
+        ],
+        "words": [
+          {
+            "word": "重い",
+            "reading": "おもい",
+            "meaning_vi": "nặng"
+          }
+        ]
+      },
+      {
+        "character": "軽",
+        "han_viet": "Khinh",
+        "meaning_vi": "nhẹ",
+        "stroke_count": 12,
+        "on_readings": [
+          "ケイ"
+        ],
+        "kun_readings": [
+          "かるい"
+        ],
+        "words": [
+          {
+            "word": "軽い",
+            "reading": "かるい",
+            "meaning_vi": "nhẹ"
+          }
+        ]
+      },
+      {
+        "character": "乗",
+        "han_viet": "Thừa",
+        "meaning_vi": "lên xe, cưỡi",
+        "stroke_count": 9,
+        "on_readings": [
+          "ジョウ",
+          "ショウ"
+        ],
+        "kun_readings": [
+          "のる",
+          "のせる"
+        ],
+        "words": [
+          {
+            "word": "乗る",
+            "reading": "のる",
+            "meaning_vi": "lên xe"
+          }
+        ]
+      },
+      {
+        "character": "車",
+        "han_viet": "Xa",
+        "meaning_vi": "xe",
+        "stroke_count": 7,
+        "on_readings": [
+          "シャ"
+        ],
+        "kun_readings": [
+          "くるま"
+        ],
+        "words": [
+          {
+            "word": "自転車",
+            "reading": "じてんしゃ",
+            "meaning_vi": "xe đạp"
+          }
+        ]
+      },
+      {
+        "character": "下",
+        "han_viet": "Hạ",
+        "meaning_vi": "dưới, hạ xuống",
+        "stroke_count": 3,
+        "on_readings": [
+          "カ",
+          "ゲ"
+        ],
+        "kun_readings": [
+          "した",
+          "しも",
+          "もと"
+        ],
+        "words": [
+          {
+            "word": "下ろす",
+            "reading": "おろす",
+            "meaning_vi": "hạ xuống"
+          }
+        ]
+      },
+      {
+        "character": "上",
+        "han_viet": "Thượng",
+        "meaning_vi": "trên, nâng lên",
+        "stroke_count": 3,
+        "on_readings": [
+          "ジョウ",
+          "ショウ",
+          "シャン"
+        ],
+        "kun_readings": [
+          "うえ",
+          "うわ",
+          "かみ"
+        ],
+        "words": [
+          {
+            "word": "上げる",
+            "reading": "あげる",
+            "meaning_vi": "nâng lên"
+          }
+        ]
+      },
+      {
+        "character": "回",
+        "han_viet": "Hồi",
+        "meaning_vi": "vòng, lượt",
+        "stroke_count": 6,
+        "on_readings": [
+          "カイ",
+          "エ"
+        ],
+        "kun_readings": [
+          "まわる",
+          "まわす",
+          "まわし"
+        ],
+        "words": [
+          {
+            "word": "回る",
+            "reading": "まわる",
+            "meaning_vi": "quay, xoay vòng"
+          }
+        ]
+      },
+      {
+        "character": "足",
+        "han_viet": "Túc",
+        "meaning_vi": "chân, đủ",
+        "stroke_count": 7,
+        "on_readings": [
+          "ソク"
+        ],
+        "kun_readings": [
+          "あし",
+          "たりる",
+          "たる"
+        ],
+        "words": [
+          {
+            "word": "足りる",
+            "reading": "たりる",
+            "meaning_vi": "đủ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 44,
+    "title": "Quá mức, dễ làm và đổi trạng thái",
+    "grammar": [
+      {
+        "pattern": "～すぎます",
+        "meaning_vi": "Nói mức độ hoặc hành động vượt quá mức thích hợp.",
+        "connection": "Động từ bỏ ます, tính từ い bỏ い hoặc tính từ な bỏ な, rồi thêm すぎます.",
+        "examples": [
+          {
+            "jp_text": "昨日はコーヒーを飲みすぎました。",
+            "reading": "きのうは コーヒーを のみすぎました。",
+            "meaning_vi": "Hôm qua tôi uống quá nhiều cà phê."
+          }
+        ]
+      },
+      {
+        "pattern": "～やすい／～にくい",
+        "meaning_vi": "Nói một việc dễ hoặc khó thực hiện.",
+        "connection": "Động từ bỏ ます + やすい hoặc にくい.",
+        "examples": [
+          {
+            "jp_text": "この本は字が大きくて読みやすいです。",
+            "reading": "この ほんは じが おおきくて よみやすいです。",
+            "meaning_vi": "Sách này chữ to nên dễ đọc."
+          }
+        ]
+      },
+      {
+        "pattern": "～く／～にします",
+        "meaning_vi": "Chủ động làm cho vật có trạng thái mình muốn.",
+        "connection": "Tính từ い đổi い thành く. Tính từ な dùng に, sau đó thêm します.",
+        "examples": [
+          {
+            "jp_text": "机の上をきれいにします。",
+            "reading": "つくえの うえを きれいに します。",
+            "meaning_vi": "Tôi sẽ dọn sạch mặt bàn."
+          }
+        ]
+      },
+      {
+        "pattern": "～にします（選択）",
+        "meaning_vi": "Chốt lựa chọn giữa nhiều phương án.",
+        "connection": "Danh từ + にします.",
+        "examples": [
+          {
+            "jp_text": "飲み物は紅茶にします。",
+            "reading": "のみものは こうちゃに します。",
+            "meaning_vi": "Đồ uống thì tôi chọn trà đen."
+          }
+        ]
+      },
+      {
+        "pattern": "～でも（例示）",
+        "meaning_vi": "Đưa một lựa chọn làm ví dụ trong lời mời hoặc đề xuất.",
+        "connection": "Danh từ + でも + đề xuất.",
+        "examples": [
+          {
+            "jp_text": "少し休んで、お茶でも飲みませんか。",
+            "reading": "すこし やすんで、おちゃでも のみませんか。",
+            "meaning_vi": "Nghỉ một lát rồi uống trà hay gì đó nhé?"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "読みやすい",
+        "reading": "よみやすい",
+        "meaning_vi": "dễ đọc",
+        "part_of_speech": "Tính từ い"
+      },
+      {
+        "word": "量",
+        "reading": "りょう",
+        "meaning_vi": "lượng"
+      },
+      {
+        "word": "音",
+        "reading": "おと",
+        "meaning_vi": "âm thanh"
+      },
+      {
+        "word": "濃い",
+        "reading": "こい",
+        "meaning_vi": "đậm, đặc",
+        "part_of_speech": "Tính từ い"
+      },
+      {
+        "word": "書き直す",
+        "reading": "かきなおす",
+        "meaning_vi": "viết lại",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "薄い",
+        "reading": "うすい",
+        "meaning_vi": "nhạt; mỏng"
+      },
+      {
+        "word": "細かい",
+        "reading": "こまかい",
+        "meaning_vi": "nhỏ, chi li"
+      },
+      {
+        "word": "硬い",
+        "reading": "かたい",
+        "meaning_vi": "cứng"
+      },
+      {
+        "word": "柔らかい",
+        "reading": "やわらかい",
+        "meaning_vi": "mềm"
+      },
+      {
+        "word": "明るさ",
+        "reading": "あかるさ",
+        "meaning_vi": "độ sáng"
+      },
+      {
+        "word": "大きさ",
+        "reading": "おおきさ",
+        "meaning_vi": "kích thước"
+      },
+      {
+        "word": "深さ",
+        "reading": "ふかさ",
+        "meaning_vi": "độ sâu"
+      },
+      {
+        "word": "厚さ",
+        "reading": "あつさ",
+        "meaning_vi": "độ dày"
+      },
+      {
+        "word": "表面",
+        "reading": "ひょうめん",
+        "meaning_vi": "bề mặt"
+      },
+      {
+        "word": "調節する",
+        "reading": "ちょうせつする",
+        "meaning_vi": "điều chỉnh"
+      },
+      {
+        "word": "切り替える",
+        "reading": "きりかえる",
+        "meaning_vi": "chuyển sang chế độ khác"
+      },
+      {
+        "word": "冷やす",
+        "reading": "ひやす",
+        "meaning_vi": "làm lạnh"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "量",
+        "han_viet": "Lượng",
+        "meaning_vi": "lượng, đo",
+        "stroke_count": 12,
+        "on_readings": [
+          "リョウ"
+        ],
+        "kun_readings": [
+          "はかる"
+        ],
+        "words": [
+          {
+            "word": "量",
+            "reading": "りょう",
+            "meaning_vi": "lượng"
+          }
+        ]
+      },
+      {
+        "character": "音",
+        "han_viet": "Âm",
+        "meaning_vi": "âm thanh",
+        "stroke_count": 9,
+        "on_readings": [
+          "オン",
+          "イン"
+        ],
+        "kun_readings": [
+          "おと",
+          "ね"
+        ],
+        "words": [
+          {
+            "word": "音",
+            "reading": "おと",
+            "meaning_vi": "âm thanh"
+          }
+        ]
+      },
+      {
+        "character": "明",
+        "han_viet": "Minh",
+        "meaning_vi": "sáng, rõ",
+        "stroke_count": 8,
+        "on_readings": [
+          "メイ",
+          "ミョウ",
+          "ミン"
+        ],
+        "kun_readings": [
+          "あかり",
+          "あかるい",
+          "あかるむ"
+        ],
+        "words": [
+          {
+            "word": "明るい",
+            "reading": "あかるい",
+            "meaning_vi": "sáng"
+          }
+        ]
+      },
+      {
+        "character": "暗",
+        "han_viet": "Ám",
+        "meaning_vi": "tối",
+        "stroke_count": 13,
+        "on_readings": [
+          "アン"
+        ],
+        "kun_readings": [
+          "くらい",
+          "くらむ",
+          "くれる"
+        ],
+        "words": [
+          {
+            "word": "暗い",
+            "reading": "くらい",
+            "meaning_vi": "tối"
+          }
+        ]
+      },
+      {
+        "character": "低",
+        "han_viet": "Đê",
+        "meaning_vi": "thấp",
+        "stroke_count": 7,
+        "on_readings": [
+          "テイ"
+        ],
+        "kun_readings": [
+          "ひくい",
+          "ひくめる",
+          "ひくまる"
+        ],
+        "words": [
+          {
+            "word": "低い",
+            "reading": "ひくい",
+            "meaning_vi": "thấp"
+          }
+        ]
+      },
+      {
+        "character": "太",
+        "han_viet": "Thái",
+        "meaning_vi": "to, dày",
+        "stroke_count": 4,
+        "on_readings": [
+          "タイ",
+          "タ"
+        ],
+        "kun_readings": [
+          "ふとい",
+          "ふとる"
+        ],
+        "words": [
+          {
+            "word": "太い",
+            "reading": "ふとい",
+            "meaning_vi": "to, dày"
+          }
+        ]
+      },
+      {
+        "character": "短",
+        "han_viet": "Đoản",
+        "meaning_vi": "ngắn",
+        "stroke_count": 12,
+        "on_readings": [
+          "タン"
+        ],
+        "kun_readings": [
+          "みじかい"
+        ],
+        "words": [
+          {
+            "word": "短い",
+            "reading": "みじかい",
+            "meaning_vi": "ngắn"
+          }
+        ]
+      },
+      {
+        "character": "高",
+        "han_viet": "Cao",
+        "meaning_vi": "cao, đắt",
+        "stroke_count": 10,
+        "on_readings": [
+          "コウ"
+        ],
+        "kun_readings": [
+          "たかい",
+          "たか",
+          "たかまる"
+        ],
+        "words": [
+          {
+            "word": "高い",
+            "reading": "たかい",
+            "meaning_vi": "cao, đắt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 45,
+    "title": "Hướng dẫn theo tình huống và trái kỳ vọng",
+    "grammar": [
+      {
+        "pattern": "～場合は",
+        "meaning_vi": "Nêu một trường hợp có thể xảy ra rồi hướng dẫn cách xử lý.",
+        "connection": "Động từ hoặc tính từ い dạng thường, tính từ な + な, danh từ + の, rồi thêm 場合は.",
+        "examples": [
+          {
+            "jp_text": "道に迷った場合は、この番号に電話してください。",
+            "reading": "みちに まよった ばあいは、この ばんごうに でんわしてください。",
+            "meaning_vi": "Nếu bị lạc đường, hãy gọi số này."
+          }
+        ]
+      },
+      {
+        "pattern": "～のに",
+        "meaning_vi": "Nêu kết quả trái với điều đáng lẽ xảy ra.",
+        "connection": "Mệnh đề thường + のに. Danh từ và tính từ な ở dạng khẳng định hiện tại dùng なのに.",
+        "examples": [
+          {
+            "jp_text": "何度も連絡したのに、返事がありません。",
+            "reading": "なんども れんらくしたのに、へんじが ありません。",
+            "meaning_vi": "Tôi liên lạc nhiều lần mà vẫn không có hồi âm."
+          }
+        ]
+      },
+      {
+        "pattern": "～ても（逆接条件）",
+        "meaning_vi": "Cho biết kết quả vẫn vậy dù có điều kiện bất lợi.",
+        "connection": "Động từ thể て + も. Tính từ い dùng ～くても; danh từ và tính từ な dùng ～でも.",
+        "examples": [
+          {
+            "jp_text": "雨が降っても、試合は屋内なので予定どおり行います。",
+            "reading": "あめが ふっても、しあいは おくないなので よていどおり おこないます。",
+            "meaning_vi": "Dù trời mưa, trận đấu vẫn diễn ra theo kế hoạch vì tổ chức trong nhà."
+          }
+        ]
+      },
+      {
+        "pattern": "～なくてもいいです",
+        "meaning_vi": "Diễn đạt việc không cần làm hoặc được phép bỏ qua.",
+        "connection": "Động từ thể ない bỏ い + くてもいいです.",
+        "examples": [
+          {
+            "jp_text": "この用紙には電話番号を書かなくてもいいです。空欄で大丈夫です。",
+            "reading": "この ようしには でんわばんごうを かかなくても いいです。くうらんで だいじょうぶです。",
+            "meaning_vi": "Không cần ghi số điện thoại trên mẫu này. Để trống cũng được."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "場合",
+        "reading": "ばあい",
+        "meaning_vi": "trường hợp"
+      },
+      {
+        "word": "迷う",
+        "reading": "まよう",
+        "meaning_vi": "bị lạc, phân vân",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "番号",
+        "reading": "ばんごう",
+        "meaning_vi": "số"
+      },
+      {
+        "word": "返事",
+        "reading": "へんじ",
+        "meaning_vi": "hồi âm, trả lời"
+      },
+      {
+        "word": "故障",
+        "reading": "こしょう",
+        "meaning_vi": "hỏng hóc"
+      },
+      {
+        "word": "緊急",
+        "reading": "きんきゅう",
+        "meaning_vi": "khẩn cấp"
+      },
+      {
+        "word": "故障する",
+        "reading": "こしょうする",
+        "meaning_vi": "bị hỏng máy"
+      },
+      {
+        "word": "修理",
+        "reading": "しゅうり",
+        "meaning_vi": "việc sửa chữa"
+      },
+      {
+        "word": "交換",
+        "reading": "こうかん",
+        "meaning_vi": "sự đổi, thay thế"
+      },
+      {
+        "word": "返品",
+        "reading": "へんぴん",
+        "meaning_vi": "việc trả lại hàng"
+      },
+      {
+        "word": "保証",
+        "reading": "ほしょう",
+        "meaning_vi": "sự bảo hành, bảo đảm"
+      },
+      {
+        "word": "苦情",
+        "reading": "くじょう",
+        "meaning_vi": "lời khiếu nại, phàn nàn"
+      },
+      {
+        "word": "相談窓口",
+        "reading": "そうだんまどぐち",
+        "meaning_vi": "quầy tư vấn"
+      },
+      {
+        "word": "対処する",
+        "reading": "たいしょする",
+        "meaning_vi": "xử lý tình huống"
+      },
+      {
+        "word": "念のため",
+        "reading": "ねんのため",
+        "meaning_vi": "để đề phòng"
+      },
+      {
+        "word": "早速",
+        "reading": "さっそく",
+        "meaning_vi": "ngay, lập tức"
+      },
+      {
+        "word": "必ず",
+        "reading": "かならず",
+        "meaning_vi": "nhất định"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "場",
+        "han_viet": "Trường",
+        "meaning_vi": "nơi, địa điểm",
+        "stroke_count": 12,
+        "on_readings": [
+          "ジョウ"
+        ],
+        "kun_readings": [
+          "ば"
+        ],
+        "words": [
+          {
+            "word": "場合",
+            "reading": "ばあい",
+            "meaning_vi": "trường hợp"
+          }
+        ]
+      },
+      {
+        "character": "返",
+        "han_viet": "Phản",
+        "meaning_vi": "trả lại",
+        "stroke_count": 7,
+        "on_readings": [
+          "ヘン"
+        ],
+        "kun_readings": [
+          "かえす",
+          "かえる"
+        ],
+        "words": [
+          {
+            "word": "返事",
+            "reading": "へんじ",
+            "meaning_vi": "hồi âm"
+          }
+        ]
+      },
+      {
+        "character": "売",
+        "han_viet": "Mại",
+        "meaning_vi": "bán",
+        "stroke_count": 7,
+        "on_readings": [
+          "バイ"
+        ],
+        "kun_readings": [
+          "うる",
+          "うれる"
+        ],
+        "words": [
+          {
+            "word": "売る",
+            "reading": "うる",
+            "meaning_vi": "bán"
+          }
+        ]
+      },
+      {
+        "character": "番",
+        "han_viet": "Phiên",
+        "meaning_vi": "lượt, số thứ tự",
+        "stroke_count": 12,
+        "on_readings": [
+          "バン"
+        ],
+        "kun_readings": [
+          "つがい"
+        ],
+        "words": [
+          {
+            "word": "番号",
+            "reading": "ばんごう",
+            "meaning_vi": "số hiệu"
+          }
+        ]
+      },
+      {
+        "character": "号",
+        "han_viet": "Hiệu",
+        "meaning_vi": "số hiệu, ký hiệu",
+        "stroke_count": 5,
+        "on_readings": [
+          "ゴウ"
+        ],
+        "kun_readings": [
+          "さけぶ",
+          "よびな"
+        ],
+        "words": [
+          {
+            "word": "信号",
+            "reading": "しんごう",
+            "meaning_vi": "tín hiệu"
+          }
+        ]
+      },
+      {
+        "character": "買",
+        "han_viet": "Mãi",
+        "meaning_vi": "mua",
+        "stroke_count": 12,
+        "on_readings": [
+          "バイ"
+        ],
+        "kun_readings": [
+          "かう"
+        ],
+        "words": [
+          {
+            "word": "買う",
+            "reading": "かう",
+            "meaning_vi": "mua"
+          }
+        ]
+      },
+      {
+        "character": "悪",
+        "han_viet": "Ác",
+        "meaning_vi": "xấu, tệ",
+        "stroke_count": 11,
+        "on_readings": [
+          "アク",
+          "オ"
+        ],
+        "kun_readings": [
+          "わるい",
+          "わる",
+          "あし"
+        ],
+        "words": [
+          {
+            "word": "悪い",
+            "reading": "わるい",
+            "meaning_vi": "xấu, tệ"
+          }
+        ]
+      },
+      {
+        "character": "安",
+        "han_viet": "An",
+        "meaning_vi": "yên, rẻ",
+        "stroke_count": 6,
+        "on_readings": [
+          "アン"
+        ],
+        "kun_readings": [
+          "やすい",
+          "やすまる",
+          "やす"
+        ],
+        "words": [
+          {
+            "word": "安心",
+            "reading": "あんしん",
+            "meaning_vi": "sự yên tâm"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 46,
+    "title": "Đang ở giai đoạn nào của một việc",
+    "grammar": [
+      {
+        "pattern": "～ところです",
+        "meaning_vi": "Xác định đang sắp làm, đang làm hay vừa làm xong.",
+        "connection": "Thể từ điển, ている hoặc た + ところです.",
+        "examples": [
+          {
+            "jp_text": "ちょうど夕食を作っているところです。",
+            "reading": "ちょうど ゆうしょくを つくっている ところです。",
+            "meaning_vi": "Tôi đang nấu bữa tối đây."
+          }
+        ]
+      },
+      {
+        "pattern": "～たばかりです",
+        "meaning_vi": "Người nói cảm thấy sự việc xảy ra chưa lâu.",
+        "connection": "Động từ thể た + ばかりです.",
+        "examples": [
+          {
+            "jp_text": "この店は先月開いたばかりです。",
+            "reading": "この みせは せんげつ ひらいた ばかりです。",
+            "meaning_vi": "Cửa hàng này mới mở tháng trước."
+          }
+        ]
+      },
+      {
+        "pattern": "～はずです",
+        "meaning_vi": "Dự đoán có căn cứ, chẳng hạn dựa vào lịch hoặc thông tin đã biết.",
+        "connection": "Mệnh đề thường + はずです. Danh từ + の, tính từ な + な.",
+        "examples": [
+          {
+            "jp_text": "予定どおりなら、荷物は明日届くはずです。",
+            "reading": "よていどおりなら、にもつは あした とどく はずです。",
+            "meaning_vi": "Nếu đúng lịch thì ngày mai hàng sẽ đến."
+          }
+        ]
+      },
+      {
+        "pattern": "～ているところです",
+        "meaning_vi": "Nói một việc đang đúng lúc diễn ra.",
+        "connection": "Động từ thể て + いるところです.",
+        "examples": [
+          {
+            "jp_text": "今、夕食を作っているところです。あとで電話します。",
+            "reading": "いま、ゆうしょくを つくって いるところです。あとで でんわします。",
+            "meaning_vi": "Tôi đang nấu bữa tối. Lát nữa tôi gọi."
+          }
+        ]
+      },
+      {
+        "pattern": "～たところです",
+        "meaning_vi": "Nói một việc vừa kết thúc ngay trước thời điểm đang nói.",
+        "connection": "Động từ thể た + ところです.",
+        "examples": [
+          {
+            "jp_text": "ベルが鳴って、今ちょうど授業が終わったところです。",
+            "reading": "ベルが なって、いま ちょうど じゅぎょうが おわったところです。",
+            "meaning_vi": "Chuông reo và lớp vừa tan đúng lúc này."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "届く",
+        "reading": "とどく",
+        "meaning_vi": "tới nơi, được giao tới",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "確認する",
+        "reading": "かくにんする",
+        "meaning_vi": "xác nhận",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "夕食",
+        "reading": "ゆうしょく",
+        "meaning_vi": "bữa tối"
+      },
+      {
+        "word": "先月",
+        "reading": "せんげつ",
+        "meaning_vi": "tháng trước"
+      },
+      {
+        "word": "ちょうど",
+        "reading": "ちょうど",
+        "meaning_vi": "vừa đúng lúc"
+      },
+      {
+        "word": "途中",
+        "reading": "とちゅう",
+        "meaning_vi": "giữa chừng, trên đường"
+      },
+      {
+        "word": "直前",
+        "reading": "ちょくぜん",
+        "meaning_vi": "ngay trước thời điểm đó"
+      },
+      {
+        "word": "直後",
+        "reading": "ちょくご",
+        "meaning_vi": "ngay sau thời điểm đó"
+      },
+      {
+        "word": "先ほど",
+        "reading": "さきほど",
+        "meaning_vi": "ban nãy"
+      },
+      {
+        "word": "ただ今",
+        "reading": "ただいま",
+        "meaning_vi": "ngay lúc này"
+      },
+      {
+        "word": "締め切り",
+        "reading": "しめきり",
+        "meaning_vi": "hạn chót"
+      },
+      {
+        "word": "完成",
+        "reading": "かんせい",
+        "meaning_vi": "sự hoàn thành"
+      },
+      {
+        "word": "作業",
+        "reading": "さぎょう",
+        "meaning_vi": "công đoạn làm việc"
+      },
+      {
+        "word": "発送",
+        "reading": "はっそう",
+        "meaning_vi": "việc gửi hàng đi"
+      },
+      {
+        "word": "配達",
+        "reading": "はいたつ",
+        "meaning_vi": "sự giao hàng"
+      },
+      {
+        "word": "受取人",
+        "reading": "うけとりにん",
+        "meaning_vi": "người nhận"
+      },
+      {
+        "word": "済む",
+        "reading": "すむ",
+        "meaning_vi": "hoàn tất, xong"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "届",
+        "han_viet": "Giới",
+        "meaning_vi": "đến, giao tới",
+        "stroke_count": 8,
+        "on_readings": [],
+        "kun_readings": [
+          "とどく",
+          "とどける"
+        ],
+        "words": [
+          {
+            "word": "届く",
+            "reading": "とどく",
+            "meaning_vi": "đến nơi"
+          }
+        ]
+      },
+      {
+        "character": "夕",
+        "han_viet": "Tịch",
+        "meaning_vi": "chiều tối",
+        "stroke_count": 3,
+        "on_readings": [
+          "セキ"
+        ],
+        "kun_readings": [
+          "ゆう"
+        ],
+        "words": [
+          {
+            "word": "夕食",
+            "reading": "ゆうしょく",
+            "meaning_vi": "bữa tối"
+          }
+        ]
+      },
+      {
+        "character": "前",
+        "han_viet": "Tiền",
+        "meaning_vi": "trước",
+        "stroke_count": 9,
+        "on_readings": [
+          "ゼン"
+        ],
+        "kun_readings": [
+          "まえ"
+        ],
+        "words": [
+          {
+            "word": "前",
+            "reading": "まえ",
+            "meaning_vi": "phía trước"
+          }
+        ]
+      },
+      {
+        "character": "後",
+        "han_viet": "Hậu",
+        "meaning_vi": "sau",
+        "stroke_count": 9,
+        "on_readings": [
+          "ゴ",
+          "コウ"
+        ],
+        "kun_readings": [
+          "のち",
+          "うしろ",
+          "あと"
+        ],
+        "words": [
+          {
+            "word": "後で",
+            "reading": "あとで",
+            "meaning_vi": "sau đó"
+          }
+        ]
+      },
+      {
+        "character": "先",
+        "han_viet": "Tiên",
+        "meaning_vi": "trước, đầu mối",
+        "stroke_count": 6,
+        "on_readings": [
+          "セン"
+        ],
+        "kun_readings": [
+          "さき",
+          "まず"
+        ],
+        "words": [
+          {
+            "word": "先月",
+            "reading": "せんげつ",
+            "meaning_vi": "tháng trước"
+          }
+        ]
+      },
+      {
+        "character": "切",
+        "han_viet": "Thiết",
+        "meaning_vi": "cắt, chấm dứt",
+        "stroke_count": 4,
+        "on_readings": [
+          "セツ",
+          "サイ"
+        ],
+        "kun_readings": [
+          "きる",
+          "きり",
+          "きれる"
+        ],
+        "words": [
+          {
+            "word": "締め切り",
+            "reading": "しめきり",
+            "meaning_vi": "hạn chót"
+          }
+        ]
+      },
+      {
+        "character": "朝",
+        "han_viet": "Triêu",
+        "meaning_vi": "buổi sáng",
+        "stroke_count": 12,
+        "on_readings": [
+          "チョウ"
+        ],
+        "kun_readings": [
+          "あさ"
+        ],
+        "words": [
+          {
+            "word": "今朝",
+            "reading": "けさ",
+            "meaning_vi": "sáng nay"
+          }
+        ]
+      },
+      {
+        "character": "夜",
+        "han_viet": "Dạ",
+        "meaning_vi": "đêm",
+        "stroke_count": 8,
+        "on_readings": [
+          "ヤ"
+        ],
+        "kun_readings": [
+          "よ",
+          "よる"
+        ],
+        "words": [
+          {
+            "word": "今夜",
+            "reading": "こんや",
+            "meaning_vi": "tối nay"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 47,
+    "title": "Thuật lại lời nghe được và suy đoán",
+    "grammar": [
+      {
+        "pattern": "～そうです（伝聞）",
+        "meaning_vi": "Thuật lại thông tin nhận từ nguồn khác.",
+        "connection": "Mệnh đề thường giữ nguyên trước そうです, kể cả だ. Có thể mở đầu bằng nguồn + によると.",
+        "examples": [
+          {
+            "jp_text": "天気予報によると、明日は雪が降るそうです。",
+            "reading": "てんきよほうによると、あしたは ゆきが ふる そうです。",
+            "meaning_vi": "Theo dự báo thời tiết, nghe nói ngày mai có tuyết."
+          }
+        ]
+      },
+      {
+        "pattern": "～ようです",
+        "meaning_vi": "Đưa ra nhận định dựa vào dấu hiệu hoặc quan sát.",
+        "connection": "Mệnh đề thường + ようです. Danh từ dùng の, tính từ な dùng な.",
+        "examples": [
+          {
+            "jp_text": "明かりがついているので、まだ店に人がいるようです。",
+            "reading": "あかりが ついているので、まだ みせに ひとが いるようです。",
+            "meaning_vi": "Đèn còn sáng nên có vẻ trong cửa hàng vẫn còn người."
+          }
+        ]
+      },
+      {
+        "pattern": "～らしいです（推定）",
+        "meaning_vi": "Suy đoán từ nguồn tin hoặc dấu hiệu gián tiếp.",
+        "connection": "Thể thông thường + らしいです. Danh từ và tính từ な nối trực tiếp.",
+        "examples": [
+          {
+            "jp_text": "人の話では、あの店は来月閉店するらしいです。",
+            "reading": "ひとの はなしでは、あの みせは らいげつ へいてんするらしいです。",
+            "meaning_vi": "Nghe mọi người nói cửa hàng đó hình như sẽ đóng vào tháng sau."
+          }
+        ]
+      },
+      {
+        "pattern": "～みたいです",
+        "meaning_vi": "Diễn đạt suy đoán trong hội thoại, gần nghĩa với ～ようです.",
+        "connection": "Thể thông thường + みたいです. Danh từ và tính từ な nối trực tiếp.",
+        "examples": [
+          {
+            "jp_text": "電気が全部消えています。店は休みみたいです。",
+            "reading": "でんきが ぜんぶ きえて います。みせは やすみみたいです。",
+            "meaning_vi": "Đèn tắt hết. Có vẻ cửa hàng nghỉ."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "天気予報",
+        "reading": "てんきよほう",
+        "meaning_vi": "dự báo thời tiết"
+      },
+      {
+        "word": "明かり",
+        "reading": "あかり",
+        "meaning_vi": "ánh sáng, đèn"
+      },
+      {
+        "word": "雪",
+        "reading": "ゆき",
+        "meaning_vi": "tuyết"
+      },
+      {
+        "word": "情報",
+        "reading": "じょうほう",
+        "meaning_vi": "thông tin"
+      },
+      {
+        "word": "発表",
+        "reading": "はっぴょう",
+        "meaning_vi": "công bố"
+      },
+      {
+        "word": "記事",
+        "reading": "きじ",
+        "meaning_vi": "bài báo"
+      },
+      {
+        "word": "報告",
+        "reading": "ほうこく",
+        "meaning_vi": "báo cáo"
+      },
+      {
+        "word": "通信",
+        "reading": "つうしん",
+        "meaning_vi": "sự truyền tin"
+      },
+      {
+        "word": "放送",
+        "reading": "ほうそう",
+        "meaning_vi": "việc phát sóng"
+      },
+      {
+        "word": "知らせる",
+        "reading": "しらせる",
+        "meaning_vi": "báo cho biết"
+      },
+      {
+        "word": "うわさ",
+        "reading": "うわさ",
+        "meaning_vi": "tin đồn"
+      },
+      {
+        "word": "話題",
+        "reading": "わだい",
+        "meaning_vi": "chủ đề được bàn tán"
+      },
+      {
+        "word": "現場",
+        "reading": "げんば",
+        "meaning_vi": "hiện trường"
+      },
+      {
+        "word": "地震",
+        "reading": "じしん",
+        "meaning_vi": "động đất"
+      },
+      {
+        "word": "火事",
+        "reading": "かじ",
+        "meaning_vi": "hỏa hoạn"
+      },
+      {
+        "word": "見込み",
+        "reading": "みこみ",
+        "meaning_vi": "triển vọng, khả năng dự kiến"
+      },
+      {
+        "word": "おそらく",
+        "reading": "おそらく",
+        "meaning_vi": "có lẽ, nhiều khả năng"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "雪",
+        "han_viet": "Tuyết",
+        "meaning_vi": "tuyết",
+        "stroke_count": 11,
+        "on_readings": [
+          "セツ"
+        ],
+        "kun_readings": [
+          "ゆき"
+        ],
+        "words": [
+          {
+            "word": "雪",
+            "reading": "ゆき",
+            "meaning_vi": "tuyết"
+          }
+        ]
+      },
+      {
+        "character": "報",
+        "han_viet": "Báo",
+        "meaning_vi": "báo tin",
+        "stroke_count": 12,
+        "on_readings": [
+          "ホウ"
+        ],
+        "kun_readings": [
+          "むくいる"
+        ],
+        "words": [
+          {
+            "word": "予報",
+            "reading": "よほう",
+            "meaning_vi": "dự báo"
+          }
+        ]
+      },
+      {
+        "character": "新",
+        "han_viet": "Tân",
+        "meaning_vi": "mới",
+        "stroke_count": 13,
+        "on_readings": [
+          "シン"
+        ],
+        "kun_readings": [
+          "あたらしい",
+          "あらた",
+          "あら"
+        ],
+        "words": [
+          {
+            "word": "新聞",
+            "reading": "しんぶん",
+            "meaning_vi": "báo"
+          }
+        ]
+      },
+      {
+        "character": "聞",
+        "han_viet": "Văn",
+        "meaning_vi": "nghe, hỏi",
+        "stroke_count": 14,
+        "on_readings": [
+          "ブン",
+          "モン"
+        ],
+        "kun_readings": [
+          "きく",
+          "きこえる"
+        ],
+        "words": [
+          {
+            "word": "聞く",
+            "reading": "きく",
+            "meaning_vi": "nghe, hỏi"
+          }
+        ]
+      },
+      {
+        "character": "電",
+        "han_viet": "Điện",
+        "meaning_vi": "điện",
+        "stroke_count": 13,
+        "on_readings": [
+          "デン"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "電話",
+            "reading": "でんわ",
+            "meaning_vi": "điện thoại"
+          }
+        ]
+      },
+      {
+        "character": "光",
+        "han_viet": "Quang",
+        "meaning_vi": "ánh sáng",
+        "stroke_count": 6,
+        "on_readings": [
+          "コウ"
+        ],
+        "kun_readings": [
+          "ひかる",
+          "ひかり"
+        ],
+        "words": [
+          {
+            "word": "光る",
+            "reading": "ひかる",
+            "meaning_vi": "phát sáng"
+          }
+        ]
+      },
+      {
+        "character": "台",
+        "han_viet": "Đài",
+        "meaning_vi": "bệ, đài, quầy",
+        "stroke_count": 5,
+        "on_readings": [
+          "ダイ",
+          "タイ"
+        ],
+        "kun_readings": [
+          "うてな",
+          "われ",
+          "つかさ"
+        ],
+        "words": [
+          {
+            "word": "台風",
+            "reading": "たいふう",
+            "meaning_vi": "bão nhiệt đới"
+          }
+        ]
+      },
+      {
+        "character": "空",
+        "han_viet": "Không",
+        "meaning_vi": "trời, trống",
+        "stroke_count": 8,
+        "on_readings": [
+          "クウ"
+        ],
+        "kun_readings": [
+          "そら",
+          "あく",
+          "あき"
+        ],
+        "words": [
+          {
+            "word": "空",
+            "reading": "そら",
+            "meaning_vi": "bầu trời"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 48,
+    "title": "Cho phép, yêu cầu và xin được làm",
+    "grammar": [
+      {
+        "pattern": "使役形",
+        "meaning_vi": "Nói ai đó cho phép hoặc yêu cầu người khác làm việc gì.",
+        "connection": "Nhóm I đổi đuôi sang hàng あ + せる. Nhóm II dùng gốc + させる. する → させる, 来る → 来させる.",
+        "examples": [
+          {
+            "jp_text": "父は子どもに野菜を食べさせました。",
+            "reading": "ちちは こどもに やさいを たべさせました。",
+            "meaning_vi": "Người bố cho con ăn rau."
+          }
+        ]
+      },
+      {
+        "pattern": "～させていただけませんか",
+        "meaning_vi": "Lịch sự xin phép để chính mình được làm một việc.",
+        "connection": "Động từ sai khiến thể て + いただけませんか.",
+        "examples": [
+          {
+            "jp_text": "明日の会議で説明させていただけませんか。",
+            "reading": "あしたの かいぎで せつめいさせていただけませんか。",
+            "meaning_vi": "Xin phép cho tôi trình bày trong cuộc họp ngày mai được không?"
+          }
+        ]
+      },
+      {
+        "pattern": "～させられます",
+        "meaning_vi": "Diễn đạt việc bị người khác buộc làm.",
+        "connection": "Động từ chia thể sai khiến bị động. 食べる → 食べさせられる; 書く → 書かせられる hoặc 書かされる.",
+        "examples": [
+          {
+            "jp_text": "子どものころ、私は父に毎日野菜を食べさせられました。",
+            "reading": "こどもの ころ、わたしは ちちに まいにち やさいを たべさせられました。",
+            "meaning_vi": "Hồi nhỏ tôi bị bố bắt ăn rau mỗi ngày."
+          }
+        ]
+      },
+      {
+        "pattern": "～てもいいです",
+        "meaning_vi": "Nói được phép làm gì, hoặc hỏi phép với か.",
+        "connection": "Động từ thể て + もいいです.",
+        "examples": [
+          {
+            "jp_text": "「ここに座ってもいいですか」「はい、どうぞ」",
+            "reading": "「ここに すわっても いいですか」「はい、どうぞ」",
+            "meaning_vi": "“Tôi ngồi đây được không?” “Vâng, xin mời.”"
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "説明",
+        "reading": "せつめい",
+        "meaning_vi": "giải thích, trình bày"
+      },
+      {
+        "word": "許可",
+        "reading": "きょか",
+        "meaning_vi": "sự cho phép"
+      },
+      {
+        "word": "参加",
+        "reading": "さんか",
+        "meaning_vi": "tham gia"
+      },
+      {
+        "word": "子ども",
+        "reading": "こども",
+        "meaning_vi": "trẻ em"
+      },
+      {
+        "word": "意見",
+        "reading": "いけん",
+        "meaning_vi": "ý kiến"
+      },
+      {
+        "word": "指示",
+        "reading": "しじ",
+        "meaning_vi": "chỉ thị"
+      },
+      {
+        "word": "命令",
+        "reading": "めいれい",
+        "meaning_vi": "mệnh lệnh"
+      },
+      {
+        "word": "規則",
+        "reading": "きそく",
+        "meaning_vi": "quy tắc, nội quy"
+      },
+      {
+        "word": "守る",
+        "reading": "まもる",
+        "meaning_vi": "tuân thủ; bảo vệ"
+      },
+      {
+        "word": "許す",
+        "reading": "ゆるす",
+        "meaning_vi": "cho phép, tha thứ"
+      },
+      {
+        "word": "任せる",
+        "reading": "まかせる",
+        "meaning_vi": "giao phó"
+      },
+      {
+        "word": "教育",
+        "reading": "きょういく",
+        "meaning_vi": "giáo dục"
+      },
+      {
+        "word": "生徒",
+        "reading": "せいと",
+        "meaning_vi": "học sinh"
+      },
+      {
+        "word": "担当",
+        "reading": "たんとう",
+        "meaning_vi": "việc phụ trách"
+      },
+      {
+        "word": "責任",
+        "reading": "せきにん",
+        "meaning_vi": "trách nhiệm"
+      },
+      {
+        "word": "出席",
+        "reading": "しゅっせき",
+        "meaning_vi": "có mặt, tham dự"
+      },
+      {
+        "word": "賛成",
+        "reading": "さんせい",
+        "meaning_vi": "sự tán thành"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "許",
+        "han_viet": "Hứa",
+        "meaning_vi": "cho phép",
+        "stroke_count": 11,
+        "on_readings": [
+          "キョ"
+        ],
+        "kun_readings": [
+          "ゆるす"
+        ],
+        "words": [
+          {
+            "word": "許可",
+            "reading": "きょか",
+            "meaning_vi": "sự cho phép"
+          }
+        ]
+      },
+      {
+        "character": "参",
+        "han_viet": "Tham",
+        "meaning_vi": "tham gia, đến",
+        "stroke_count": 8,
+        "on_readings": [
+          "サン"
+        ],
+        "kun_readings": [
+          "まいる"
+        ],
+        "words": [
+          {
+            "word": "参加",
+            "reading": "さんか",
+            "meaning_vi": "tham gia"
+          }
+        ]
+      },
+      {
+        "character": "校",
+        "han_viet": "Hiệu",
+        "meaning_vi": "trường học",
+        "stroke_count": 10,
+        "on_readings": [
+          "コウ",
+          "キョウ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "学校",
+            "reading": "がっこう",
+            "meaning_vi": "trường học"
+          }
+        ]
+      },
+      {
+        "character": "力",
+        "han_viet": "Lực",
+        "meaning_vi": "sức, lực",
+        "stroke_count": 2,
+        "on_readings": [
+          "リョク",
+          "リキ",
+          "リイ"
+        ],
+        "kun_readings": [
+          "ちから"
+        ],
+        "words": [
+          {
+            "word": "力",
+            "reading": "ちから",
+            "meaning_vi": "sức lực"
+          }
+        ]
+      },
+      {
+        "character": "員",
+        "han_viet": "Viên",
+        "meaning_vi": "thành viên, nhân viên",
+        "stroke_count": 10,
+        "on_readings": [
+          "イン"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "店員",
+            "reading": "てんいん",
+            "meaning_vi": "nhân viên cửa hàng"
+          }
+        ]
+      },
+      {
+        "character": "室",
+        "han_viet": "Thất",
+        "meaning_vi": "phòng",
+        "stroke_count": 9,
+        "on_readings": [
+          "シツ"
+        ],
+        "kun_readings": [
+          "むろ"
+        ],
+        "words": [
+          {
+            "word": "教室",
+            "reading": "きょうしつ",
+            "meaning_vi": "phòng học"
+          }
+        ]
+      },
+      {
+        "character": "会",
+        "han_viet": "Hội",
+        "meaning_vi": "gặp, hội họp",
+        "stroke_count": 6,
+        "on_readings": [
+          "カイ",
+          "エ"
+        ],
+        "kun_readings": [
+          "あう",
+          "あわせる",
+          "あつまる"
+        ],
+        "words": [
+          {
+            "word": "会う",
+            "reading": "あう",
+            "meaning_vi": "gặp"
+          }
+        ]
+      },
+      {
+        "character": "同",
+        "han_viet": "Đồng",
+        "meaning_vi": "giống, cùng",
+        "stroke_count": 6,
+        "on_readings": [
+          "ドウ"
+        ],
+        "kun_readings": [
+          "おなじ"
+        ],
+        "words": [
+          {
+            "word": "同じ",
+            "reading": "おなじ",
+            "meaning_vi": "giống nhau"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 49,
+    "title": "Tôn kính ngữ khi nói về người khác",
+    "grammar": [
+      {
+        "pattern": "お～になります",
+        "meaning_vi": "Dùng tôn kính ngữ để nói về hành động của người mình tôn trọng.",
+        "connection": "お + động từ bỏ ます + になります. Một số động từ dùng dạng riêng.",
+        "examples": [
+          {
+            "jp_text": "部長はもうお帰りになりました。",
+            "reading": "ぶちょうは もう おかえりに なりました。",
+            "meaning_vi": "Trưởng phòng đã về rồi."
+          }
+        ]
+      },
+      {
+        "pattern": "いらっしゃいます",
+        "meaning_vi": "Dạng tôn kính của 行く, 来る và いる, tùy ngữ cảnh.",
+        "connection": "Chủ ngữ là người được tôn kính.",
+        "examples": [
+          {
+            "jp_text": "先生は今、事務室にいらっしゃいます。",
+            "reading": "せんせいは いま、じむしつに いらっしゃいます。",
+            "meaning_vi": "Thầy cô hiện đang ở văn phòng."
+          }
+        ]
+      },
+      {
+        "pattern": "お～ください",
+        "meaning_vi": "Mời hoặc hướng dẫn khách làm việc gì bằng cách nói lịch sự.",
+        "connection": "お + động từ bỏ ます + ください, hoặc ご + danh từ gốc Hán phù hợp + ください.",
+        "examples": [
+          {
+            "jp_text": "こちらの椅子にお座りください。",
+            "reading": "こちらの いすに おすわりください。",
+            "meaning_vi": "Xin mời anh chị ngồi ghế bên này."
+          }
+        ]
+      },
+      {
+        "pattern": "～（ら）れます（尊敬）",
+        "meaning_vi": "Dùng dạng giống thể bị động để tôn kính hành động của người khác.",
+        "connection": "Động từ nhóm 1 dùng ～れる, nhóm 2 dùng ～られる. する → される.",
+        "examples": [
+          {
+            "jp_text": "先生は校長先生に会われました。",
+            "reading": "せんせいは こうちょうせんせいに あわれました。",
+            "meaning_vi": "Thầy/cô đã gặp hiệu trưởng."
+          }
+        ]
+      },
+      {
+        "pattern": "～ができます（完成）",
+        "meaning_vi": "Nói một sản phẩm, công trình hoặc việc chuẩn bị đã hoàn thành.",
+        "connection": "Danh từ chỉ đối tượng hoặc việc chuẩn bị + ができる.",
+        "examples": [
+          {
+            "jp_text": "新しい会議室ができました。来週から使えます。",
+            "reading": "あたらしい かいぎしつが できました。らいしゅうから つかえます。",
+            "meaning_vi": "Phòng họp mới đã xong. Có thể sử dụng từ tuần sau."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "部長",
+        "reading": "ぶちょう",
+        "meaning_vi": "trưởng phòng"
+      },
+      {
+        "word": "事務室",
+        "reading": "じむしつ",
+        "meaning_vi": "phòng hành chính"
+      },
+      {
+        "word": "お客様",
+        "reading": "おきゃくさま",
+        "meaning_vi": "quý khách"
+      },
+      {
+        "word": "座る",
+        "reading": "すわる",
+        "meaning_vi": "ngồi",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "利用",
+        "reading": "りよう",
+        "meaning_vi": "sử dụng"
+      },
+      {
+        "word": "いらっしゃる",
+        "reading": "いらっしゃる",
+        "meaning_vi": "đi, đến hoặc có mặt trong tôn kính ngữ"
+      },
+      {
+        "word": "おっしゃる",
+        "reading": "おっしゃる",
+        "meaning_vi": "nói trong tôn kính ngữ"
+      },
+      {
+        "word": "召し上がる",
+        "reading": "めしあがる",
+        "meaning_vi": "ăn hoặc uống trong tôn kính ngữ"
+      },
+      {
+        "word": "ご覧になる",
+        "reading": "ごらんになる",
+        "meaning_vi": "xem trong tôn kính ngữ"
+      },
+      {
+        "word": "くださる",
+        "reading": "くださる",
+        "meaning_vi": "cho mình trong tôn kính ngữ"
+      },
+      {
+        "word": "なさる",
+        "reading": "なさる",
+        "meaning_vi": "làm trong tôn kính ngữ"
+      },
+      {
+        "word": "おいでになる",
+        "reading": "おいでになる",
+        "meaning_vi": "đi, đến hoặc có mặt trong tôn kính ngữ"
+      },
+      {
+        "word": "上司",
+        "reading": "じょうし",
+        "meaning_vi": "cấp trên"
+      },
+      {
+        "word": "先輩",
+        "reading": "せんぱい",
+        "meaning_vi": "người vào trước hoặc đi trước"
+      },
+      {
+        "word": "同僚",
+        "reading": "どうりょう",
+        "meaning_vi": "đồng nghiệp"
+      },
+      {
+        "word": "来客",
+        "reading": "らいきゃく",
+        "meaning_vi": "khách đến thăm"
+      },
+      {
+        "word": "応接室",
+        "reading": "おうせつしつ",
+        "meaning_vi": "phòng tiếp khách"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "客",
+        "han_viet": "Khách",
+        "meaning_vi": "khách",
+        "stroke_count": 9,
+        "on_readings": [
+          "キャク",
+          "カク"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "お客様",
+            "reading": "おきゃくさま",
+            "meaning_vi": "quý khách"
+          }
+        ]
+      },
+      {
+        "character": "務",
+        "han_viet": "Vụ",
+        "meaning_vi": "việc, nhiệm vụ",
+        "stroke_count": 11,
+        "on_readings": [
+          "ム"
+        ],
+        "kun_readings": [
+          "つとめる"
+        ],
+        "words": [
+          {
+            "word": "事務室",
+            "reading": "じむしつ",
+            "meaning_vi": "phòng hành chính"
+          }
+        ]
+      },
+      {
+        "character": "部",
+        "han_viet": "Bộ",
+        "meaning_vi": "bộ phận",
+        "stroke_count": 11,
+        "on_readings": [
+          "ブ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "部長",
+            "reading": "ぶちょう",
+            "meaning_vi": "trưởng bộ phận"
+          }
+        ]
+      },
+      {
+        "character": "社",
+        "han_viet": "Xã",
+        "meaning_vi": "công ty, đền",
+        "stroke_count": 7,
+        "on_readings": [
+          "シャ"
+        ],
+        "kun_readings": [
+          "やしろ"
+        ],
+        "words": [
+          {
+            "word": "会社",
+            "reading": "かいしゃ",
+            "meaning_vi": "công ty"
+          }
+        ]
+      },
+      {
+        "character": "長",
+        "han_viet": "Trường",
+        "meaning_vi": "dài, người đứng đầu",
+        "stroke_count": 8,
+        "on_readings": [
+          "チョウ"
+        ],
+        "kun_readings": [
+          "ながい",
+          "おさ"
+        ],
+        "words": [
+          {
+            "word": "社長",
+            "reading": "しゃちょう",
+            "meaning_vi": "giám đốc công ty"
+          }
+        ]
+      },
+      {
+        "character": "主",
+        "han_viet": "Chủ",
+        "meaning_vi": "chủ, chính",
+        "stroke_count": 5,
+        "on_readings": [
+          "シュ",
+          "ス",
+          "シュウ"
+        ],
+        "kun_readings": [
+          "ぬし",
+          "おも",
+          "あるじ"
+        ],
+        "words": [
+          {
+            "word": "主人",
+            "reading": "しゅじん",
+            "meaning_vi": "chủ nhà"
+          }
+        ]
+      },
+      {
+        "character": "店",
+        "han_viet": "Điếm",
+        "meaning_vi": "cửa hàng",
+        "stroke_count": 8,
+        "on_readings": [
+          "テン"
+        ],
+        "kun_readings": [
+          "みせ",
+          "たな"
+        ],
+        "words": [
+          {
+            "word": "店",
+            "reading": "みせ",
+            "meaning_vi": "cửa hàng"
+          }
+        ]
+      },
+      {
+        "character": "仕",
+        "han_viet": "Sĩ",
+        "meaning_vi": "phục vụ, làm việc",
+        "stroke_count": 5,
+        "on_readings": [
+          "シ",
+          "ジ"
+        ],
+        "kun_readings": [
+          "つかえる"
+        ],
+        "words": [
+          {
+            "word": "仕事",
+            "reading": "しごと",
+            "meaning_vi": "công việc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 50,
+    "title": "Khiêm nhường ngữ và giới thiệu trang trọng",
+    "grammar": [
+      {
+        "pattern": "お／ご～します",
+        "meaning_vi": "Hạ cách nói về hành động của mình hướng tới người được tôn kính.",
+        "connection": "お + động từ bỏ ます + します, hoặc ご + danh từ gốc Hán phù hợp + します.",
+        "examples": [
+          {
+            "jp_text": "受付までご案内します。",
+            "reading": "うけつけまで ごあんないします。",
+            "meaning_vi": "Tôi xin dẫn anh chị tới quầy lễ tân."
+          }
+        ]
+      },
+      {
+        "pattern": "参ります／申します",
+        "meaning_vi": "Dạng khiêm nhường hoặc trang trọng của đi, đến và nói, thường dùng khi tự giới thiệu.",
+        "connection": "Dùng 参る thay 行く hoặc 来る, dùng 申す thay 言う.",
+        "examples": [
+          {
+            "jp_text": "大阪から参りました。森と申します。",
+            "reading": "おおさかから まいりました。もりと もうします。",
+            "meaning_vi": "Tôi đến từ Osaka. Tôi tên là Mori."
+          }
+        ]
+      },
+      {
+        "pattern": "～いたします",
+        "meaning_vi": "Dạng khiêm nhường hoặc trang trọng của する.",
+        "connection": "Danh từ chỉ hành động + いたします.",
+        "examples": [
+          {
+            "jp_text": "資料は午後にお送りいたします。",
+            "reading": "しりょうは ごごに おおくりいたします。",
+            "meaning_vi": "Tôi xin gửi tài liệu vào buổi chiều."
+          }
+        ]
+      },
+      {
+        "pattern": "～で／～に（場所）",
+        "meaning_vi": "Phân biệt nơi hành động diễn ra và đích đến.",
+        "connection": "Nơi diễn ra hành động + で. Đích đến + に.",
+        "examples": [
+          {
+            "jp_text": "来週、東京に参ります。",
+            "reading": "らいしゅう、とうきょうに まいります。",
+            "meaning_vi": "Tuần sau tôi sẽ đến Tokyo."
+          }
+        ]
+      },
+      {
+        "pattern": "～と申します",
+        "meaning_vi": "Tự giới thiệu tên bằng khiêm nhường ngữ.",
+        "connection": "Tên + と申します.",
+        "examples": [
+          {
+            "jp_text": "初めまして。田中と申します。",
+            "reading": "はじめまして。たなかと もうします。",
+            "meaning_vi": "Rất hân hạnh được gặp bạn. Tôi tên là Tanaka."
+          }
+        ]
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "案内",
+        "reading": "あんない",
+        "meaning_vi": "hướng dẫn, dẫn đường"
+      },
+      {
+        "word": "参る",
+        "reading": "まいる",
+        "meaning_vi": "đi, đến theo cách khiêm nhường",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "申す",
+        "reading": "もうす",
+        "meaning_vi": "nói theo cách khiêm nhường",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "資料",
+        "reading": "しりょう",
+        "meaning_vi": "tài liệu"
+      },
+      {
+        "word": "送る",
+        "reading": "おくる",
+        "meaning_vi": "gửi",
+        "part_of_speech": "Động từ"
+      },
+      {
+        "word": "伺う",
+        "reading": "うかがう",
+        "meaning_vi": "đến thăm hoặc hỏi trong khiêm nhường ngữ"
+      },
+      {
+        "word": "いたす",
+        "reading": "いたす",
+        "meaning_vi": "làm trong khiêm nhường ngữ"
+      },
+      {
+        "word": "いただく",
+        "reading": "いただく",
+        "meaning_vi": "nhận, ăn hoặc uống trong khiêm nhường ngữ"
+      },
+      {
+        "word": "拝見する",
+        "reading": "はいけんする",
+        "meaning_vi": "xem trong khiêm nhường ngữ"
+      },
+      {
+        "word": "存じる",
+        "reading": "ぞんじる",
+        "meaning_vi": "biết hoặc nghĩ trong khiêm nhường ngữ"
+      },
+      {
+        "word": "申し上げる",
+        "reading": "もうしあげる",
+        "meaning_vi": "nói trong khiêm nhường ngữ"
+      },
+      {
+        "word": "お目にかかる",
+        "reading": "おめにかかる",
+        "meaning_vi": "gặp trong khiêm nhường ngữ"
+      },
+      {
+        "word": "承知する",
+        "reading": "しょうちする",
+        "meaning_vi": "hiểu và tiếp nhận lời yêu cầu"
+      },
+      {
+        "word": "かしこまりました",
+        "reading": "かしこまりました",
+        "meaning_vi": "vâng, tôi đã hiểu và sẽ thực hiện"
+      },
+      {
+        "word": "失礼いたします",
+        "reading": "しつれいいたします",
+        "meaning_vi": "xin phép, câu lịch sự khi vào hoặc rời đi"
+      },
+      {
+        "word": "名刺",
+        "reading": "めいし",
+        "meaning_vi": "danh thiếp"
+      },
+      {
+        "word": "挨拶",
+        "reading": "あいさつ",
+        "meaning_vi": "lời chào, sự chào hỏi"
+      }
+    ],
+    "kanji": [
+      {
+        "character": "申",
+        "han_viet": "Thân",
+        "meaning_vi": "trình bày, nói",
+        "stroke_count": 5,
+        "on_readings": [
+          "シン"
+        ],
+        "kun_readings": [
+          "もうす"
+        ],
+        "words": [
+          {
+            "word": "申す",
+            "reading": "もうす",
+            "meaning_vi": "nói theo cách khiêm nhường"
+          }
+        ]
+      },
+      {
+        "character": "送",
+        "han_viet": "Tống",
+        "meaning_vi": "gửi, tiễn",
+        "stroke_count": 9,
+        "on_readings": [
+          "ソウ"
+        ],
+        "kun_readings": [
+          "おくる"
+        ],
+        "words": [
+          {
+            "word": "送る",
+            "reading": "おくる",
+            "meaning_vi": "gửi"
+          }
+        ]
+      },
+      {
+        "character": "名",
+        "han_viet": "Danh",
+        "meaning_vi": "tên",
+        "stroke_count": 6,
+        "on_readings": [
+          "メイ",
+          "ミョウ"
+        ],
+        "kun_readings": [
+          "な"
+        ],
+        "words": [
+          {
+            "word": "名乗る",
+            "reading": "なのる",
+            "meaning_vi": "xưng tên"
+          }
+        ]
+      },
+      {
+        "character": "私",
+        "han_viet": "Tư",
+        "meaning_vi": "tôi, riêng",
+        "stroke_count": 7,
+        "on_readings": [
+          "シ"
+        ],
+        "kun_readings": [
+          "わたくし",
+          "わたし"
+        ],
+        "words": [
+          {
+            "word": "私",
+            "reading": "わたし",
+            "meaning_vi": "tôi"
+          }
+        ]
+      },
+      {
+        "character": "語",
+        "han_viet": "Ngữ",
+        "meaning_vi": "ngôn ngữ",
+        "stroke_count": 14,
+        "on_readings": [
+          "ゴ"
+        ],
+        "kun_readings": [
+          "かたる",
+          "かたらう"
+        ],
+        "words": [
+          {
+            "word": "日本語",
+            "reading": "にほんご",
+            "meaning_vi": "tiếng Nhật"
+          }
+        ]
+      },
+      {
+        "character": "文",
+        "han_viet": "Văn",
+        "meaning_vi": "câu, chữ viết",
+        "stroke_count": 4,
+        "on_readings": [
+          "ブン",
+          "モン"
+        ],
+        "kun_readings": [
+          "ふみ",
+          "あや"
+        ],
+        "words": [
+          {
+            "word": "作文",
+            "reading": "さくぶん",
+            "meaning_vi": "bài tập làm văn"
+          }
+        ]
+      },
+      {
+        "character": "字",
+        "han_viet": "Tự",
+        "meaning_vi": "chữ",
+        "stroke_count": 6,
+        "on_readings": [
+          "ジ"
+        ],
+        "kun_readings": [
+          "あざ",
+          "あざな"
+        ],
+        "words": [
+          {
+            "word": "文字",
+            "reading": "もじ",
+            "meaning_vi": "ký tự"
+          }
+        ]
+      },
+      {
+        "character": "言",
+        "han_viet": "Ngôn",
+        "meaning_vi": "nói, lời nói",
+        "stroke_count": 7,
+        "on_readings": [
+          "ゲン",
+          "ゴン"
+        ],
+        "kun_readings": [
+          "いう",
+          "こと"
+        ],
+        "words": [
+          {
+            "word": "言葉",
+            "reading": "ことば",
+            "meaning_vi": "lời nói, từ ngữ"
+          }
+        ]
+      }
+    ]
+  }
+]

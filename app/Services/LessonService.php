@@ -5,6 +5,7 @@ namespace App\Services;
 use App\Models\Lesson;
 use App\Repositories\Contracts\LessonRepositoryInterface;
 use App\Services\Contracts\LessonServiceInterface;
+use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Support\Facades\DB;
 
 class LessonService implements LessonServiceInterface
@@ -14,6 +15,21 @@ class LessonService implements LessonServiceInterface
     public function lesson(int $id, ?int $userId): Lesson
     {
         return $this->lessons->find($id, $userId);
+    }
+
+    public function minnaLesson(int $number, string $tab, ?int $userId, string $level = 'N5'): Lesson
+    {
+        return $this->lessons->findMinna($number, $tab, $userId, $level);
+    }
+
+    public function minnaLessonList(string $tab = 'grammar', string $level = 'N5'): Collection
+    {
+        return $this->lessons->minnaLessonList($tab, $level);
+    }
+
+    public function minnaCompanionLessons(Lesson $lesson): Collection
+    {
+        return $this->lessons->minnaCompanionLessons($lesson);
     }
 
     public function toggleCompletion(int $userId, int $lessonId): bool

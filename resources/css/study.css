@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+    --color-background: #f8f7f4;
+    --color-foreground: #242520;
+    --color-card: #fffefa;
+    --color-card-foreground: #242520;
+    --color-primary: #335746;
+    --color-primary-foreground: #fffefa;
+    --color-secondary: #edf0e9;
+    --color-secondary-foreground: #2e5040;
+    --color-muted: #eeeee8;
+    --color-muted-foreground: #595b53;
+    --color-accent: #e8eee5;
+    --color-accent-foreground: #274535;
+    --color-border: #dcded5;
+    --color-input: #dcded5;
+    --color-ring: #648674;
+    --color-destructive: #aa3e35;
+    --font-sans: "Noto Sans JP", system-ui, sans-serif;
+}
+
+body {
+    background: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+}
+
+ruby rt {
+    font-size: 0.56em;
+    color: var(--color-muted-foreground);
+}

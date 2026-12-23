@@ -1,6 +1,6 @@
 # JP
 
-Web ôn tập và thi thử JLPT từ N5 đến N1. Dự án dùng Laravel, Blade, Bootstrap, Alpine.js và MySQL. [Kế hoạch dự án](JLPT_PLAN.md).
+Web ôn tập và thi thử JLPT từ N5 đến N1 chạy trên Laravel và MySQL. Khu ôn tập dùng React, Inertia và shadcn/ui. Các màn hình thi thử và tài khoản dùng Blade, Bootstrap và Alpine.js. [Kế hoạch dự án](JLPT_PLAN.md).
 
 ## Chạy lần đầu bằng Docker
 
@@ -13,6 +13,9 @@ docker compose exec app php artisan migrate --force
 docker compose exec app php artisan db:seed --force
 docker compose exec app php artisan db:seed --class=StudyCurriculumSeeder --force
 docker compose exec app php artisan db:seed --class=SampleN5ListeningExamSeeder --force
+docker compose exec app php artisan db:seed --class=SampleN4ExamSeeder --force
+docker compose exec app php artisan db:seed --class=SampleN5MinnaExamSeeder --force
+docker compose exec app php artisan db:seed --class=SampleN3ExamSeeder --force
 ```
 
 - [Ôn tập](http://localhost:8080/levels) có bài theo từng cấp. Khách có thể đọc bài. Đăng nhập để đánh dấu đã học và lưu tiến độ.
@@ -26,7 +29,13 @@ Khóa Laravel, dữ liệu MySQL và audio lưu trong các volume `app-state`, `
 
 Lệnh `jlpt:import` nhận bài học và đề thi từ CSV/JSON. Lệnh `jlpt:audio` lưu MP3, M4A hoặc WAV để dùng trong phần nghe. [Hướng dẫn và tệp nhập mẫu](examples/import/README.md).
 
-Bộ ôn N5 theo chủ đề có 15 bài. Mục Từ vựng N5 có thêm 1.021 mục chia thành 25 bài theo bố cục Minna no Nihongo I. Các cấp N4–N1 có ba bài mỗi cấp. Xem tài liệu đã đối chiếu và nguồn thay thế của N4 trong [bảng nguồn](database/data/study/SOURCES.md). Thời lượng và điểm thi trong `config/jlpt.php` vẫn dùng số liệu tạm theo Phụ lục A. Hai đoạn nghe mẫu tự soạn được thu bằng giọng Kyoko của macOS.
+Ở trang [Thi thử JLPT](http://localhost:8080/exams), đề **Thi thử N4 · Ôn tập Minna II** nằm trong nhóm N4. Đề gồm 34 câu tự soạn, chia ba phần **Chữ–Từ vựng**, **Ngữ pháp–Đọc hiểu** và **Nghe hiểu**, lần lượt 25, 55 và 35 phút. Cấu trúc tham khảo mục lục phần N4 của *Gokaku Dekiru N4/N5*, thời lượng theo [JLPT](https://www.jlpt.jp/e/topics/202009091599642827.html). Đề **Thi thử N5 · Ôn tập Minna I** có 30 câu tự soạn theo cấu trúc phần N5 trong cùng sách và ba phần 20, 40, 30 phút. Mỗi đề có tám đoạn nghe do JP soạn và dùng giọng tổng hợp tiếng Nhật. Điểm quy đổi của ứng dụng dùng để tham khảo khi ôn tập.
+
+Đề **Thi thử N3 · Ôn tập 12 chủ đề** có 38 câu tự soạn theo 12 bài N3 trên JP, gồm 12 câu chữ và từ vựng, 16 câu ngữ pháp và đọc hiểu, 10 câu nghe. Ba phần lần lượt có 30, 70 và 40 phút. Đề tham khảo dạng câu trong [thư mục Drive N3](https://drive.google.com/drive/folders/1lwUZCcGfAl2HwhrQVz-R4s-dXMEKpuZD) và [cấu trúc JLPT](https://www.jlpt.jp/e/guideline/pdf/n3_e.pdf). Mười đoạn nghe dùng giọng tổng hợp tiếng Nhật.
+
+
+
+Bộ ôn N5 theo chủ đề có 15 bài. Mục Từ vựng N5 có thêm 1.021 mục chia thành 25 bài theo bố cục Minna no Nihongo I. [Minna II N4](http://localhost:8080/minna/n4) gồm bài 26–50 với ba tab ngữ pháp, từ vựng và Kanji. [Khu ôn N3](http://localhost:8080/study/n3) có 12 bài kết hợp ngữ pháp, từ vựng và Kanji, mỗi phần có bài luyện. Mỗi cấp từ N4 đến N1 còn có ba bài ôn tổng hợp. Xem tài liệu tham khảo trong [bảng nguồn](database/data/study/SOURCES.md). Thời lượng và điểm thi trong `config/jlpt.php` vẫn dùng số liệu tạm theo Phụ lục A. Hai đoạn nghe mẫu tự soạn được thu bằng giọng Kyoko của macOS.
 
 ## Kiểm tra dịch vụ và bảo mật
 

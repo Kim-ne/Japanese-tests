@@ -1,0 +1,530 @@
+{
+  "level": "N4",
+  "title": "Thi thử N4 · Ôn tập Minna II",
+  "description": "Đề mẫu rút gọn gồm 34 câu tự soạn theo Minna II. Có ba phần tính giờ riêng: Chữ–Từ vựng (12 câu), Ngữ pháp–Đọc hiểu (14 câu), Nghe hiểu (8 câu). Điểm quy đổi dùng để luyện tập.",
+  "parts": [
+    {
+      "section": "vocabulary",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 1,
+      "type": "vocabulary",
+      "instruction": "Chọn cách đọc của từ trong dấu 「 」.",
+      "questions": [
+        {
+          "content": "午後の便は「欠航」になりました。",
+          "options": [
+            "けっこう",
+            "けこう",
+            "けっごう",
+            "けつこう"
+          ],
+          "correct_option": 1,
+          "explanation": "欠航 (けっこう) nghĩa là hủy chuyến bay hoặc chuyến tàu."
+        },
+        {
+          "content": "もうすぐ駅に「到着」します。",
+          "options": [
+            "とちゃく",
+            "とうじゃく",
+            "どうちゃく",
+            "とうちゃく"
+          ],
+          "correct_option": 4,
+          "explanation": "到着 (とうちゃく) là đến nơi."
+        },
+        {
+          "content": "あとで書類を「受け取って」ください。",
+          "options": [
+            "うけどって",
+            "うきとって",
+            "うけとって",
+            "うけといて"
+          ],
+          "correct_option": 3,
+          "explanation": "受け取る đọc là うけとる và chia thể て thành うけとって."
+        }
+      ]
+    },
+    {
+      "section": "vocabulary",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 2,
+      "type": "vocabulary",
+      "instruction": "Chọn chữ Kanji đúng với cách đọc.",
+      "questions": [
+        {
+          "content": "雨で試合が「ちゅうし」になりました。",
+          "options": [
+            "中紙",
+            "注止",
+            "中始",
+            "中止"
+          ],
+          "correct_option": 4,
+          "explanation": "中止 (ちゅうし) là hủy hoặc dừng một hoạt động."
+        },
+        {
+          "content": "使った道具はたなに「もどして」ください。",
+          "options": [
+            "落として",
+            "出して",
+            "戻して",
+            "移して"
+          ],
+          "correct_option": 3,
+          "explanation": "戻す (もどす) nghĩa là đưa vật về chỗ cũ."
+        },
+        {
+          "content": "来月の「よさん」を決めます。",
+          "options": [
+            "予定",
+            "予算",
+            "計算",
+            "予想"
+          ],
+          "correct_option": 2,
+          "explanation": "予算 (よさん) nghĩa là ngân sách."
+        }
+      ]
+    },
+    {
+      "section": "vocabulary",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 3,
+      "type": "vocabulary",
+      "instruction": "Chọn từ phù hợp với ngữ cảnh.",
+      "questions": [
+        {
+          "content": "強い雨のため道が（　）していて、バスがなかなか進みません。",
+          "options": [
+            "欠席",
+            "到着",
+            "渋滞",
+            "完成"
+          ],
+          "correct_option": 3,
+          "explanation": "渋滞 nghĩa là ùn tắc, phù hợp với việc xe buýt không tiến được."
+        },
+        {
+          "content": "出席できるかどうか、明日までに（　）をください。",
+          "options": [
+            "分量",
+            "返事",
+            "景色",
+            "費用"
+          ],
+          "correct_option": 2,
+          "explanation": "返事 là lời hồi đáp."
+        },
+        {
+          "content": "この機械が動きません。（　）しているようです。",
+          "options": [
+            "故障",
+            "確認",
+            "練習",
+            "予約"
+          ],
+          "correct_option": 1,
+          "explanation": "故障する nghĩa là bị hỏng máy."
+        }
+      ]
+    },
+    {
+      "section": "vocabulary",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 4,
+      "type": "vocabulary",
+      "instruction": "Chọn câu hoặc từ gần nghĩa nhất.",
+      "questions": [
+        {
+          "content": "「念のため、番号をメモしました。」",
+          "options": [
+            "番号を忘れたので聞き直しました。",
+            "困らないように番号を書いておきました。",
+            "番号をもう使わないことにしました。",
+            "番号を書き間違えました。"
+          ],
+          "correct_option": 2,
+          "explanation": "念のため nghĩa là làm trước để đề phòng."
+        },
+        {
+          "content": "「少しずつ気温が上がりました。」",
+          "options": [
+            "徐々に気温が上がりました。",
+            "急に気温が下がりました。",
+            "たいてい気温が上がります。",
+            "早速気温を調べました。"
+          ],
+          "correct_option": 1,
+          "explanation": "徐々に tương đương với 少しずつ trong câu này."
+        }
+      ]
+    },
+    {
+      "section": "vocabulary",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 5,
+      "type": "vocabulary",
+      "instruction": "Chọn câu dùng đúng từ được nêu.",
+      "questions": [
+        {
+          "content": "「延期する」",
+          "options": [
+            "教室の電気を延期します。",
+            "荷物を駅まで延期します。",
+            "先生に道を延期します。",
+            "雨なので、運動会を来週に延期します。"
+          ],
+          "correct_option": 4,
+          "explanation": "延期する là dời một sự kiện sang thời điểm muộn hơn."
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 1,
+      "type": "grammar",
+      "instruction": "Chọn cấu trúc phù hợp với câu.",
+      "questions": [
+        {
+          "content": "申込書は閉館前に必要です。午後五時（　）出してください。",
+          "options": [
+            "までに",
+            "まで",
+            "ながら",
+            "のに"
+          ],
+          "correct_option": 1,
+          "explanation": "までに đánh dấu hạn chót phải nộp."
+        },
+        {
+          "content": "締め切りを忘れない（　）、机に予定表を貼りました。",
+          "options": [
+            "ながら",
+            "ばかり",
+            "とおりを",
+            "ように"
+          ],
+          "correct_option": 4,
+          "explanation": "ように diễn tả mục đích, ở đây là để không quên hạn chót."
+        },
+        {
+          "content": "書き方が分かりません。例を一つ見せて（　）。",
+          "options": [
+            "しまいました",
+            "あったところです",
+            "いただけませんか",
+            "させられました"
+          ],
+          "correct_option": 3,
+          "explanation": "～ていただけませんか là cách lịch sự để nhờ người khác."
+        },
+        {
+          "content": "私が電話番号を書き間違えたので、友達からの連絡が来ません（　）。",
+          "options": [
+            "でしょうかでした",
+            "でした",
+            "ませんでした",
+            "なかったです"
+          ],
+          "correct_option": 2,
+          "explanation": "来ませんでした là dạng phủ định quá khứ lịch sự của 来る."
+        },
+        {
+          "content": "空が急に暗くなりました。今にも雨が降り（　）です。",
+          "options": [
+            "そう",
+            "たい",
+            "ながら",
+            "ばかり"
+          ],
+          "correct_option": 1,
+          "explanation": "Thân động từ 降り + そう diễn tả dấu hiệu mưa sắp đến."
+        },
+        {
+          "content": "山本さんは道をよく知っている（　）、今日は道に迷いました。",
+          "options": [
+            "ために",
+            "までに",
+            "ように",
+            "のに"
+          ],
+          "correct_option": 4,
+          "explanation": "のに nối với kết quả trái kỳ vọng."
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 2,
+      "type": "grammar",
+      "instruction": "Sắp xếp bốn mảnh rồi chọn mảnh đứng ở vị trí ★.",
+      "questions": [
+        {
+          "content": "この申込書は、［　］［　］［★］［　］ですか。",
+          "options": [
+            "いつ",
+            "までに",
+            "提出すれば",
+            "いい"
+          ],
+          "correct_option": 3,
+          "explanation": "Thứ tự đầy đủ là いつ／までに／提出すれば／いい. ★ là mảnh thứ ba, 提出すれば."
+        },
+        {
+          "content": "駅に着いたら、［　］［★］［　］［　］ください。",
+          "options": [
+            "無事に",
+            "着いたと",
+            "家族に",
+            "伝えて"
+          ],
+          "correct_option": 2,
+          "explanation": "Thứ tự đầy đủ là 無事に／着いたと／家族に／伝えて."
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 3,
+      "type": "grammar",
+      "instruction": "Đọc cả đoạn rồi chọn từ điền vào chỗ trống.",
+      "questions": [
+        {
+          "content": "Chọn từ phù hợp với ［１］.",
+          "options": [
+            "そのため",
+            "それでも",
+            "たとえば",
+            "ところで"
+          ],
+          "correct_option": 1,
+          "explanation": "そのため cho biết lý do nhóm đã đổi địa điểm ăn trưa.",
+          "passage": "日曜日、友達と川の近くで昼ご飯を食べる予定でした。朝、天気予報を見ると、一日中雨が降るそうです。［１］、駅の近くの店で食べることにしました。"
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 4,
+      "type": "reading",
+      "instruction": "Đọc lời nhắn và trả lời.",
+      "questions": [
+        {
+          "content": "りなさんは、会議が始まる前に何をしますか。",
+          "options": [
+            "会議室で資料を印刷する。",
+            "受付の棚から資料を持っていく。",
+            "受付で資料の枚数を決める。",
+            "田中さんに電話する。"
+          ],
+          "correct_option": 2,
+          "explanation": "Tài liệu đã in sẵn ở kệ quầy tiếp nhận. Rina cần mang vào phòng họp trước 14 giờ.",
+          "passage": "りなさんへ\n午後二時に会議が始まります。資料を十部印刷して、受付の棚に置いてあります。会議の前に、それを会議室へ持っていってください。私は会議室を準備しておきます。\n田中"
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 5,
+      "type": "reading",
+      "instruction": "Đọc đoạn văn rồi chọn câu trả lời.",
+      "questions": [
+        {
+          "content": "図書館を使い始めた理由は何ですか。",
+          "options": [
+            "家の近くの図書館が休みだったから。",
+            "駅前に引っ越したから。",
+            "工事の音で家では勉強しにくかったから。",
+            "友達に本を返す必要があったから。"
+          ],
+          "correct_option": 3,
+          "explanation": "Tiếng công trường khiến tác giả khó học ở nhà.",
+          "passage": "先月まで、家の近くで工事をしていました。昼は大きな音がして勉強しにくかったので、駅前の図書館で勉強することにしました。初めは静かに勉強できればいいと思っていましたが、図書館には旅行の本や外国語の新聞もあります。工事が終わった今も、土曜日はそこで勉強して、帰る前に旅行の本を少し読みます。"
+        },
+        {
+          "content": "今、筆者はどうしていますか。",
+          "options": [
+            "工事が終わったので家だけで勉強している。",
+            "土曜日は駅前の図書館へ行っている。",
+            "毎朝、駅前の図書館で新聞を読んでいる。",
+            "土曜日に家で旅行の準備をしている。"
+          ],
+          "correct_option": 2,
+          "explanation": "Dù công trường đã xong, tác giả vẫn đến thư viện vào thứ Bảy.",
+          "passage": "先月まで、家の近くで工事をしていました。昼は大きな音がして勉強しにくかったので、駅前の図書館で勉強することにしました。初めは静かに勉強できればいいと思っていましたが、図書館には旅行の本や外国語の新聞もあります。工事が終わった今も、土曜日はそこで勉強して、帰る前に旅行の本を少し読みます。"
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 6,
+      "type": "reading",
+      "instruction": "Đọc thông báo, kết hợp các điều kiện rồi chọn đáp án.",
+      "questions": [
+        {
+          "content": "佐藤さんは初めて参加します。土曜日の午後だけ来られて、自分の道具も持っていません。どの回に参加できますか。",
+          "options": [
+            "B",
+            "A",
+            "C",
+            "D"
+          ],
+          "correct_option": 1,
+          "explanation": "Chỉ lớp B vào chiều thứ Bảy, nhận người mới và có cho mượn dụng cụ.",
+          "passage": "市民センターの料理教室\nA　土曜日 10:00　初めての人も可・道具を貸します\nB　土曜日 14:00　初めての人も可・道具を貸します\nC　土曜日 16:00　経験者のみ・道具を持参\nD　日曜日 14:00　初めての人も可・道具を貸します\n土曜日の教室は木曜日の午後五時まで、日曜日の教室は金曜日の午後五時までに申し込んでください。"
+        },
+        {
+          "content": "B に参加する人は、いつまでに申し込みますか。",
+          "options": [
+            "金曜日の午後五時",
+            "土曜日の午後二時",
+            "日曜日の午前十時",
+            "木曜日の午後五時"
+          ],
+          "correct_option": 4,
+          "explanation": "Hạn của tất cả các lớp thứ Bảy là 17 giờ thứ Năm.",
+          "passage": "市民センターの料理教室\nA　土曜日 10:00　初めての人も可・道具を貸します\nB　土曜日 14:00　初めての人も可・道具を貸します\nC　土曜日 16:00　経験者のみ・道具を持参\nD　日曜日 14:00　初めての人も可・道具を貸します\n土曜日の教室は木曜日の午後五時まで、日曜日の教室は金曜日の午後五時までに申し込んでください。"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 1,
+      "type": "listening",
+      "instruction": "Nghe hội thoại và chọn việc cần làm.",
+      "questions": [
+        {
+          "content": "男の人は最初に何をしますか。",
+          "options": [
+            "会議室を開ける。",
+            "資料を印刷する。",
+            "受付に行く。",
+            "椅子を並べる。"
+          ],
+          "correct_option": 3,
+          "explanation": "Kịch bản: まず受付で鍵を受け取ってください。 Việc đầu tiên là đến quầy tiếp nhận lấy chìa khóa.",
+          "audio_path": "01.m4a"
+        },
+        {
+          "content": "女の人は何を持っていきますか。",
+          "options": [
+            "申込書と写真",
+            "申込書だけ",
+            "写真だけ",
+            "写真と身分証明書"
+          ],
+          "correct_option": 2,
+          "explanation": "Kịch bản: 申込書だけ持ってきてください。 Cô ấy chỉ cần mang đơn.",
+          "audio_path": "02.m4a"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 2,
+      "type": "listening",
+      "instruction": "Nghe và chọn thông tin chính xác.",
+      "questions": [
+        {
+          "content": "二人はいつ会いますか。",
+          "options": [
+            "土曜日の午後二時",
+            "金曜日の午後二時",
+            "土曜日の午前十時",
+            "日曜日の午後二時"
+          ],
+          "correct_option": 1,
+          "explanation": "Kịch bản: 土曜日の午後二時なら大丈夫です。 二人 chốt 14 giờ thứ Bảy.",
+          "audio_path": "03.m4a"
+        },
+        {
+          "content": "何時までに荷物を受け取りますか。",
+          "options": [
+            "午後四時",
+            "午後五時",
+            "午後七時",
+            "午後六時"
+          ],
+          "correct_option": 4,
+          "explanation": "Kịch bản: 今日の午後六時までに受付でお受け取りください。 Hạn nhận đồ là 18 giờ.",
+          "audio_path": "04.m4a"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 3,
+      "type": "listening",
+      "instruction": "Nghe tình huống rồi chọn cách nói phù hợp.",
+      "questions": [
+        {
+          "content": "この場面で何と言いますか。",
+          "options": [
+            "もう一度説明してあげましょうか。",
+            "もう一度説明したばかりです。",
+            "もう一度説明していただけませんか。",
+            "もう一度説明するところでした。"
+          ],
+          "correct_option": 3,
+          "explanation": "Kịch bản nêu tình huống cần nhờ nhân viên giải thích lần nữa. ～ていただけませんか là lời nhờ lịch sự.",
+          "audio_path": "05.m4a"
+        },
+        {
+          "content": "この場面で何と言いますか。",
+          "options": [
+            "先に帰るはずでした。",
+            "先に帰らせていただけませんか。",
+            "先に帰っていただけませんか。",
+            "先に帰ってくださってありがとうございました。"
+          ],
+          "correct_option": 2,
+          "explanation": "Người nói muốn xin phép tự mình về trước. ～させていただけませんか là mẫu xin phép.",
+          "audio_path": "06.m4a"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 4,
+      "type": "listening",
+      "instruction": "Nghe một câu rồi chọn lời đáp tự nhiên.",
+      "questions": [
+        {
+          "content": "何と答えますか。",
+          "options": [
+            "いいえ、ここに並べておいてください。",
+            "いいえ、そこには行ったことがあります。",
+            "はい、もう帰ったばかりです。",
+            "はい、来月までかかるそうです。"
+          ],
+          "correct_option": 1,
+          "explanation": "Câu nghe: この資料は片づけましょうか。 Đáp án từ chối lời đề nghị cất tài liệu và yêu cầu xếp sẵn ở đây.",
+          "audio_path": "07.m4a"
+        },
+        {
+          "content": "何と答えますか。",
+          "options": [
+            "はい、会議室を掃除しました。",
+            "ええ、先月引っ越しました。",
+            "いいえ、その道具は必要ありません。",
+            "すみません、少し遅れると伝えてください。"
+          ],
+          "correct_option": 4,
+          "explanation": "Câu nghe: もうすぐ会議が始まりますが、まだ駅ですか。 Lời đáp nhờ nhắn lại sẽ đến muộn.",
+          "audio_path": "08.m4a"
+        }
+      ]
+    }
+  ]
+}

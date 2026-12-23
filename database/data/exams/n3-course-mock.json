@@ -1,0 +1,597 @@
+{
+  "level": "N3",
+  "title": "Thi thử N3 · Ôn tập 12 chủ đề",
+  "description": "Đề mẫu rút gọn gồm 38 câu tự soạn theo 12 bài ôn N3. Ba phần tính giờ riêng gồm Chữ và Từ vựng (12 câu), Ngữ pháp và Đọc hiểu (16 câu), Nghe hiểu (10 câu). Điểm quy đổi dùng để luyện tập.",
+  "parts": [
+    {
+      "section": "vocabulary",
+      "score_group": "language_knowledge",
+      "mondai_no": 1,
+      "type": "vocabulary",
+      "instruction": "Chọn cách đọc của từ trong dấu 「 」.",
+      "questions": [
+        {
+          "content": "朝の「混雑」を避けるため、早い電車に乗った。",
+          "options": [
+            "こんざつ",
+            "こんさつ",
+            "こみざつ",
+            "こうざつ"
+          ],
+          "correct_option": 1,
+          "explanation": "混雑 đọc là こんざつ, nghĩa là đông đúc hoặc ùn tắc."
+        },
+        {
+          "content": "「症状」が軽いうちに診察を受けたほうがいい。",
+          "options": [
+            "しょうじょ",
+            "しょじょう",
+            "じょうしょう",
+            "しょうじょう"
+          ],
+          "correct_option": 4,
+          "explanation": "症状 đọc là しょうじょう, nghĩa là triệu chứng."
+        },
+        {
+          "content": "この店は交換にも「対応」してくれる。",
+          "options": [
+            "たいよう",
+            "だいおう",
+            "たいおう",
+            "たいとう"
+          ],
+          "correct_option": 3,
+          "explanation": "対応 đọc là たいおう, nghĩa là xử lý hoặc đáp ứng."
+        }
+      ]
+    },
+    {
+      "section": "vocabulary",
+      "score_group": "language_knowledge",
+      "mondai_no": 2,
+      "type": "vocabulary",
+      "instruction": "Chọn cách viết đúng của từ trong dấu 「 」.",
+      "questions": [
+        {
+          "content": "メールに資料を「てんぷ」してください。",
+          "options": [
+            "転付",
+            "点付",
+            "貼付",
+            "添付"
+          ],
+          "correct_option": 4,
+          "explanation": "添付 (てんぷ) là đính kèm tài liệu."
+        },
+        {
+          "content": "会議で作業の「しんちょく」を報告した。",
+          "options": [
+            "進直",
+            "進着",
+            "進捗",
+            "新捗"
+          ],
+          "correct_option": 3,
+          "explanation": "進捗 (しんちょく) là tiến độ công việc."
+        },
+        {
+          "content": "手数料も「りょうしゅうしょ」に書いてあります。",
+          "options": [
+            "料金書",
+            "領収書",
+            "両収書",
+            "領拾書"
+          ],
+          "correct_option": 2,
+          "explanation": "領収書 (りょうしゅうしょ) là biên nhận."
+        }
+      ]
+    },
+    {
+      "section": "vocabulary",
+      "score_group": "language_knowledge",
+      "mondai_no": 3,
+      "type": "vocabulary",
+      "instruction": "Chọn từ phù hợp với ngữ cảnh.",
+      "questions": [
+        {
+          "content": "部屋の（　）がひどくて、夜中に何度も目が覚めた。",
+          "options": [
+            "契約",
+            "設備",
+            "騒音",
+            "領収書"
+          ],
+          "correct_option": 3,
+          "explanation": "騒音 là tiếng ồn, phù hợp với việc bị đánh thức."
+        },
+        {
+          "content": "アンケートは（　）なので、名前を書かなくてもよい。",
+          "options": [
+            "回答",
+            "匿名",
+            "確認",
+            "在庫"
+          ],
+          "correct_option": 2,
+          "explanation": "匿名 nghĩa là ẩn danh."
+        }
+      ]
+    },
+    {
+      "section": "vocabulary",
+      "score_group": "language_knowledge",
+      "mondai_no": 4,
+      "type": "vocabulary",
+      "instruction": "Chọn cách diễn đạt gần nghĩa nhất.",
+      "questions": [
+        {
+          "content": "発表の内容は、私たちの生活に「影響する」。",
+          "options": [
+            "生活を変えることがある。",
+            "生活を調べる。",
+            "生活を発表する。",
+            "生活を支援する。"
+          ],
+          "correct_option": 1,
+          "explanation": "影響する là tác động, có thể làm thay đổi cuộc sống."
+        },
+        {
+          "content": "この商品は「品切れ」です。",
+          "options": [
+            "まだ値段が決まっていません。",
+            "修理が必要です。",
+            "店頭だけで販売しています。",
+            "今は売る分が残っていません。"
+          ],
+          "correct_option": 4,
+          "explanation": "品切れ nghĩa là hàng để bán đã hết."
+        }
+      ]
+    },
+    {
+      "section": "vocabulary",
+      "score_group": "language_knowledge",
+      "mondai_no": 5,
+      "type": "vocabulary",
+      "instruction": "Chọn câu dùng đúng từ đã cho.",
+      "questions": [
+        {
+          "content": "「承認」",
+          "options": [
+            "書類の宛先に承認を書いた。",
+            "雨でバスの承認が変わった。",
+            "部長の承認を得てから計画を実施した。",
+            "料理の承認を二人で払った。"
+          ],
+          "correct_option": 3,
+          "explanation": "承認 là sự phê duyệt, thường dùng với 承認を得る."
+        },
+        {
+          "content": "「滞在」",
+          "options": [
+            "銀行で代金を滞在した。",
+            "研修のため大阪に三日間滞在した。",
+            "試合の記録を滞在した。",
+            "家の設備を滞在した。"
+          ],
+          "correct_option": 2,
+          "explanation": "滞在 là lưu lại ở một địa điểm trong một thời gian."
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "score_group": "language_knowledge",
+      "mondai_no": 1,
+      "type": "grammar",
+      "instruction": "Chọn cấu trúc phù hợp với ngữ cảnh.",
+      "questions": [
+        {
+          "content": "会議の資料は、締め切り前に余裕がある（　）作っておこう。",
+          "options": [
+            "うちに",
+            "たびに",
+            "とたんに",
+            "反面"
+          ],
+          "correct_option": 1,
+          "explanation": "うちに diễn tả tranh thủ làm khi điều kiện còn phù hợp."
+        },
+        {
+          "content": "管理人の話（　）、工事は来週まで続くそうだ。",
+          "options": [
+            "をはじめ",
+            "にかわって",
+            "にわたって",
+            "によると"
+          ],
+          "correct_option": 4,
+          "explanation": "によると nêu nguồn của thông tin được thuật lại."
+        },
+        {
+          "content": "予算が少ない（　）、必要な検査までやめるべきではない。",
+          "options": [
+            "とたんに",
+            "ようになって",
+            "からといって",
+            "のと同時に"
+          ],
+          "correct_option": 3,
+          "explanation": "からといって cho thấy lý do trước chưa đủ để kết luận như vế sau."
+        },
+        {
+          "content": "担当を引き受けた（　）、途中で投げ出さず、最後までやりたい。",
+          "options": [
+            "とたんに",
+            "からには",
+            "反面",
+            "にともなって"
+          ],
+          "correct_option": 2,
+          "explanation": "からには nối quyết định đã đưa ra với trách nhiệm theo sau."
+        },
+        {
+          "content": "お申し込みの確認が取れ（　）、会場の案内をお送りします。",
+          "options": [
+            "次第",
+            "かけ",
+            "向け",
+            "がち"
+          ],
+          "correct_option": 1,
+          "explanation": "Thân động từ 取れ + 次第 nghĩa là ngay khi xác nhận xong."
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "score_group": "language_knowledge",
+      "mondai_no": 2,
+      "type": "grammar",
+      "instruction": "Sắp xếp bốn mảnh rồi chọn mảnh ở vị trí ★.",
+      "questions": [
+        {
+          "content": "新しいサービスを作る ［　］［　］［★］［　］ ことにした。",
+          "options": [
+            "にあたり",
+            "もとに",
+            "調査結果を",
+            "内容を見直す"
+          ],
+          "correct_option": 2,
+          "explanation": "Thứ tự là にあたり／調査結果を／もとに／内容を見直す."
+        },
+        {
+          "content": "来週の会議には、出張中の部長 ［　］［★］［　］［　］。",
+          "options": [
+            "私が",
+            "にかわって",
+            "出席する",
+            "ことになりました"
+          ],
+          "correct_option": 1,
+          "explanation": "Thứ tự là にかわって／私が／出席する／ことになりました."
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "score_group": "language_knowledge",
+      "mondai_no": 3,
+      "type": "grammar",
+      "instruction": "Đọc đoạn văn và chọn từ nối phù hợp.",
+      "questions": [
+        {
+          "content": "［１］に入るものはどれですか。",
+          "options": [
+            "ところで",
+            "それでも",
+            "たとえば",
+            "そのため"
+          ],
+          "correct_option": 4,
+          "explanation": "Vế sau là biện pháp được đưa ra do khó tìm thông tin ở vế trước.",
+          "passage": "市役所はウェブサイトで手続きの方法を案内している。しかし、初めて利用する人からは、必要な情報を見つけにくいという意見があった。［１］、よく使われる手続きへのリンクを、最初の画面にまとめて表示することにした。"
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "score_group": "reading",
+      "mondai_no": 4,
+      "type": "reading",
+      "instruction": "Đọc email rồi trả lời.",
+      "questions": [
+        {
+          "content": "橋本さんは何を頼まれていますか。",
+          "options": [
+            "資料を前日までに確認し、直す点を知らせること。",
+            "当日の朝までに資料を印刷すること。",
+            "担当者の代わりに会議の進行をすること。",
+            "直す点がなくても電話で報告すること。"
+          ],
+          "correct_option": 1,
+          "explanation": "Cần xem tài liệu trước ngày họp và báo nếu có chỗ cần sửa.",
+          "passage": "橋本さんへ\n金曜日の会議で使う資料を添付しました。木曜の夕方までに目を通し、修正が必要な点があればメールで教えてください。直す点がなければ、返信は不要です。印刷はこちらでします。\n山口"
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "score_group": "reading",
+      "mondai_no": 5,
+      "type": "reading",
+      "instruction": "Đọc đoạn văn rồi chọn câu trả lời.",
+      "questions": [
+        {
+          "content": "筆者はなぜ家から少し遠い店を使うようになりましたか。",
+          "options": [
+            "家の近くの店よりすべての商品が安いから。",
+            "必要な分だけ買えて、食材を無駄にしにくいから。",
+            "近い店が最近閉店したから。",
+            "遠い店のほうが夜遅くまで開いているから。"
+          ],
+          "correct_option": 2,
+          "explanation": "Tác giả chọn cửa hàng xa hơn vì có thể mua đúng lượng cần, giảm bỏ phí.",
+          "passage": "以前、私は家の近くの店で、安い日に食材をまとめて買っていた。しかし、一人暮らしでは使い切れず、残った野菜を捨てることもあった。最近は少し遠くても、野菜を一つずつ買える店に行く。商品によっては値段が高いこともあるが、必要な分だけ買うので無駄が減った。今は、値段だけでなく、最後まで使える量かどうかも考えて買い物をしている。"
+        },
+        {
+          "content": "筆者は今、買い物のとき何を大切にしていますか。",
+          "options": [
+            "値段のほか、買ったものを使い切れるかも考える。",
+            "毎回、一番安い店に行く。",
+            "買い物の回数をできるだけ減らす。",
+            "安いときにまとめて買う。"
+          ],
+          "correct_option": 1,
+          "explanation": "Đoạn cuối nói tác giả nhìn cả giá và khả năng dùng hết.",
+          "passage": "以前、私は家の近くの店で、安い日に食材をまとめて買っていた。しかし、一人暮らしでは使い切れず、残った野菜を捨てることもあった。最近は少し遠くても、野菜を一つずつ買える店に行く。商品によっては値段が高いこともあるが、必要な分だけ買うので無駄が減った。今は、値段だけでなく、最後まで使える量かどうかも考えて買い物をしている。"
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "score_group": "reading",
+      "mondai_no": 6,
+      "type": "reading",
+      "instruction": "Đọc bài viết rồi trả lời về lập luận của tác giả.",
+      "questions": [
+        {
+          "content": "市が予約システムを導入した目的は何ですか。",
+          "options": [
+            "全員にスマートフォンを使わせること。",
+            "相談を電話だけにすること。",
+            "窓口で働く人を減らすこと。",
+            "窓口の待ち時間を減らすこと。"
+          ],
+          "correct_option": 4,
+          "explanation": "Mở bài nêu mục đích là giảm thời gian chờ tại quầy.",
+          "passage": "市は窓口での待ち時間を減らすため、来庁前に時間を選べる予約システムを導入した。予約した人は受付が早くなり、職員も来庁者の数を予想しやすくなった。一方、スマートフォンの操作に慣れていない住民からは、一人で予約するのは難しいという声があった。そこで市は、窓口や電話で予約の仕方を案内し、予約していない人のために当日受付も続けている。便利になったからといって、すべての人が同じ方法を使えるわけではない。私は、二つの受付方法を残しながら、必要な人への案内を続けることが大切だと思う。"
+        },
+        {
+          "content": "筆者は現状についてどう考えていますか。",
+          "options": [
+            "予約以外の受付をやめるべきだ。",
+            "新システムを撤回し、全員を当日受付に戻すべきだ。",
+            "予約と当日受付を併用し、予約の支援も続けるべきだ。",
+            "電話の相談だけを残すべきだ。"
+          ],
+          "correct_option": 3,
+          "explanation": "Tác giả muốn duy trì cả hai cách và hỗ trợ người chưa quen đặt lịch.",
+          "passage": "市は窓口での待ち時間を減らすため、来庁前に時間を選べる予約システムを導入した。予約した人は受付が早くなり、職員も来庁者の数を予想しやすくなった。一方、スマートフォンの操作に慣れていない住民からは、一人で予約するのは難しいという声があった。そこで市は、窓口や電話で予約の仕方を案内し、予約していない人のために当日受付も続けている。便利になったからといって、すべての人が同じ方法を使えるわけではない。私は、二つの受付方法を残しながら、必要な人への案内を続けることが大切だと思う。"
+        },
+        {
+          "content": "導入後、どのような問題が残りましたか。",
+          "options": [
+            "予約した住民の待ち時間がかえって長くなった。",
+            "予約に不慣れな住民は自力で予約しにくかった。",
+            "当日受付の利用者が一人もいなくなった。",
+            "電話相談では予約を受け付けられなかった。"
+          ],
+          "correct_option": 2,
+          "explanation": "Người không quen thao tác trên thiết bị cần được hướng dẫn đặt lịch.",
+          "passage": "市は窓口での待ち時間を減らすため、来庁前に時間を選べる予約システムを導入した。予約した人は受付が早くなり、職員も来庁者の数を予想しやすくなった。一方、スマートフォンの操作に慣れていない住民からは、一人で予約するのは難しいという声があった。そこで市は、窓口や電話で予約の仕方を案内し、予約していない人のために当日受付も続けている。便利になったからといって、すべての人が同じ方法を使えるわけではない。私は、二つの受付方法を残しながら、必要な人への案内を続けることが大切だと思う。"
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "score_group": "reading",
+      "mondai_no": 7,
+      "type": "reading",
+      "instruction": "Đọc thông báo và kết hợp các điều kiện.",
+      "questions": [
+        {
+          "content": "土曜の午後だけ空いている初心者で、充電器を持っていません。参加できる回はどれですか。",
+          "options": [
+            "A",
+            "C",
+            "B",
+            "D"
+          ],
+          "correct_option": 3,
+          "explanation": "Chỉ B vào chiều thứ Bảy, nhận người mới và có cho mượn sạc.",
+          "passage": "地域センター　スマートフォン講座\nA 土曜 10:00 初心者可・充電器貸出あり\nB 土曜 13:00 初心者可・充電器貸出あり\nC 土曜 15:00 経験者のみ・充電器持参\nD 日曜 13:00 初心者可・充電器貸出あり\n参加費は、土曜の回は木曜17時、日曜の回は金曜17時までにお支払いください。"
+        },
+        {
+          "content": "Bの参加費を払う期限はいつですか。",
+          "options": [
+            "金曜の午後五時",
+            "木曜の午後五時",
+            "土曜の午後一時",
+            "土曜の午後三時"
+          ],
+          "correct_option": 2,
+          "explanation": "Phí lớp thứ Bảy cần thanh toán muộn nhất 17 giờ thứ Năm.",
+          "passage": "地域センター　スマートフォン講座\nA 土曜 10:00 初心者可・充電器貸出あり\nB 土曜 13:00 初心者可・充電器貸出あり\nC 土曜 15:00 経験者のみ・充電器持参\nD 日曜 13:00 初心者可・充電器貸出あり\n参加費は、土曜の回は木曜17時、日曜の回は金曜17時までにお支払いください。"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 1,
+      "type": "listening",
+      "instruction": "Nghe hội thoại rồi chọn việc cần làm.",
+      "questions": [
+        {
+          "content": "女の人は次に何をしますか。",
+          "options": [
+            "郵便局へ行く。",
+            "先に荷物を家へ運ぶ。",
+            "市役所で申請する。",
+            "駅に切符を買いに行く。"
+          ],
+          "correct_option": 1,
+          "explanation": "Cô ấy sẽ đến bưu điện để nhận bưu phẩm trước giờ đóng cửa.",
+          "audio_path": "01.m4a"
+        },
+        {
+          "content": "男の人はまず何をしますか。",
+          "options": [
+            "電源を入れ直す。",
+            "充電器を交換する。",
+            "担当者に来てもらう。",
+            "画面に出た番号をメモする。"
+          ],
+          "correct_option": 4,
+          "explanation": "Nhân viên nói まず、画面に出ている番号をメモしてください。",
+          "audio_path": "02.m4a"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 2,
+      "type": "listening",
+      "instruction": "Nghe và chọn thông tin được hỏi.",
+      "questions": [
+        {
+          "content": "二人は何時に診療所へ行きますか。",
+          "options": [
+            "午後二時",
+            "午後三時",
+            "午後三時半",
+            "午後四時半"
+          ],
+          "correct_option": 3,
+          "explanation": "Hai người chốt 15 giờ 30 vì 14 giờ và 15 giờ không tiện.",
+          "audio_path": "03.m4a"
+        },
+        {
+          "content": "スポーツ大会の受付はどこに変わりましたか。",
+          "options": [
+            "運動場の入口",
+            "体育館の入口",
+            "駅の前",
+            "公園の北側"
+          ],
+          "correct_option": 2,
+          "explanation": "Thông báo chuyển nơi tiếp nhận từ sân vận động sang cửa nhà thi đấu.",
+          "audio_path": "04.m4a"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 3,
+      "type": "listening",
+      "instruction": "Nghe cả đoạn rồi chọn ý chính.",
+      "questions": [
+        {
+          "content": "話し手が一番伝えたいことは何ですか。",
+          "options": [
+            "値段だけでなく、使い切れる量か考えて買うこと。",
+            "買う前に近所の店を全部回ること。",
+            "野菜はまとめて買うこと。",
+            "インターネットで必ず注文すること。"
+          ],
+          "correct_option": 1,
+          "explanation": "Người nói nhấn mạnh nên cân nhắc mua đủ dùng, dù giảm giá cũng vậy.",
+          "audio_path": "05.m4a"
+        },
+        {
+          "content": "会社が今回の変更で目指していることは何ですか。",
+          "options": [
+            "会議を毎日開くこと。",
+            "すべての業務を一人に任せること。",
+            "報告の回数を増やすこと。",
+            "報告を共有し、同じ質問への対応を減らすこと。"
+          ],
+          "correct_option": 4,
+          "explanation": "Nội dung chính là dùng chung báo cáo để tránh lặp đi lặp lại cùng một câu hỏi.",
+          "audio_path": "06.m4a"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 4,
+      "type": "listening",
+      "instruction": "Nghe tình huống và chọn câu nói phù hợp.",
+      "questions": [
+        {
+          "content": "この場面で何と言いますか。",
+          "options": [
+            "先ほどのメールを送っておきました。",
+            "急いで返信したはずです。",
+            "先ほどのメールを、もう一度送っていただけませんか。",
+            "送る前に必ずご連絡します。"
+          ],
+          "correct_option": 3,
+          "explanation": "Người nói cần lịch sự nhờ gửi lại email.",
+          "audio_path": "07.m4a"
+        },
+        {
+          "content": "この場面で何と言いますか。",
+          "options": [
+            "予約をしたばかりです。",
+            "すみません、予約を明日に変更できますか。",
+            "明日の分の料金を払ってください。",
+            "予約を取らなくても大丈夫です。"
+          ],
+          "correct_option": 2,
+          "explanation": "Người nói cần hỏi liệu có thể đổi đặt chỗ sang ngày mai.",
+          "audio_path": "08.m4a"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 5,
+      "type": "listening",
+      "instruction": "Nghe một câu rồi chọn lời đáp tự nhiên.",
+      "questions": [
+        {
+          "content": "何と答えますか。",
+          "options": [
+            "確認が取れ次第、お知らせします。",
+            "先ほど予約を取り消されました。",
+            "この価格は割引の対象です。",
+            "私は先月、ここに滞在しました。"
+          ],
+          "correct_option": 1,
+          "explanation": "Câu nghe hỏi báo lại khi xác nhận xong. Câu đáp dùng 次第 để xác nhận sẽ báo ngay.",
+          "audio_path": "09.m4a"
+        },
+        {
+          "content": "何と答えますか。",
+          "options": [
+            "はい、昨日の会議では発表しました。",
+            "ええ、来週は引っ越す予定です。",
+            "では、切符を片道で買ったんですね。",
+            "念のため、別の充電器も持っていきましょう。"
+          ],
+          "correct_option": 4,
+          "explanation": "Câu nghe lo pin có thể hết. Câu đáp đề xuất mang thêm sạc để phòng.",
+          "audio_path": "10.m4a"
+        }
+      ]
+    }
+  ]
+}

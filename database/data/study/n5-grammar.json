@@ -1,0 +1,1922 @@
+[
+  {
+    "title": "Chào hỏi và giới thiệu",
+    "grammar": [
+      {
+        "pattern": "N は + vị ngữ",
+        "meaning_vi": "Đặt chủ đề để nói về danh tính, hành động hoặc đặc điểm của người hay vật đó.",
+        "connection": "N + は + vị ngữ. Trợ từ は đọc là わ.",
+        "examples": [
+          {
+            "jp_text": "この町は静かです。",
+            "reading": "この まちは しずかです。",
+            "meaning_vi": "Thị trấn này yên tĩnh."
+          },
+          {
+            "jp_text": "弟は毎朝牛乳を飲みます。",
+            "reading": "おとうとは まいあさ ぎゅうにゅうを のみます。",
+            "meaning_vi": "Em trai tôi uống sữa mỗi sáng."
+          }
+        ]
+      },
+      {
+        "pattern": "N₁ は N₂ です",
+        "meaning_vi": "Giới thiệu danh tính, nghề nghiệp hoặc vai trò của người đang nói đến.",
+        "connection": "Danh từ chỉ chủ đề + は + danh từ chỉ vai trò + です.",
+        "examples": [
+          {
+            "jp_text": "松井さんは大学の学生です。",
+            "reading": "まついさんは だいがくの がくせいです。",
+            "meaning_vi": "Bạn Matsui là sinh viên đại học."
+          },
+          {
+            "jp_text": "あの人は病院の医者です。",
+            "reading": "あのひとは びょういんの いしゃです。",
+            "meaning_vi": "Người kia là bác sĩ của bệnh viện."
+          }
+        ]
+      },
+      {
+        "pattern": "N も + vị ngữ",
+        "meaning_vi": "Thêm người hoặc vật có cùng đặc điểm hoặc hành động đã nhắc trước đó.",
+        "connection": "Danh từ + も + vị ngữ. Trong hai câu ví dụ, も thay vị trí của は.",
+        "examples": [
+          {
+            "jp_text": "父は料理をします。母も料理をします。",
+            "reading": "ちちは りょうりを します。ははも りょうりを します。",
+            "meaning_vi": "Bố tôi nấu ăn. Mẹ tôi cũng nấu ăn."
+          },
+          {
+            "jp_text": "妹は音楽が好きです。私も好きです。",
+            "reading": "いもうとは おんがくが すきです。わたしも すきです。",
+            "meaning_vi": "Em gái tôi thích âm nhạc. Tôi cũng thích."
+          }
+        ]
+      },
+      {
+        "pattern": "N は N じゃありません",
+        "connection": "N + は + N じゃありません",
+        "meaning_vi": "Phủ định danh tính. Trong văn trang trọng dùng ではありません.",
+        "examples": [
+          {
+            "jp_text": "兄は先生じゃありません。",
+            "reading": "あにはせんせいじゃありません。",
+            "meaning_vi": "Anh tôi không phải giáo viên."
+          }
+        ]
+      },
+      {
+        "pattern": "N は N ですか",
+        "connection": "N + は + N + ですか",
+        "meaning_vi": "Thêm か cuối câu để hỏi xác nhận.",
+        "examples": [
+          {
+            "jp_text": "森さんは学生ですか。",
+            "reading": "もりさんはがくせいですか。",
+            "meaning_vi": "Bạn Mori là sinh viên à?"
+          }
+        ]
+      },
+      {
+        "pattern": "N₁ の N₂",
+        "connection": "N₁ の N₂",
+        "meaning_vi": "N₁ chỉ tổ chức mà N₂ trực thuộc.",
+        "examples": [
+          {
+            "jp_text": "私は星大学の学生です。",
+            "reading": "わたしはほしだいがくのがくせいです。",
+            "meaning_vi": "Tôi là sinh viên Đại học Hoshi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Đồ vật và quà tặng",
+    "grammar": [
+      {
+        "pattern": "この／その／あの + N",
+        "meaning_vi": "Chỉ một vật cụ thể theo vị trí của vật so với người nói và người nghe.",
+        "connection": "Đặt この, その hoặc あの ngay trước danh từ.",
+        "examples": [
+          {
+            "jp_text": "このノートは妹のです。",
+            "reading": "このノートは いもうとのです。",
+            "meaning_vi": "Cuốn vở này là của em gái tôi."
+          },
+          {
+            "jp_text": "あの辞書は先生のですか。",
+            "reading": "あのじしょは せんせいのですか。",
+            "meaning_vi": "Cuốn từ điển kia có phải của thầy/cô không?"
+          }
+        ]
+      },
+      {
+        "pattern": "N と同じ",
+        "meaning_vi": "So sánh và nói một đặc điểm hoặc vật giống mốc đã nêu.",
+        "connection": "N + と同じです, hoặc N + と同じ + danh từ.",
+        "examples": [
+          {
+            "jp_text": "これは姉のかばんと同じです。",
+            "reading": "これは あねの かばんと おなじです。",
+            "meaning_vi": "Cái này giống chiếc túi của chị tôi."
+          },
+          {
+            "jp_text": "学校で先生と同じ辞書を使います。",
+            "reading": "がっこうで せんせいと おなじ じしょを つかいます。",
+            "meaning_vi": "Ở trường tôi dùng loại từ điển giống của giáo viên."
+          }
+        ],
+        "note": "Mở rộng N5."
+      },
+      {
+        "pattern": "これ／それ／あれ は N です",
+        "connection": "これ／それ／あれ + は + N + です",
+        "meaning_vi": "Dùng độc lập để chỉ vật gần mình, gần người nghe hoặc xa cả hai.",
+        "examples": [
+          {
+            "jp_text": "これはお土産です。",
+            "reading": "これはおみやげです。",
+            "meaning_vi": "Đây là quà mang về."
+          }
+        ]
+      },
+      {
+        "pattern": "N₁ ですか、N₂ ですか",
+        "connection": "N₁ + ですか、N₂ + ですか",
+        "meaning_vi": "Đưa ra hai lựa chọn để người nghe chọn một.",
+        "examples": [
+          {
+            "jp_text": "それは紅茶ですか、コーヒーですか。",
+            "reading": "それはこうちゃですか、こーひーですか。",
+            "meaning_vi": "Đó là trà đen hay cà phê?"
+          }
+        ]
+      },
+      {
+        "pattern": "だれの N／N のです",
+        "connection": "だれの N／N のです",
+        "meaning_vi": "Hỏi chủ sở hữu. Sau の có thể lược danh từ đã biết.",
+        "examples": [
+          {
+            "jp_text": "これはだれの傘ですか。私のです。",
+            "reading": "これはだれのかさですか。わたしのです。",
+            "meaning_vi": "Đây là ô của ai? Của tôi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Địa điểm và mua sắm",
+    "grammar": [
+      {
+        "pattern": "N は いくらですか",
+        "meaning_vi": "Hỏi giá của một món cụ thể.",
+        "connection": "Tên món + は + いくらですか.",
+        "examples": [
+          {
+            "jp_text": "このかばんはいくらですか。",
+            "reading": "この かばんは いくらですか。",
+            "meaning_vi": "Chiếc túi này giá bao nhiêu?"
+          },
+          {
+            "jp_text": "駅までの切符はいくらですか。",
+            "reading": "えきまでの きっぷは いくらですか。",
+            "meaning_vi": "Vé đến ga giá bao nhiêu?"
+          }
+        ]
+      },
+      {
+        "pattern": "N を ください",
+        "meaning_vi": "Yêu cầu đưa cho mình món đã chọn khi mua hàng hoặc gọi món.",
+        "connection": "Tên món + を + ください.",
+        "examples": [
+          {
+            "jp_text": "その白いかばんをください。",
+            "reading": "その しろい かばんを ください。",
+            "meaning_vi": "Cho tôi chiếc túi màu trắng đó."
+          },
+          {
+            "jp_text": "この切符を二枚ください。",
+            "reading": "この きっぷを にまい ください。",
+            "meaning_vi": "Cho tôi hai vé loại này."
+          }
+        ]
+      },
+      {
+        "pattern": "ここ／そこ／あそこ は N です",
+        "connection": "ここ／そこ／あそこ + は + N + です",
+        "meaning_vi": "Chỉ nơi gần người nói, gần người nghe hoặc xa cả hai.",
+        "examples": [
+          {
+            "jp_text": "あそこは売り場です。",
+            "reading": "あそこはうりばです。",
+            "meaning_vi": "Đằng kia là quầy bán hàng."
+          }
+        ]
+      },
+      {
+        "pattern": "N は どこ／どちら ですか",
+        "connection": "N + は + どこ／どちら + ですか",
+        "meaning_vi": "Hỏi vị trí. Dùng どちら để lịch sự hơn.",
+        "examples": [
+          {
+            "jp_text": "レジはどちらですか。",
+            "reading": "れじはどちらですか。",
+            "meaning_vi": "Xin hỏi quầy thu ngân ở đâu?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Giờ giấc và lịch làm việc",
+    "grammar": [
+      {
+        "pattern": "Mốc thời gian に",
+        "meaning_vi": "Đặt に sau giờ hay ngày cụ thể khi xác định lúc một việc diễn ra. Những mốc tương đối như 今日 thường đứng trực tiếp trước động từ.",
+        "connection": "Giờ, ngày hoặc tháng cụ thể + に + động từ.",
+        "examples": [
+          {
+            "jp_text": "六月二日に引っ越します。",
+            "reading": "ろくがつ ふつかに ひっこします。",
+            "meaning_vi": "Tôi chuyển nhà vào ngày 2 tháng 6."
+          },
+          {
+            "jp_text": "授業は八時半に始まります。",
+            "reading": "じゅぎょうは はちじはんに はじまります。",
+            "meaning_vi": "Buổi học bắt đầu lúc 8 giờ rưỡi."
+          }
+        ]
+      },
+      {
+        "pattern": "Thời điểm から／まで",
+        "meaning_vi": "Nêu lúc bắt đầu và lúc kết thúc một hoạt động.",
+        "connection": "Mốc bắt đầu + から + mốc kết thúc + まで.",
+        "examples": [
+          {
+            "jp_text": "今日は九時から三時まで働きます。",
+            "reading": "きょうは くじから さんじまで はたらきます。",
+            "meaning_vi": "Hôm nay tôi làm việc từ 9 giờ đến 3 giờ."
+          },
+          {
+            "jp_text": "図書館は月曜日から土曜日まで開いています。",
+            "reading": "としょかんは げつようびから どようびまで あいています。",
+            "meaning_vi": "Thư viện mở cửa từ thứ Hai đến thứ Bảy."
+          }
+        ]
+      },
+      {
+        "pattern": "N と N",
+        "meaning_vi": "Nối các danh từ trong danh sách những mục đang kể.",
+        "connection": "Danh từ + と + danh từ.",
+        "examples": [
+          {
+            "jp_text": "机の上に鉛筆と消しゴムがあります。",
+            "reading": "つくえの うえに えんぴつと けしゴムが あります。",
+            "meaning_vi": "Trên bàn có bút chì và cục tẩy."
+          },
+          {
+            "jp_text": "朝は卵とパンを食べます。",
+            "reading": "あさは たまごと パンを たべます。",
+            "meaning_vi": "Buổi sáng tôi ăn trứng và bánh mì."
+          }
+        ]
+      },
+      {
+        "pattern": "V ました／ませんでした",
+        "meaning_vi": "Nói một việc đã xảy ra hoặc đã không xảy ra trong quá khứ.",
+        "connection": "Đổi đuôi ます thành ました nếu khẳng định, hoặc ませんでした nếu phủ định.",
+        "examples": [
+          {
+            "jp_text": "昨日、家で本を読みました。",
+            "reading": "きのう、いえで ほんを よみました。",
+            "meaning_vi": "Hôm qua tôi đọc sách ở nhà."
+          },
+          {
+            "jp_text": "昨夜はラジオを聞きませんでした。",
+            "reading": "ゆうべは ラジオを ききませんでした。",
+            "meaning_vi": "Tối qua tôi không nghe đài."
+          }
+        ]
+      },
+      {
+        "pattern": "今、何時何分ですか",
+        "connection": "今、何時何分ですか",
+        "meaning_vi": "Hỏi giờ hiện tại. Đặt số giờ trước số phút.",
+        "examples": [
+          {
+            "jp_text": "今、七時十分です。",
+            "reading": "いま、しちじじゅっぷんです。",
+            "meaning_vi": "Bây giờ là bảy giờ mười."
+          }
+        ]
+      },
+      {
+        "pattern": "V ます／ません",
+        "connection": "V ます／ません",
+        "meaning_vi": "Nói thói quen hoặc kế hoạch một cách lịch sự. Dùng ません để phủ định.",
+        "examples": [
+          {
+            "jp_text": "日曜日は働きません。",
+            "reading": "にちようびははたらきません。",
+            "meaning_vi": "Chủ nhật tôi không làm việc."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Phương tiện và ngày tháng",
+    "grammar": [
+      {
+        "pattern": "Đích đến に／へ",
+        "meaning_vi": "Với động từ di chuyển, に đánh dấu đích và へ nhấn hướng đi. へ đọc là え.",
+        "connection": "Nơi đến + に／へ + 行きます・来ます・帰ります.",
+        "examples": [
+          {
+            "jp_text": "明日、京都に行きます。",
+            "reading": "あした、きょうとに いきます。",
+            "meaning_vi": "Ngày mai tôi đi Kyoto."
+          },
+          {
+            "jp_text": "バスは空港へ行きます。",
+            "reading": "バスは くうこうへ いきます。",
+            "meaning_vi": "Xe buýt đi về phía sân bay."
+          }
+        ]
+      },
+      {
+        "pattern": "Phương tiện で + V",
+        "meaning_vi": "Nói bạn dùng phương tiện nào để đi.",
+        "connection": "Tên phương tiện + で + động từ di chuyển.",
+        "note": "Khi đi bộ, dùng 歩いて（あるいて）.",
+        "examples": [
+          {
+            "jp_text": "妹はバスで学校へ行きます。",
+            "reading": "いもうとは バスで がっこうへ いきます。",
+            "meaning_vi": "Em gái tôi đi học bằng xe buýt."
+          },
+          {
+            "jp_text": "日曜日に電車で海へ行きます。",
+            "reading": "にちようびに でんしゃで うみへ いきます。",
+            "meaning_vi": "Chủ nhật tôi đi tàu điện ra biển."
+          }
+        ]
+      },
+      {
+        "pattern": "Người と + V",
+        "meaning_vi": "Nói ai đi cùng hoặc làm một việc cùng bạn.",
+        "connection": "Người đi cùng + と + động từ.",
+        "examples": [
+          {
+            "jp_text": "友達と駅まで歩きます。",
+            "reading": "ともだちと えきまで あるきます。",
+            "meaning_vi": "Tôi đi bộ cùng bạn đến ga."
+          },
+          {
+            "jp_text": "兄と自転車で公園へ行きます。",
+            "reading": "あにと じてんしゃで こうえんへ いきます。",
+            "meaning_vi": "Tôi đi xe đạp đến công viên cùng anh trai."
+          }
+        ]
+      },
+      {
+        "pattern": "いつ + V ますか",
+        "meaning_vi": "Hỏi khi nào một việc diễn ra.",
+        "connection": "いつ + động từ lịch sự + か.",
+        "note": "Khi trả lời bằng giờ cụ thể có thể dùng に. Những từ như 今日 hay 明日 thường đứng trực tiếp trước động từ.",
+        "examples": [
+          {
+            "jp_text": "いつ日本へ行きますか。",
+            "reading": "いつ にほんへ いきますか。",
+            "meaning_vi": "Khi nào bạn đi Nhật?"
+          },
+          {
+            "jp_text": "いつ宿題をしますか。",
+            "reading": "いつ しゅくだいを しますか。",
+            "meaning_vi": "Khi nào bạn làm bài tập về nhà?"
+          }
+        ]
+      },
+      {
+        "pattern": "Nơi chốn から／まで",
+        "meaning_vi": "Chỉ điểm xuất phát và điểm kết thúc. Có thể dùng riêng từng trợ từ hoặc dùng với mốc thời gian.",
+        "connection": "Mốc đầu + から／mốc cuối + まで.",
+        "examples": [
+          {
+            "jp_text": "家から駅まで歩きます。",
+            "reading": "いえから えきまで あるきます。",
+            "meaning_vi": "Tôi đi bộ từ nhà đến ga."
+          },
+          {
+            "jp_text": "このバスは病院まで行きます。",
+            "reading": "この バスは びょういんまで いきます。",
+            "meaning_vi": "Xe buýt này đi đến bệnh viện."
+          }
+        ]
+      },
+      {
+        "pattern": "どこへも + V ません",
+        "connection": "どこへも + V ません",
+        "meaning_vi": "Phủ định mọi đích đến. Có thể bỏ へ.",
+        "examples": [
+          {
+            "jp_text": "連休はどこへも行きません。",
+            "reading": "れんきゅうはどこへもいきません。",
+            "meaning_vi": "Kỳ nghỉ dài tôi không đi đâu cả."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Ăn uống và lời mời",
+    "grammar": [
+      {
+        "pattern": "N を + V",
+        "meaning_vi": "Chỉ thứ mà hành động tác động đến, chẳng hạn món ăn hoặc đồ uống.",
+        "connection": "Danh từ chỉ đối tượng + を + động từ.",
+        "examples": [
+          {
+            "jp_text": "朝はパンを食べます。",
+            "reading": "あさは パンを たべます。",
+            "meaning_vi": "Buổi sáng tôi ăn bánh mì."
+          },
+          {
+            "jp_text": "授業の後で水を飲みます。",
+            "reading": "じゅぎょうの あとで みずを のみます。",
+            "meaning_vi": "Sau giờ học tôi uống nước."
+          }
+        ]
+      },
+      {
+        "pattern": "で chỉ nơi, phương tiện hoặc phạm vi",
+        "meaning_vi": "で đánh dấu nơi làm việc gì, công cụ, ngôn ngữ, vật liệu, nguyên nhân hay khoảng thời gian để hoàn thành.",
+        "connection": "Danh từ chỉ hoàn cảnh thực hiện + で + vị ngữ.",
+        "examples": [
+          {
+            "jp_text": "図書館で日本語の本を読みます。",
+            "reading": "としょかんで にほんごの ほんを よみます。",
+            "meaning_vi": "Tôi đọc sách tiếng Nhật ở thư viện."
+          },
+          {
+            "jp_text": "この問題は五分でできます。",
+            "reading": "この もんだいは ごふんで できます。",
+            "meaning_vi": "Tôi có thể làm câu này trong năm phút."
+          }
+        ]
+      },
+      {
+        "pattern": "V ませんか",
+        "meaning_vi": "Dùng để rủ ai đó cùng làm một việc một cách lịch sự.",
+        "connection": "Bỏ ます ở động từ dạng lịch sự rồi thêm ませんか.",
+        "examples": [
+          {
+            "jp_text": "昼休みに一緒にお弁当を食べませんか。",
+            "reading": "ひるやすみに いっしょに おべんとうを たべませんか。",
+            "meaning_vi": "Giờ nghỉ trưa mình ăn cơm hộp cùng nhau nhé?"
+          },
+          {
+            "jp_text": "駅の近くでお茶を飲みませんか。",
+            "reading": "えきの ちかくで おちゃを のみませんか。",
+            "meaning_vi": "Bạn có muốn uống trà ở gần ga không?"
+          }
+        ]
+      },
+      {
+        "pattern": "V ましょう",
+        "meaning_vi": "Đề nghị cùng làm hoặc đồng ý với một lời mời.",
+        "connection": "Đổi ます thành ましょう.",
+        "examples": [
+          {
+            "jp_text": "少し休んでから食べましょう。",
+            "reading": "すこし やすんでから たべましょう。",
+            "meaning_vi": "Mình nghỉ một chút rồi ăn nhé."
+          },
+          {
+            "jp_text": "今日は家で昼ご飯を作りましょう。",
+            "reading": "きょうは いえで ひるごはんを つくりましょう。",
+            "meaning_vi": "Hôm nay mình nấu bữa trưa ở nhà nhé."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Dụng cụ, cho và nhận",
+    "grammar": [
+      {
+        "pattern": "Người に／から khi cho và nhận",
+        "meaning_vi": "Với động từ cho, に đánh dấu người nhận. Với động từ nhận, に hoặc から đánh dấu nguồn. Với tổ chức, から là lựa chọn tự nhiên để chỉ nguồn.",
+        "connection": "A が B に N をあげる／A が B に・から N をもらう.",
+        "examples": [
+          {
+            "jp_text": "姉は弟にノートをあげました。",
+            "reading": "あねは おとうとに ノートを あげました。",
+            "meaning_vi": "Chị tặng vở cho em trai."
+          },
+          {
+            "jp_text": "学校から手紙をもらいました。",
+            "reading": "がっこうから てがみを もらいました。",
+            "meaning_vi": "Tôi nhận được thư từ trường."
+          }
+        ]
+      },
+      {
+        "pattern": "もう V ました",
+        "meaning_vi": "Hỏi hoặc xác nhận một việc đã hoàn thành.",
+        "connection": "もう + động từ quá khứ lịch sự, thêm か nếu là câu hỏi.",
+        "examples": [
+          {
+            "jp_text": "もう切符を買いましたか。",
+            "reading": "もう きっぷを かいましたか。",
+            "meaning_vi": "Bạn đã mua vé chưa?"
+          },
+          {
+            "jp_text": "はい、もう買いました。",
+            "reading": "はい、もう かいました。",
+            "meaning_vi": "Vâng, tôi đã mua rồi."
+          }
+        ]
+      },
+      {
+        "pattern": "Dụng cụ／ngôn ngữ + で + V",
+        "connection": "Dụng cụ／ngôn ngữ + で + V",
+        "meaning_vi": "Nêu công cụ hoặc ngôn ngữ dùng để thực hiện hành động.",
+        "examples": [
+          {
+            "jp_text": "はさみで紙を切ります。",
+            "reading": "はさみでかみをきります。",
+            "meaning_vi": "Tôi cắt giấy bằng kéo."
+          }
+        ]
+      },
+      {
+        "pattern": "N は tên ngôn ngữ で 何ですか",
+        "connection": "N + は + tên ngôn ngữ で 何ですか",
+        "meaning_vi": "Hỏi tên gọi tương đương trong ngôn ngữ khác.",
+        "examples": [
+          {
+            "jp_text": "「ありがとう」はベトナム語で何ですか。",
+            "reading": "「ありがとう」はべとなむごでなんですか。",
+            "meaning_vi": "“Arigatō” trong tiếng Việt là gì?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Miêu tả và thăm nhà",
+    "grammar": [
+      {
+        "pattern": "N は tính từ い／tính từ な + です",
+        "meaning_vi": "Nêu nhận xét về một người, đồ vật hoặc địa điểm.",
+        "connection": "Danh từ + は + tính từ + です. Tính từ nhóm な không có な khi đứng ngay trước です.",
+        "note": "きれい kết thúc bằng âm い nhưng thuộc nhóm tính từ な.",
+        "examples": [
+          {
+            "jp_text": "あの店は小さいです。",
+            "reading": "あの みせは ちいさいです。",
+            "meaning_vi": "Cửa hàng kia nhỏ."
+          },
+          {
+            "jp_text": "この部屋はきれいです。",
+            "reading": "この へやは きれいです。",
+            "meaning_vi": "Căn phòng này sạch đẹp."
+          }
+        ]
+      },
+      {
+        "pattern": "Tính từ い + N／Tính từ な + な + N",
+        "meaning_vi": "Dùng tính từ ngay trước danh từ để miêu tả đặc điểm.",
+        "connection": "Tính từ đuôi い giữ nguyên. Tính từ nhóm な thêm な trước danh từ.",
+        "examples": [
+          {
+            "jp_text": "図書館で新しい本を借りました。",
+            "reading": "としょかんで あたらしい ほんを かりました。",
+            "meaning_vi": "Tôi đã mượn một cuốn sách mới ở thư viện."
+          },
+          {
+            "jp_text": "ここは静かな町です。",
+            "reading": "ここは しずかな まちです。",
+            "meaning_vi": "Đây là một thị trấn yên tĩnh."
+          }
+        ]
+      },
+      {
+        "pattern": "あまり ～ない",
+        "meaning_vi": "Nói mức độ thấp hoặc việc ít làm.",
+        "connection": "あまり + tính từ hoặc động từ ở dạng phủ định.",
+        "examples": [
+          {
+            "jp_text": "このお茶はあまり熱くないです。",
+            "reading": "この おちゃは あまり あつくないです。",
+            "meaning_vi": "Trà này không nóng lắm."
+          },
+          {
+            "jp_text": "朝はあまりテレビを見ません。",
+            "reading": "あさは あまり テレビを みません。",
+            "meaning_vi": "Buổi sáng tôi ít xem tivi."
+          }
+        ]
+      },
+      {
+        "pattern": "Câu 1 が、câu 2",
+        "meaning_vi": "Nối hai nhận xét có ý đối lập nhẹ. が cũng có thể mở lời trước một yêu cầu.",
+        "connection": "Mệnh đề lịch sự + が、+ mệnh đề sau.",
+        "examples": [
+          {
+            "jp_text": "この部屋は小さいですが、明るいです。",
+            "reading": "この へやは ちいさいですが、あかるいです。",
+            "meaning_vi": "Phòng này nhỏ nhưng sáng."
+          },
+          {
+            "jp_text": "すみませんが、駅はどこですか。",
+            "reading": "すみませんが、えきは どこですか。",
+            "meaning_vi": "Xin lỗi, nhà ga ở đâu ạ?"
+          }
+        ]
+      },
+      {
+        "pattern": "Aい → くないです／Aな + じゃありません",
+        "connection": "Aい → くないです／Aな + じゃありません",
+        "meaning_vi": "Bỏ い rồi thêm くないです. Riêng いい thành よくないです. Tính từ な bỏ な.",
+        "examples": [
+          {
+            "jp_text": "庭は広くないです。",
+            "reading": "にわはひろくないです。",
+            "meaning_vi": "Sân không rộng."
+          }
+        ]
+      },
+      {
+        "pattern": "N は どうですか／どんな N ですか",
+        "connection": "N + は + どうですか／どんな N + ですか",
+        "meaning_vi": "Dùng どう để hỏi cảm nhận, どんな trước danh từ để hỏi đặc điểm.",
+        "examples": [
+          {
+            "jp_text": "新しい家はどうですか。",
+            "reading": "あたらしいいえはどうですか。",
+            "meaning_vi": "Nhà mới thế nào?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Sở thích và lý do",
+    "grammar": [
+      {
+        "pattern": "N が 好きです",
+        "meaning_vi": "Nói mình thích điều gì hoặc thích một hoạt động.",
+        "connection": "Danh từ, hoặc động từ thể từ điển + の, rồi đến が好きです.",
+        "examples": [
+          {
+            "jp_text": "母は花が好きです。",
+            "reading": "ははは はなが すきです。",
+            "meaning_vi": "Mẹ tôi thích hoa."
+          },
+          {
+            "jp_text": "私は海が好きです。",
+            "reading": "わたしはうみがすきです。",
+            "meaning_vi": "Tôi thích biển."
+          }
+        ]
+      },
+      {
+        "pattern": "Mệnh đề から",
+        "meaning_vi": "Đưa ra lý do trước khi nêu kết quả hay quyết định.",
+        "connection": "Lý do ở dạng thường hoặc lịch sự + から、+ kết quả.",
+        "examples": [
+          {
+            "jp_text": "暑いから、水を飲みます。",
+            "reading": "あついから、みずを のみます。",
+            "meaning_vi": "Vì trời nóng nên tôi uống nước."
+          },
+          {
+            "jp_text": "おなかがすきましたから、先に食べます。",
+            "reading": "おなかが すきましたから、さきに たべます。",
+            "meaning_vi": "Vì đói nên tôi ăn trước."
+          }
+        ]
+      },
+      {
+        "pattern": "全然 ～ない",
+        "meaning_vi": "Phủ định mạnh một hành động hay đặc điểm trong mẫu cơ bản này.",
+        "connection": "全然 + vị ngữ phủ định.",
+        "examples": [
+          {
+            "jp_text": "眼鏡がないので、字が全然見えません。",
+            "reading": "めがねが ないので、じが ぜんぜん みえません。",
+            "meaning_vi": "Vì không có kính nên tôi chẳng nhìn thấy chữ nào."
+          },
+          {
+            "jp_text": "この水は全然冷たくないです。",
+            "reading": "この みずは ぜんぜん つめたくないです。",
+            "meaning_vi": "Nước này không lạnh chút nào."
+          }
+        ],
+        "note": "Mở rộng N5."
+      },
+      {
+        "pattern": "Mệnh đề ので",
+        "meaning_vi": "Nêu nguyên nhân hoặc hoàn cảnh với sắc thái giải thích mềm.",
+        "connection": "Dạng thường + ので. Danh từ và tính từ な ở dạng khẳng định hiện tại dùng なので.",
+        "examples": [
+          {
+            "jp_text": "道が込んでいるので、電車で行きます。",
+            "reading": "みちが こんでいるので、でんしゃで いきます。",
+            "meaning_vi": "Vì đường đông nên tôi đi tàu điện."
+          },
+          {
+            "jp_text": "明日は休みなので、学校へ行きません。",
+            "reading": "あしたは やすみなので、がっこうへ いきません。",
+            "meaning_vi": "Vì mai được nghỉ nên tôi không đến trường."
+          }
+        ],
+        "note": "Mở rộng N5."
+      },
+      {
+        "pattern": "N が 分かります／上手です／下手です",
+        "connection": "N が 分かります／上手です／下手です",
+        "meaning_vi": "Đánh dấu điều hiểu hoặc kỹ năng giỏi, kém bằng が.",
+        "examples": [
+          {
+            "jp_text": "姉は料理が上手です。",
+            "reading": "あねはりょうりがじょうずです。",
+            "meaning_vi": "Chị tôi nấu ăn giỏi."
+          }
+        ]
+      },
+      {
+        "pattern": "どうして + câu + か",
+        "connection": "どうして + câu + か",
+        "meaning_vi": "Hỏi lý do. Có thể đáp bằng câu kết thúc với から.",
+        "examples": [
+          {
+            "jp_text": "どうして行きませんか。仕事がありますから。",
+            "reading": "どうしていきませんか。しごとがありますから。",
+            "meaning_vi": "Sao bạn không đi? Vì tôi có việc."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Tìm người, đồ vật và vị trí",
+    "grammar": [
+      {
+        "pattern": "N が あります",
+        "meaning_vi": "Nói có một đồ vật, cây cối, sự việc hoặc lịch hẹn.",
+        "connection": "Nơi + に + N + が + あります. Với sự kiện có thể dùng mốc thời gian.",
+        "examples": [
+          {
+            "jp_text": "窓のそばに椅子があります。",
+            "reading": "まどの そばに いすが あります。",
+            "meaning_vi": "Cạnh cửa sổ có một chiếc ghế."
+          },
+          {
+            "jp_text": "明日、テストがあります。",
+            "reading": "あした、テストが あります。",
+            "meaning_vi": "Ngày mai có bài kiểm tra."
+          }
+        ]
+      },
+      {
+        "pattern": "N が います",
+        "meaning_vi": "Nói có người hay động vật ở đâu hoặc ai có con, có thú nuôi.",
+        "connection": "Nơi + に + người hoặc động vật + が + います.",
+        "examples": [
+          {
+            "jp_text": "駅の前に友達がいます。",
+            "reading": "えきの まえに ともだちが います。",
+            "meaning_vi": "Bạn tôi đang ở trước ga."
+          },
+          {
+            "jp_text": "姉には子どもが二人います。",
+            "reading": "あねには こどもが ふたり います。",
+            "meaning_vi": "Chị tôi có hai con."
+          }
+        ]
+      },
+      {
+        "pattern": "N は M の上／下／隣 に あります",
+        "meaning_vi": "Nói vị trí của một đồ vật đã được nhắc đến.",
+        "connection": "Vật + は + vật làm mốc + の + từ chỉ vị trí + に + あります.",
+        "examples": [
+          {
+            "jp_text": "鍵は机の下にあります。",
+            "reading": "かぎは つくえの したに あります。",
+            "meaning_vi": "Chìa khóa ở dưới bàn."
+          },
+          {
+            "jp_text": "辞書は時計の隣にあります。",
+            "reading": "じしょは とけいの となりに あります。",
+            "meaning_vi": "Từ điển ở cạnh đồng hồ."
+          }
+        ]
+      },
+      {
+        "pattern": "N や N など",
+        "meaning_vi": "Liệt kê một vài thứ tiêu biểu và để ngỏ những thứ khác.",
+        "connection": "N + や + N + など. Có thể lược など khi ý liệt kê chưa hết đã rõ.",
+        "examples": [
+          {
+            "jp_text": "棚に辞書やノートなどがあります。",
+            "reading": "たなに じしょや ノートなどが あります。",
+            "meaning_vi": "Trên kệ có từ điển, vở và một số thứ khác."
+          },
+          {
+            "jp_text": "かばんに本や鉛筆を入れました。",
+            "reading": "かばんに ほんや えんぴつを いれました。",
+            "meaning_vi": "Tôi đã bỏ sách, bút chì và vài món vào cặp."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Số lượng và bưu điện",
+    "grammar": [
+      {
+        "pattern": "N を số lượng + V",
+        "meaning_vi": "Nêu số đồ vật khi nói về một hành động.",
+        "connection": "Danh từ + を + số và trợ số từ + động từ.",
+        "note": "冊 đếm sách vở, 枚 đếm vật mỏng và つ đếm chung.",
+        "examples": [
+          {
+            "jp_text": "ノートを三冊買いました。",
+            "reading": "ノートを さんさつ かいました。",
+            "meaning_vi": "Tôi đã mua ba cuốn vở."
+          },
+          {
+            "jp_text": "りんごを二つ食べました。",
+            "reading": "りんごを ふたつ たべました。",
+            "meaning_vi": "Tôi đã ăn hai quả táo."
+          }
+        ]
+      },
+      {
+        "pattern": "Số lượng + ぐらい",
+        "meaning_vi": "Cho biết một số lượng hoặc khoảng thời gian ước chừng.",
+        "connection": "Con số kèm đơn vị + ぐらい.",
+        "examples": [
+          {
+            "jp_text": "図書館で一時間ぐらい勉強します。",
+            "reading": "としょかんで いちじかんぐらい べんきょうします。",
+            "meaning_vi": "Tôi học khoảng một giờ ở thư viện."
+          },
+          {
+            "jp_text": "教室に十人ぐらいいます。",
+            "reading": "きょうしつに じゅうにんぐらい います。",
+            "meaning_vi": "Trong lớp có khoảng mười người."
+          }
+        ]
+      },
+      {
+        "pattern": "Khoảng thời gian に ～回",
+        "meaning_vi": "Nói tần suất bằng số lần trong một khoảng thời gian.",
+        "connection": "Khoảng thời gian + に + số lần + 回 + động từ.",
+        "examples": [
+          {
+            "jp_text": "一週間に二回泳ぎます。",
+            "reading": "いっしゅうかんに にかい およぎます。",
+            "meaning_vi": "Tôi bơi hai lần mỗi tuần."
+          },
+          {
+            "jp_text": "一か月に三回この店に来ます。",
+            "reading": "いっかげつに さんかい この みせに きます。",
+            "meaning_vi": "Tôi đến cửa hàng này ba lần mỗi tháng."
+          }
+        ]
+      },
+      {
+        "pattern": "N／V + だけ",
+        "meaning_vi": "Giới hạn vào đúng đối tượng, số lượng hoặc hành động vừa nói.",
+        "connection": "Danh từ, số lượng hoặc động từ thể thông thường + だけ.",
+        "examples": [
+          {
+            "jp_text": "切符を一枚だけ買いました。",
+            "reading": "きっぷを いちまいだけ かいました。",
+            "meaning_vi": "Tôi chỉ mua một vé."
+          },
+          {
+            "jp_text": "今日は見るだけです。",
+            "reading": "きょうは みるだけです。",
+            "meaning_vi": "Hôm nay tôi chỉ xem thôi."
+          }
+        ]
+      },
+      {
+        "pattern": "も chỉ sự bổ sung hoặc nhấn mạnh",
+        "meaning_vi": "も có thể nghĩa là cũng. Sau số lượng, nó có thể nhấn mạnh mức nhiều. Với từ hỏi và phủ định, nó có thể diễn tả không có ai hoặc không có gì.",
+        "connection": "N + も + vị ngữ, số lượng + も, hoặc từ hỏi + も + phủ định.",
+        "examples": [
+          {
+            "jp_text": "昨日は水を三本も飲みました。",
+            "reading": "きのうは みずを さんぼんも のみました。",
+            "meaning_vi": "Hôm qua tôi uống tới ba chai nước."
+          },
+          {
+            "jp_text": "今、教室にはだれもいません。",
+            "reading": "いま、きょうしつには だれも いません。",
+            "meaning_vi": "Bây giờ trong lớp không có ai."
+          }
+        ],
+        "note": "Mở rộng N5."
+      },
+      {
+        "pattern": "Khoảng thời gian + V",
+        "connection": "Khoảng thời gian + V",
+        "meaning_vi": "Nêu thời lượng trực tiếp trước động từ, không thêm に. Hỏi bằng どのくらい.",
+        "examples": [
+          {
+            "jp_text": "東京に二週間いました。",
+            "reading": "とうきょうににしゅうかんいました。",
+            "meaning_vi": "Tôi ở Tokyo hai tuần."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "So sánh và ấn tượng",
+    "grammar": [
+      {
+        "pattern": "Tính từ い → かったです",
+        "meaning_vi": "Miêu tả đặc điểm hoặc cảm nhận tại một thời điểm trong quá khứ.",
+        "connection": "Bỏ い cuối tính từ rồi thêm かったです.",
+        "note": "Quá khứ phủ định: bỏ い thêm くなかったです. Riêng いい → よかったです／よくなかったです.",
+        "examples": [
+          {
+            "jp_text": "昨日の朝は寒かったです。",
+            "reading": "きのうの あさは さむかったです。",
+            "meaning_vi": "Sáng hôm qua trời lạnh."
+          },
+          {
+            "jp_text": "あの映画はおもしろかったです。",
+            "reading": "あの えいがは おもしろかったです。",
+            "meaning_vi": "Bộ phim đó hay."
+          }
+        ]
+      },
+      {
+        "pattern": "A は B より + tính từ",
+        "meaning_vi": "So sánh A với B theo một đặc điểm. B là mốc đối chiếu.",
+        "connection": "A + は + B + より + tính từ + です.",
+        "examples": [
+          {
+            "jp_text": "この山はあの山より高いです。",
+            "reading": "この やまは あの やまより たかいです。",
+            "meaning_vi": "Ngọn núi này cao hơn ngọn núi kia."
+          },
+          {
+            "jp_text": "駅は公園より近いです。",
+            "reading": "えきは こうえんより ちかいです。",
+            "meaning_vi": "Nhà ga gần hơn công viên."
+          }
+        ]
+      },
+      {
+        "pattern": "Nhóm の中で A がいちばん + tính từ",
+        "meaning_vi": "Chọn đối tượng có một đặc điểm nổi bật nhất trong nhóm.",
+        "connection": "Nhóm + の中で + A + が + いちばん + tính từ + です.",
+        "examples": [
+          {
+            "jp_text": "この町の公園の中で、川の近くの公園がいちばん広いです。",
+            "reading": "この まちの こうえんの なかで、かわの ちかくの こうえんが いちばん ひろいです。",
+            "meaning_vi": "Trong các công viên ở thị trấn này, công viên gần sông rộng nhất."
+          },
+          {
+            "jp_text": "季節の中で、春がいちばん好きです。",
+            "reading": "きせつの なかで、はるが いちばん すきです。",
+            "meaning_vi": "Trong các mùa, tôi thích mùa xuân nhất."
+          }
+        ]
+      },
+      {
+        "pattern": "A は B ほど ～ない",
+        "meaning_vi": "Lấy B làm mốc và nói A không đạt mức đó.",
+        "connection": "A は B ほど + tính từ hoặc vị ngữ phủ định.",
+        "examples": [
+          {
+            "jp_text": "この道は駅前の道ほど広くないです。",
+            "reading": "この みちは えきまえの みちほど ひろくないです。",
+            "meaning_vi": "Đường này không rộng bằng đường trước ga."
+          },
+          {
+            "jp_text": "今日は昨日ほど寒くないです。",
+            "reading": "きょうは きのうほど さむくないです。",
+            "meaning_vi": "Hôm nay không lạnh bằng hôm qua."
+          }
+        ],
+        "note": "Mở rộng N5."
+      },
+      {
+        "pattern": "N／Aな + でした／じゃありませんでした",
+        "connection": "N／Aな + でした／じゃありませんでした",
+        "meaning_vi": "Kể lại trạng thái quá khứ. Bỏ な khi làm vị ngữ.",
+        "examples": [
+          {
+            "jp_text": "昨日の港は静かでした。",
+            "reading": "きのうのみなとはしずかでした。",
+            "meaning_vi": "Bến cảng hôm qua yên tĩnh."
+          }
+        ]
+      },
+      {
+        "pattern": "A と B と どちらが ～ですか",
+        "connection": "A と B と どちらが ～ですか",
+        "meaning_vi": "So sánh hai lựa chọn. Trả lời bằng N のほうが.",
+        "examples": [
+          {
+            "jp_text": "海と山とどちらが好きですか。山のほうが好きです。",
+            "reading": "うみとやまとどちらがすきですか。やまのほうがすきです。",
+            "meaning_vi": "Bạn thích biển hay núi hơn? Tôi thích núi hơn."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Mong muốn và gọi món",
+    "grammar": [
+      {
+        "pattern": "N が 欲しいです",
+        "meaning_vi": "Nói mình muốn có một món đồ hoặc hỏi người nghe muốn gì.",
+        "connection": "Vật mong muốn + が + 欲しいです. Dạng phủ định là 欲しくないです.",
+        "examples": [
+          {
+            "jp_text": "誕生日に新しい時計が欲しいです。",
+            "reading": "たんじょうびに あたらしい とけいが ほしいです。",
+            "meaning_vi": "Sinh nhật tôi muốn có một chiếc đồng hồ mới."
+          },
+          {
+            "jp_text": "今、どんなかばんが欲しいですか。",
+            "reading": "いま、どんな かばんが ほしいですか。",
+            "meaning_vi": "Bây giờ bạn muốn có chiếc túi như thế nào?"
+          }
+        ]
+      },
+      {
+        "pattern": "V たいです",
+        "meaning_vi": "Nói điều mình muốn làm. Cũng dùng để hỏi trực tiếp người đang nói chuyện.",
+        "connection": "Bỏ ます ở dạng lịch sự của động từ rồi thêm たいです.",
+        "examples": [
+          {
+            "jp_text": "休みの日に映画を見たいです。",
+            "reading": "やすみの ひに えいがを みたいです。",
+            "meaning_vi": "Ngày nghỉ tôi muốn xem phim."
+          },
+          {
+            "jp_text": "土曜日にどこへ行きたいですか。",
+            "reading": "どようびに どこへ いきたいですか。",
+            "meaning_vi": "Thứ Bảy bạn muốn đi đâu?"
+          }
+        ]
+      },
+      {
+        "pattern": "V dạng bỏ ます + に行きます",
+        "meaning_vi": "Nói mục đích của việc đi đến một nơi.",
+        "connection": "Nơi đến + へ／に + động từ bỏ ます + に行きます.",
+        "examples": [
+          {
+            "jp_text": "町へ服を買いに行きます。",
+            "reading": "まちへ ふくを かいに いきます。",
+            "meaning_vi": "Tôi ra phố mua quần áo."
+          },
+          {
+            "jp_text": "友達と海を見に行きます。",
+            "reading": "ともだちと うみを みに いきます。",
+            "meaning_vi": "Tôi đi ngắm biển với bạn."
+          }
+        ]
+      },
+      {
+        "pattern": "N にします",
+        "connection": "N にします",
+        "meaning_vi": "Chốt lựa chọn khi gọi món.",
+        "examples": [
+          {
+            "jp_text": "私は魚定食にします。",
+            "reading": "わたしはさかなていしょくにします。",
+            "meaning_vi": "Tôi chọn suất cơm cá."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Lời nhờ và đi taxi",
+    "grammar": [
+      {
+        "pattern": "V てください",
+        "meaning_vi": "Nhờ người khác thực hiện một việc hoặc đưa ra hướng dẫn lịch sự.",
+        "connection": "Động từ thể て + ください.",
+        "note": "Thể て của 書く là 書いて, của 開ける là 開けて.",
+        "examples": [
+          {
+            "jp_text": "ここに名前を書いてください。",
+            "reading": "ここに なまえを かいて ください。",
+            "meaning_vi": "Vui lòng viết tên vào đây."
+          },
+          {
+            "jp_text": "窓を開けてください。",
+            "reading": "まどを あけて ください。",
+            "meaning_vi": "Bạn mở cửa sổ giúp mình nhé."
+          }
+        ]
+      },
+      {
+        "pattern": "V ています",
+        "meaning_vi": "Nói việc đang diễn ra ngay lúc nói. Bài 15 sẽ học cách diễn tả trạng thái.",
+        "connection": "V thể て + います. Nhóm I: う・つ・る → って, む・ぶ・ぬ → んで, く → いて (行く → 行って), ぐ → いで, す → して. Nhóm II bỏ る thêm て. する → して, 来る → 来て（きて）.",
+        "examples": [
+          {
+            "jp_text": "父は台所で料理を作っています。",
+            "reading": "ちちは だいどころで りょうりを つくっています。",
+            "meaning_vi": "Bố tôi đang nấu ăn trong bếp."
+          }
+        ]
+      },
+      {
+        "pattern": "V ましょうか",
+        "meaning_vi": "Đề nghị làm giúp hoặc hỏi xem có cùng thực hiện một việc không.",
+        "connection": "Đổi ます thành ましょうか.",
+        "examples": [
+          {
+            "jp_text": "その箱を運びましょうか。",
+            "reading": "その はこを はこびましょうか。",
+            "meaning_vi": "Để tôi chuyển cái hộp đó giúp bạn nhé?"
+          },
+          {
+            "jp_text": "駅まで一緒に歩きましょうか。",
+            "reading": "えきまで いっしょに あるきましょうか。",
+            "meaning_vi": "Mình cùng đi bộ đến ga nhé?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Gia đình, công việc và sinh hoạt",
+    "grammar": [
+      {
+        "pattern": "V てもいいです",
+        "meaning_vi": "Cho phép làm. Thêm か để xin phép.",
+        "connection": "Động từ thể て + もいいです（か）.",
+        "examples": [
+          {
+            "jp_text": "この椅子に座ってもいいですか。",
+            "reading": "この いすに すわっても いいですか。",
+            "meaning_vi": "Tôi ngồi ghế này được không?"
+          },
+          {
+            "jp_text": "こちらの窓を開けてもいいです。",
+            "reading": "こちらの まどを あけても いいです。",
+            "meaning_vi": "Bạn có thể mở cửa sổ bên này."
+          }
+        ]
+      },
+      {
+        "pattern": "V てはいけません",
+        "meaning_vi": "Nói một việc bị cấm ở một địa điểm hoặc trong một tình huống.",
+        "connection": "Động từ thể て + はいけません.",
+        "examples": [
+          {
+            "jp_text": "この部屋で写真を撮ってはいけません。",
+            "reading": "この へやで しゃしんを とっては いけません。",
+            "meaning_vi": "Không được chụp ảnh trong phòng này."
+          },
+          {
+            "jp_text": "ここから入ってはいけません。",
+            "reading": "ここから はいっては いけません。",
+            "meaning_vi": "Không được đi vào từ lối này."
+          }
+        ]
+      },
+      {
+        "pattern": "まだ V ていません",
+        "meaning_vi": "Nói rằng tới thời điểm này việc vẫn chưa hoàn thành.",
+        "connection": "まだ + động từ thể て + いません.",
+        "examples": [
+          {
+            "jp_text": "その手紙はまだ読んでいません。",
+            "reading": "その てがみは まだ よんでいません。",
+            "meaning_vi": "Tôi vẫn chưa đọc lá thư đó."
+          },
+          {
+            "jp_text": "バスはまだ来ていません。",
+            "reading": "バスは まだ きていません。",
+            "meaning_vi": "Xe buýt vẫn chưa đến."
+          }
+        ]
+      },
+      {
+        "pattern": "V ています（trạng thái và nghề nghiệp）",
+        "connection": "V ています（trạng thái và nghề nghiệp）",
+        "meaning_vi": "Diễn tả kết quả còn duy trì hoặc công việc ổn định. Với 知っています, phủ định là 知りません.",
+        "examples": [
+          {
+            "jp_text": "父は銀行で働いています。",
+            "reading": "ちちはぎんこうではたらいています。",
+            "meaning_vi": "Bố tôi làm ở ngân hàng."
+          },
+          {
+            "jp_text": "弟は大阪に住んでいます。",
+            "reading": "おとうとは おおさかに すんでいます。",
+            "meaning_vi": "Em trai tôi đang sống ở Osaka."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Hành động nối tiếp và sử dụng máy",
+    "grammar": [
+      {
+        "pattern": "V てから",
+        "meaning_vi": "Nêu việc B xảy ra sau khi làm xong A hoặc tính từ lúc A xảy ra.",
+        "connection": "Động từ thể て + から + mệnh đề sau.",
+        "examples": [
+          {
+            "jp_text": "手を洗ってから、昼ご飯を食べます。",
+            "reading": "てを あらってから、ひるごはんを たべます。",
+            "meaning_vi": "Tôi rửa tay rồi mới ăn trưa."
+          },
+          {
+            "jp_text": "日本に来てから、日本語で日記を書いています。",
+            "reading": "にほんに きてから、にほんごで にっきを かいています。",
+            "meaning_vi": "Từ khi sang Nhật, tôi viết nhật ký bằng tiếng Nhật."
+          }
+        ]
+      },
+      {
+        "pattern": "Vて、Vて、V",
+        "connection": "Vて、Vて、V",
+        "meaning_vi": "Kể thao tác theo thứ tự. Động từ cuối quyết định thì của chuỗi.",
+        "examples": [
+          {
+            "jp_text": "カードを入れて、番号を押します。",
+            "reading": "かーどをいれて、ばんごうをおします。",
+            "meaning_vi": "Cho thẻ vào rồi bấm số."
+          }
+        ]
+      },
+      {
+        "pattern": "Aい → くて／Aな・N + で",
+        "connection": "Aい → くて／Aな・N + で",
+        "meaning_vi": "Nối đặc điểm cùng chiều. Bỏ い hoặc な trước khi nối.",
+        "examples": [
+          {
+            "jp_text": "この機械は小さくて便利です。",
+            "reading": "このきかいはちいさくてべんりです。",
+            "meaning_vi": "Máy này nhỏ và tiện."
+          }
+        ]
+      },
+      {
+        "pattern": "N₁ は N₂ が A",
+        "connection": "N₁ + は + N₂ が A",
+        "meaning_vi": "Nêu đặc điểm của một bộ phận thuộc chủ đề.",
+        "examples": [
+          {
+            "jp_text": "この携帯は画面が大きいです。",
+            "reading": "このけいたいはがめんがおおきいです。",
+            "meaning_vi": "Điện thoại này có màn hình lớn."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Sức khỏe và hướng dẫn",
+    "grammar": [
+      {
+        "pattern": "V ないでください",
+        "meaning_vi": "Nhờ hoặc yêu cầu người nghe đừng làm việc gì.",
+        "connection": "Động từ thể ない + でください.",
+        "examples": [
+          {
+            "jp_text": "この箱を開けないでください。",
+            "reading": "この はこを あけないで ください。",
+            "meaning_vi": "Vui lòng đừng mở hộp này."
+          },
+          {
+            "jp_text": "授業中に電話を使わないでください。",
+            "reading": "じゅぎょうちゅうに でんわを つかわないで ください。",
+            "meaning_vi": "Vui lòng đừng dùng điện thoại trong giờ học."
+          }
+        ],
+        "note": "Thể ない: nhóm I đổi âm cuối sang hàng あ (う → わ) rồi thêm ない. Nhóm II bỏ る thêm ない. する → しない, 来る → 来ない（こない）, ある → ない."
+      },
+      {
+        "pattern": "V なければなりません",
+        "meaning_vi": "Nêu việc bắt buộc bằng cách nói lịch sự.",
+        "connection": "Đổi đuôi ない thành なければなりません.",
+        "examples": [
+          {
+            "jp_text": "入る前に手を洗わなければなりません。",
+            "reading": "はいる まえに てを あらわなければ なりません。",
+            "meaning_vi": "Phải rửa tay trước khi vào."
+          },
+          {
+            "jp_text": "金曜日までに本を返さなければなりません。",
+            "reading": "きんようびまでに ほんを かえさなければ なりません。",
+            "meaning_vi": "Tôi phải trả sách chậm nhất vào thứ Sáu."
+          }
+        ]
+      },
+      {
+        "pattern": "V なくてもいいです",
+        "meaning_vi": "Nói rằng một việc không bắt buộc.",
+        "connection": "Đổi đuôi ない thành なくてもいいです.",
+        "examples": [
+          {
+            "jp_text": "靴を脱がなくてもいいです。",
+            "reading": "くつを ぬがなくても いいです。",
+            "meaning_vi": "Bạn không cần cởi giày."
+          },
+          {
+            "jp_text": "今日は名前を書かなくてもいいです。",
+            "reading": "きょうは なまえを かかなくても いいです。",
+            "meaning_vi": "Hôm nay bạn không cần viết tên."
+          }
+        ]
+      },
+      {
+        "pattern": "Thời hạn + までに + V",
+        "connection": "Thời hạn + までに + V",
+        "meaning_vi": "Hoàn thành trước hoặc đúng hạn. まで dùng cho hành động kéo dài.",
+        "examples": [
+          {
+            "jp_text": "金曜日までに来てください。",
+            "reading": "きんようびまでにきてください。",
+            "meaning_vi": "Hãy đến muộn nhất vào thứ Sáu."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Khả năng và sở thích",
+    "grammar": [
+      {
+        "pattern": "N ができます／V thể từ điển + ことができます",
+        "connection": "N ができます／V thể từ điển + ことができます",
+        "meaning_vi": "Nói khả năng. Danh từ nối thẳng với ができます, động từ cần こと.",
+        "examples": [
+          {
+            "jp_text": "妹は漢字を百字読むことができます。",
+            "reading": "いもうとはかんじをひゃくじよむことができます。",
+            "meaning_vi": "Em gái tôi đọc được một trăm chữ Hán."
+          }
+        ]
+      },
+      {
+        "pattern": "趣味は V thể từ điển + ことです",
+        "connection": "趣味は V thể từ điển + ことです",
+        "meaning_vi": "Danh từ hóa hoạt động để giới thiệu sở thích.",
+        "examples": [
+          {
+            "jp_text": "趣味は古い時計を集めることです。",
+            "reading": "しゅみはふるいとけいをあつめることです。",
+            "meaning_vi": "Sở thích của tôi là sưu tầm đồng hồ cổ."
+          }
+        ]
+      },
+      {
+        "pattern": "V る／N の + 前に",
+        "meaning_vi": "Đặt một việc trước một hành động hoặc sự kiện khác. Sau một khoảng thời gian, 前に có thể mang nghĩa cách đây.",
+        "connection": "V thể từ điển + 前に hoặc N + の前に. Khoảng thời gian + 前に không thêm の.",
+        "examples": [
+          {
+            "jp_text": "出かける前に天気を見ます。",
+            "reading": "でかける まえに てんきを みます。",
+            "meaning_vi": "Tôi xem thời tiết trước khi ra ngoài."
+          },
+          {
+            "jp_text": "授業の前に水を買いました。",
+            "reading": "じゅぎょうの まえに みずを かいました。",
+            "meaning_vi": "Tôi mua nước trước giờ học."
+          }
+        ]
+      },
+      {
+        "pattern": "なかなか ～ない",
+        "meaning_vi": "Việc mong đợi vẫn khó xảy ra hoặc mất lâu hơn dự kiến.",
+        "connection": "なかなか + động từ phủ định.",
+        "examples": [
+          {
+            "jp_text": "待ってもバスがなかなか来ません。",
+            "reading": "まっても バスが なかなか きません。",
+            "meaning_vi": "Đợi mãi mà xe buýt vẫn chưa đến."
+          },
+          {
+            "jp_text": "この漢字はなかなか覚えられません。",
+            "reading": "この かんじは なかなか おぼえられません。",
+            "meaning_vi": "Tôi mãi vẫn chưa nhớ được chữ kanji này."
+          }
+        ]
+      },
+      {
+        "pattern": "V のが + tính từ",
+        "meaning_vi": "Biến hành động thành một cụm có chức năng như danh từ. Dùng với sở thích, sở trường hoặc đặc điểm.",
+        "connection": "Động từ dạng thường + のが + tính từ.",
+        "examples": [
+          {
+            "jp_text": "妹は絵を描くのが好きです。",
+            "reading": "いもうとは えを かくのが すきです。",
+            "meaning_vi": "Em gái tôi thích vẽ tranh."
+          },
+          {
+            "jp_text": "友達は泳ぐのが上手です。",
+            "reading": "ともだちは およぐのが じょうずです。",
+            "meaning_vi": "Bạn tôi bơi giỏi."
+          }
+        ],
+        "note": "Mở rộng N5."
+      }
+    ]
+  },
+  {
+    "title": "Trải nghiệm và sự thay đổi",
+    "grammar": [
+      {
+        "pattern": "V たことがあります",
+        "meaning_vi": "Nói đã từng trải qua một việc trong quá khứ.",
+        "connection": "Động từ thể た + ことがあります.",
+        "examples": [
+          {
+            "jp_text": "京都で抹茶を飲んだことがあります。",
+            "reading": "きょうとで まっちゃを のんだ ことが あります。",
+            "meaning_vi": "Tôi từng uống trà matcha ở Kyoto."
+          },
+          {
+            "jp_text": "一人で山に登ったことがありますか。",
+            "reading": "ひとりで やまに のぼった ことが ありますか。",
+            "meaning_vi": "Bạn đã từng leo núi một mình chưa?"
+          }
+        ],
+        "note": "Chia như thể て rồi đổi て／で thành た／だ. Ví dụ 読んで → 読んだ."
+      },
+      {
+        "pattern": "V たり、V たりします",
+        "meaning_vi": "Kể một vài hoạt động tiêu biểu thay vì kể toàn bộ. Cũng dùng để nêu các trạng thái luân phiên.",
+        "connection": "Động từ thể た + り, lặp lại với mục tiếp theo rồi kết thúc bằng します／しました. Tính từ có dạng ～かったり／～だったり.",
+        "examples": [
+          {
+            "jp_text": "昨日は本を読んだり、音楽を聞いたりしました。",
+            "reading": "きのうは ほんを よんだり、おんがくを きいたり しました。",
+            "meaning_vi": "Hôm qua tôi đọc sách, nghe nhạc và làm vài việc khác."
+          },
+          {
+            "jp_text": "この部屋は暑かったり寒かったりします。",
+            "reading": "この へやは あつかったり さむかったり します。",
+            "meaning_vi": "Căn phòng này lúc nóng lúc lạnh."
+          }
+        ]
+      },
+      {
+        "pattern": "～く／～に なります",
+        "meaning_vi": "Diễn tả sự chuyển sang trạng thái hoặc vai trò mới.",
+        "connection": "Tính từ い đổi い thành く, tính từ な và danh từ thêm に, rồi dùng なります.",
+        "examples": [
+          {
+            "jp_text": "午後になると、部屋が暖かくなります。",
+            "reading": "ごごに なると、へやが あたたかく なります。",
+            "meaning_vi": "Đến chiều căn phòng trở nên ấm hơn."
+          },
+          {
+            "jp_text": "妹は来年、大学生になります。",
+            "reading": "いもうとは らいねん、だいがくせいに なります。",
+            "meaning_vi": "Năm sau em gái tôi sẽ trở thành sinh viên đại học."
+          }
+        ]
+      },
+      {
+        "pattern": "V た／N の + 後で",
+        "meaning_vi": "Đặt việc B ở thời điểm sau khi việc A kết thúc.",
+        "connection": "V thể た + 後で hoặc N + の後で.",
+        "examples": [
+          {
+            "jp_text": "宿題をした後で、友達に電話しました。",
+            "reading": "しゅくだいを した あとで、ともだちに でんわしました。",
+            "meaning_vi": "Sau khi làm bài tập, tôi gọi điện cho bạn."
+          },
+          {
+            "jp_text": "映画の後で、お茶を飲みました。",
+            "reading": "えいがの あとで、おちゃを のみました。",
+            "meaning_vi": "Sau buổi xem phim, tôi uống trà."
+          }
+        ],
+        "note": "Mở rộng N5."
+      },
+      {
+        "pattern": "V ることがあります",
+        "meaning_vi": "Nói đôi khi một việc vẫn xảy ra.",
+        "connection": "Động từ thể từ điển + ことがあります.",
+        "examples": [
+          {
+            "jp_text": "日曜日に自転車で海へ行くことがあります。",
+            "reading": "にちようびに じてんしゃで うみへ いく ことが あります。",
+            "meaning_vi": "Chủ nhật đôi khi tôi đi xe đạp ra biển."
+          },
+          {
+            "jp_text": "夜、家で映画を見ることがあります。",
+            "reading": "よる、いえで えいがを みる ことが あります。",
+            "meaning_vi": "Buổi tối đôi khi tôi xem phim ở nhà."
+          }
+        ],
+        "note": "Mở rộng N5."
+      },
+      {
+        "pattern": "V ないことがあります",
+        "meaning_vi": "Nói đôi lúc một việc không diễn ra. Có thể thêm か để hỏi về những lúc đó.",
+        "connection": "Động từ thể ない + ことがあります（か）.",
+        "examples": [
+          {
+            "jp_text": "忙しい日は昼ご飯を食べないことがあります。",
+            "reading": "いそがしい ひは ひるごはんを たべない ことが あります。",
+            "meaning_vi": "Vào ngày bận, có lúc tôi không ăn trưa."
+          },
+          {
+            "jp_text": "日曜日に家から出ないことがありますか。",
+            "reading": "にちようびに いえから でない ことが ありますか。",
+            "meaning_vi": "Có khi nào Chủ nhật bạn không ra khỏi nhà không?"
+          }
+        ],
+        "note": "Mở rộng N5."
+      }
+    ]
+  },
+  {
+    "title": "Hội thoại thân mật",
+    "grammar": [
+      {
+        "pattern": "V thể thường + ？",
+        "connection": "V thể thường + ？",
+        "meaning_vi": "Hỏi thân mật bằng giọng lên, thường bỏ か. Ví dụ 行く・行かない・行った・行かなかった.",
+        "examples": [
+          {
+            "jp_text": "もう昼ご飯を食べた？",
+            "reading": "もうひるごはんをたべた？",
+            "meaning_vi": "Ăn trưa chưa?"
+          }
+        ]
+      },
+      {
+        "pattern": "N／Aな + だ・Aい giữ い",
+        "connection": "N／Aな + だ・Aい giữ い",
+        "meaning_vi": "Khẳng định thân mật dùng だ sau danh từ và tính từ な. Khi hỏi thường bỏ だ. Không thêm だ sau tính từ い.",
+        "examples": [
+          {
+            "jp_text": "今日は休みだ。外は暑い。",
+            "reading": "きょうはやすみだ。そとはあつい。",
+            "meaning_vi": "Hôm nay được nghỉ. Bên ngoài nóng quá."
+          }
+        ]
+      },
+      {
+        "pattern": "V ないといけない",
+        "meaning_vi": "Nêu một việc cần làm, thường gặp trong hội thoại. Dạng lịch sự là ないといけません.",
+        "connection": "Động từ thể ない + といけない.",
+        "examples": [
+          {
+            "jp_text": "もう駅へ行かないといけない。",
+            "reading": "もう えきへ いかないと いけない。",
+            "meaning_vi": "Giờ tôi phải đi ra ga rồi."
+          },
+          {
+            "jp_text": "明日は六時に起きないといけません。",
+            "reading": "あしたは ろくじに おきないと いけません。",
+            "meaning_vi": "Mai tôi phải dậy lúc sáu giờ."
+          }
+        ],
+        "note": "Mở rộng N5."
+      },
+      {
+        "pattern": "V なくちゃいけない",
+        "meaning_vi": "Cách nói thân mật về việc phải làm, rút từ なくてはいけない.",
+        "connection": "Đổi đuôi ない thành なくちゃいけない.",
+        "examples": [
+          {
+            "jp_text": "もう帰らなくちゃいけない。",
+            "reading": "もう かえらなくちゃ いけない。",
+            "meaning_vi": "Giờ mình phải về rồi."
+          },
+          {
+            "jp_text": "夕方までに宿題をしなくちゃいけない。",
+            "reading": "ゆうがたまでに しゅくだいを しなくちゃ いけない。",
+            "meaning_vi": "Mình phải làm bài tập xong trước chiều tối."
+          }
+        ],
+        "note": "Mở rộng N5."
+      }
+    ]
+  },
+  {
+    "title": "Ý kiến và sự kiện",
+    "grammar": [
+      {
+        "pattern": "～と思います",
+        "meaning_vi": "Nêu ý kiến hoặc dự đoán của mình. と đánh dấu nội dung được nghĩ đến.",
+        "connection": "Mệnh đề dạng thường + と思います. Giữ だ sau danh từ và tính từ な ở dạng khẳng định hiện tại.",
+        "examples": [
+          {
+            "jp_text": "今日は店が早く閉まると思います。",
+            "reading": "きょうは みせが はやく しまると おもいます。",
+            "meaning_vi": "Tôi nghĩ hôm nay cửa hàng sẽ đóng sớm."
+          },
+          {
+            "jp_text": "この町は静かだと思います。",
+            "reading": "この まちは しずかだと おもいます。",
+            "meaning_vi": "Tôi nghĩ thị trấn này yên tĩnh."
+          }
+        ]
+      },
+      {
+        "pattern": "～と言います",
+        "meaning_vi": "Thuật lại lời nói. Lời dẫn trực tiếp đặt trong ngoặc kiểu Nhật. Lời gián tiếp thường dùng thể thông thường.",
+        "connection": "「Lời nói trực tiếp」+ と言います hoặc mệnh đề dạng thường + と言います.",
+        "examples": [
+          {
+            "jp_text": "先生は「また明日」と言いました。",
+            "reading": "せんせいは「また あした」と いいました。",
+            "meaning_vi": "Thầy nói “Hẹn gặp lại ngày mai”."
+          },
+          {
+            "jp_text": "姉は明日来ると言いました。",
+            "reading": "あねは あした くると いいました。",
+            "meaning_vi": "Chị tôi nói ngày mai sẽ đến."
+          }
+        ]
+      },
+      {
+        "pattern": "～でしょう？",
+        "meaning_vi": "Hỏi để người nghe xác nhận điều người nói dự đoán hoặc cho là hai bên cùng biết. Thường lên giọng ở cuối.",
+        "connection": "Mệnh đề dạng thường + でしょう？. Với danh từ và tính từ な, bỏ だ trước でしょう.",
+        "examples": [
+          {
+            "jp_text": "この道でいいでしょう？",
+            "reading": "この みちで いいでしょう？",
+            "meaning_vi": "Đi đường này được, đúng không?"
+          },
+          {
+            "jp_text": "あの建物は駅でしょう？",
+            "reading": "あの たてものは えきでしょう？",
+            "meaning_vi": "Tòa nhà kia là nhà ga, phải không?"
+          }
+        ]
+      },
+      {
+        "pattern": "たぶん ～でしょう",
+        "meaning_vi": "Đưa ra dự đoán với sắc thái có lẽ, thường đọc xuống giọng khi kết thúc câu kể.",
+        "connection": "たぶん + mệnh đề dạng thường + でしょう. Với danh từ và tính từ な, bỏ だ.",
+        "examples": [
+          {
+            "jp_text": "たぶん午後は晴れるでしょう。",
+            "reading": "たぶん ごごは はれるでしょう。",
+            "meaning_vi": "Có lẽ buổi chiều trời sẽ nắng."
+          },
+          {
+            "jp_text": "あの店はたぶん休みでしょう。",
+            "reading": "あの みせは たぶん やすみでしょう。",
+            "meaning_vi": "Có lẽ cửa hàng kia nghỉ."
+          }
+        ],
+        "note": "Mở rộng N5."
+      }
+    ]
+  },
+  {
+    "title": "Trang phục và nhà ở",
+    "grammar": [
+      {
+        "pattern": "Mệnh đề thể thường + N",
+        "connection": "Mệnh đề thể thường + N",
+        "meaning_vi": "Đặt mệnh đề trước danh từ được bổ nghĩa. Chủ ngữ bên trong thường dùng が.",
+        "examples": [
+          {
+            "jp_text": "これは母が作った服です。",
+            "reading": "これはははがつくったふくです。",
+            "meaning_vi": "Đây là bộ đồ mẹ tôi may."
+          }
+        ]
+      },
+      {
+        "pattern": "V thể từ điển + 時間／約束／用事 がある",
+        "connection": "V thể từ điển + 時間／約束／用事 がある",
+        "meaning_vi": "Nêu thời gian, cuộc hẹn hoặc việc cần làm bằng hành động cụ thể.",
+        "examples": [
+          {
+            "jp_text": "今日は部屋を見る約束があります。",
+            "reading": "きょうはへやをみるやくそくがあります。",
+            "meaning_vi": "Hôm nay tôi có hẹn xem phòng."
+          }
+        ]
+      },
+      {
+        "pattern": "Vている + N は ～です",
+        "connection": "Vている + N + は + ～です",
+        "meaning_vi": "Nhận diện người qua trang phục hoặc trạng thái quan sát được.",
+        "examples": [
+          {
+            "jp_text": "帽子をかぶっている人は兄です。",
+            "reading": "ぼうしをかぶっているひとはあにです。",
+            "meaning_vi": "Người đội mũ là anh tôi."
+          }
+        ]
+      },
+      {
+        "pattern": "Mệnh đề のは",
+        "meaning_vi": "Đưa một hành động hay sự việc lên làm chủ đề. Dạng A のは B です cũng dùng để nêu rõ người, nơi hoặc thời gian.",
+        "connection": "Mệnh đề dạng thường + のは + nhận xét hoặc thông tin xác định.",
+        "examples": [
+          {
+            "jp_text": "家族と料理をするのは楽しいです。",
+            "reading": "かぞくと りょうりを するのは たのしいです。",
+            "meaning_vi": "Nấu ăn cùng gia đình rất vui."
+          },
+          {
+            "jp_text": "駅に着いたのは七時です。",
+            "reading": "えきに ついたのは しちじです。",
+            "meaning_vi": "Lúc tôi tới ga là bảy giờ."
+          }
+        ],
+        "note": "Mở rộng N5."
+      },
+      {
+        "pattern": "Mệnh đề のを + V",
+        "meaning_vi": "Biến hành động hoặc sự việc thành đối tượng của động từ như 忘れる hay 知っている.",
+        "connection": "Động từ thể từ điển + のを忘れる, hoặc mệnh đề dạng thường + のを知っている.",
+        "examples": [
+          {
+            "jp_text": "牛乳を買うのを忘れました。",
+            "reading": "ぎゅうにゅうを かうのを わすれました。",
+            "meaning_vi": "Tôi quên mua sữa."
+          },
+          {
+            "jp_text": "明日店が休みなのを知っていますか。",
+            "reading": "あした みせが やすみなのを しっていますか。",
+            "meaning_vi": "Bạn có biết ngày mai cửa hàng nghỉ không?"
+          }
+        ],
+        "note": "Mở rộng N5."
+      }
+    ]
+  },
+  {
+    "title": "Chỉ đường và sử dụng dịch vụ",
+    "grammar": [
+      {
+        "pattern": "～とき",
+        "meaning_vi": "Nêu thời điểm hoặc hoàn cảnh. Vるとき thường đặt việc B trước khi A hoàn tất. Vたとき đặt việc B khi A đã xảy ra.",
+        "connection": "V dạng thường hoặc tính từ い + とき. Tính từ な + なとき, danh từ + のとき.",
+        "examples": [
+          {
+            "jp_text": "家を出るとき、電気を消します。",
+            "reading": "いえを でる とき、でんきを けします。",
+            "meaning_vi": "Trước lúc ra khỏi nhà, tôi tắt đèn."
+          },
+          {
+            "jp_text": "家に着いたとき、電話が鳴りました。",
+            "reading": "いえに ついた とき、でんわが なりました。",
+            "meaning_vi": "Lúc tôi vừa về tới nhà, điện thoại reo."
+          }
+        ]
+      },
+      {
+        "pattern": "V thể từ điển + と、kết quả",
+        "connection": "V thể từ điển + と、kết quả",
+        "meaning_vi": "Chỉ kết quả tự nhiên, thao tác máy hoặc chỉ đường. Tránh dùng vế sau để ra lệnh.",
+        "examples": [
+          {
+            "jp_text": "この角を曲がると、橋があります。",
+            "reading": "このかどをまがると、はしがあります。",
+            "meaning_vi": "Rẽ ở góc này sẽ thấy cây cầu."
+          }
+        ]
+      },
+      {
+        "pattern": "N chỉ lộ trình + を + V di chuyển",
+        "connection": "N chỉ lộ trình + を + V di chuyển",
+        "meaning_vi": "Đánh dấu nơi đi qua với 渡る, 通る hoặc 歩く.",
+        "examples": [
+          {
+            "jp_text": "この橋を渡ってください。",
+            "reading": "このはしをわたってください。",
+            "meaning_vi": "Hãy đi qua cây cầu này."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Giúp đỡ và cảm ơn",
+    "grammar": [
+      {
+        "pattern": "Người cho は tôi／người nhà に N をくれます",
+        "connection": "Người cho + は + tôi／người nhà に N をくれます",
+        "meaning_vi": "Nhìn từ phía mình khi người khác tặng đồ cho mình hoặc người thân.",
+        "examples": [
+          {
+            "jp_text": "友達が妹に花をくれました。",
+            "reading": "ともだちがいもうとにはなをくれました。",
+            "meaning_vi": "Bạn tôi tặng hoa cho em gái tôi."
+          }
+        ]
+      },
+      {
+        "pattern": "Vてあげます",
+        "connection": "Vてあげます",
+        "meaning_vi": "Chủ ngữ làm giúp người khác. Tránh nói trực tiếp với cấp trên vì dễ tạo cảm giác ban ơn.",
+        "examples": [
+          {
+            "jp_text": "弟に地図を描いてあげました。",
+            "reading": "おとうとにちずをかいてあげました。",
+            "meaning_vi": "Tôi vẽ bản đồ giúp em trai."
+          }
+        ]
+      },
+      {
+        "pattern": "Vてもらいます",
+        "connection": "Vてもらいます",
+        "meaning_vi": "Người được giúp làm chủ ngữ, người giúp đi với に.",
+        "examples": [
+          {
+            "jp_text": "私は友達に荷物を運んでもらいました。",
+            "reading": "わたしはともだちににもつをはこんでもらいました。",
+            "meaning_vi": "Tôi được bạn chuyển hành lý giúp."
+          }
+        ]
+      },
+      {
+        "pattern": "Vてくれます",
+        "connection": "Vてくれます",
+        "meaning_vi": "Người giúp làm chủ ngữ. Người nói thể hiện sự biết ơn.",
+        "examples": [
+          {
+            "jp_text": "隣の人が道を教えてくれました。",
+            "reading": "となりのひとがみちをおしえてくれました。",
+            "meaning_vi": "Người bên cạnh đã chỉ đường giúp tôi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Điều kiện và lời chia tay",
+    "grammar": [
+      {
+        "pattern": "Thể quá khứ thường + ら",
+        "connection": "Thể quá khứ thường + ら",
+        "meaning_vi": "Nêu giả thiết. Dùng Vたら, Aかったら, N／Aな + だったら. Có thể thêm もし.",
+        "examples": [
+          {
+            "jp_text": "もし雨だったら、家で会いましょう。",
+            "reading": "もしあめだったら、いえであいましょう。",
+            "meaning_vi": "Nếu trời mưa thì gặp nhau ở nhà nhé."
+          }
+        ]
+      },
+      {
+        "pattern": "Vたら、hành động tiếp theo",
+        "connection": "Vたら、hành động tiếp theo",
+        "meaning_vi": "Khi việc đầu chắc chắn xảy ra, たら chỉ thời điểm sau khi việc ấy hoàn tất.",
+        "examples": [
+          {
+            "jp_text": "国に帰ったら、手紙を書きます。",
+            "reading": "くににかえったら、てがみをかきます。",
+            "meaning_vi": "Khi về nước tôi sẽ viết thư."
+          }
+        ]
+      },
+      {
+        "pattern": "～ても、～ない",
+        "meaning_vi": "Nêu điều kiện trái dự đoán mà quyết định vẫn giữ nguyên. Vế sau có thể khẳng định.",
+        "connection": "Vても／Aくても／N・Aなでも",
+        "examples": [
+          {
+            "jp_text": "近くても、今日は行きません。",
+            "reading": "ちかくても、きょうは いきません。",
+            "meaning_vi": "Dù gần, hôm nay tôi cũng không đi."
+          },
+          {
+            "jp_text": "何度聞いても、名前が分かりません。",
+            "reading": "なんど きいても、なまえが わかりません。",
+            "meaning_vi": "Dù nghe nhiều lần, tôi vẫn không hiểu tên là gì."
+          },
+          {
+            "jp_text": "遠くても、会いに行きます。",
+            "reading": "とおくても、あいにいきます。",
+            "meaning_vi": "Dù xa tôi vẫn sẽ đến gặp bạn."
+          }
+        ],
+        "note": "Vế sau phủ định nhấn mạnh điều vẫn không xảy ra."
+      }
+    ]
+  }
+]

@@ -1,0 +1,476 @@
+{
+  "level": "N5",
+  "title": "Thi thử N5 · Ôn tập Minna I",
+  "description": "Đề mẫu rút gọn gồm 30 câu tự soạn theo Minna I. Ba phần tính giờ riêng gồm Chữ và Từ vựng (10 câu), Ngữ pháp và Đọc hiểu (12 câu), Nghe hiểu (8 câu). Điểm quy đổi dùng để luyện tập.",
+  "parts": [
+    {
+      "section": "vocabulary",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 1,
+      "type": "vocabulary",
+      "instruction": "Chọn cách đọc của từ trong dấu 「 」.",
+      "questions": [
+        {
+          "content": "「毎朝」六時に起きます。",
+          "options": [
+            "まいあさ",
+            "まいばん",
+            "まえあさ",
+            "まいあす"
+          ],
+          "correct_option": 1,
+          "explanation": "毎朝 (まいあさ) nghĩa là mỗi sáng."
+        },
+        {
+          "content": "きのう、「電車」で学校へ行きました。",
+          "options": [
+            "てんしゃ",
+            "でんさ",
+            "でんしょ",
+            "でんしゃ"
+          ],
+          "correct_option": 4,
+          "explanation": "電車 (でんしゃ) nghĩa là tàu điện."
+        },
+        {
+          "content": "「入口」はあちらです。",
+          "options": [
+            "はいりくち",
+            "いりくち",
+            "いりぐち",
+            "でぐち"
+          ],
+          "correct_option": 3,
+          "explanation": "入口 (いりぐち) nghĩa là lối vào."
+        }
+      ]
+    },
+    {
+      "section": "vocabulary",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 2,
+      "type": "vocabulary",
+      "instruction": "Chọn cách viết đúng của từ trong dấu 「 」.",
+      "questions": [
+        {
+          "content": "夏は「みず」をたくさん飲みます。",
+          "options": [
+            "木",
+            "火",
+            "川",
+            "水"
+          ],
+          "correct_option": 4,
+          "explanation": "水 đọc là みず, nghĩa là nước."
+        },
+        {
+          "content": "妹は「らいげつ」、日本へ行きます。",
+          "options": [
+            "今月",
+            "来年",
+            "来月",
+            "毎月"
+          ],
+          "correct_option": 3,
+          "explanation": "来月 (らいげつ) nghĩa là tháng sau."
+        },
+        {
+          "content": "「やま」の近くに小さい町があります。",
+          "options": [
+            "田",
+            "山",
+            "上",
+            "土"
+          ],
+          "correct_option": 2,
+          "explanation": "山 (やま) nghĩa là núi."
+        }
+      ]
+    },
+    {
+      "section": "vocabulary",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 3,
+      "type": "vocabulary",
+      "instruction": "Chọn từ phù hợp với ngữ cảnh.",
+      "questions": [
+        {
+          "content": "雨が降っていますから、（　）を持って行きます。",
+          "options": [
+            "切手",
+            "辞書",
+            "傘",
+            "写真"
+          ],
+          "correct_option": 3,
+          "explanation": "傘 là ô, phù hợp khi trời mưa."
+        },
+        {
+          "content": "この箱はとても（　）です。一人では持てません。",
+          "options": [
+            "安い",
+            "重い",
+            "明るい",
+            "若い"
+          ],
+          "correct_option": 2,
+          "explanation": "重い là nặng. Vế sau nói một mình không mang nổi."
+        }
+      ]
+    },
+    {
+      "section": "vocabulary",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 4,
+      "type": "vocabulary",
+      "instruction": "Chọn câu gần nghĩa nhất.",
+      "questions": [
+        {
+          "content": "この仕事は「かんたん」です。",
+          "options": [
+            "この仕事はむずかしくないです。",
+            "この仕事は長いです。",
+            "この仕事は楽しくないです。",
+            "この仕事は新しいです。"
+          ],
+          "correct_option": 1,
+          "explanation": "簡単 là đơn giản, gần nghĩa với むずかしくない."
+        },
+        {
+          "content": "「あしたの朝」また電話します。",
+          "options": [
+            "今日の夜に、また電話します。",
+            "きのうの朝に、また電話しました。",
+            "今日の朝に、また電話します。",
+            "今日の次の日の朝に、また電話します。"
+          ],
+          "correct_option": 4,
+          "explanation": "あした là ngày ngay sau hôm nay."
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 1,
+      "type": "grammar",
+      "instruction": "Chọn cấu trúc phù hợp với câu.",
+      "questions": [
+        {
+          "content": "きのう、友達（　）いっしょに昼ご飯を食べました。",
+          "options": [
+            "を",
+            "が",
+            "と",
+            "に"
+          ],
+          "correct_option": 3,
+          "explanation": "Trợ từ と chỉ người cùng thực hiện hành động."
+        },
+        {
+          "content": "田中さんは今、駅でバスを（　）。",
+          "options": [
+            "待ちがあります",
+            "待っています",
+            "待ちてあります",
+            "待ちがします"
+          ],
+          "correct_option": 2,
+          "explanation": "待つ → 待って. ～ています diễn tả việc đang diễn ra."
+        },
+        {
+          "content": "わたしは車を（　）ことができます。",
+          "options": [
+            "運転する",
+            "運転して",
+            "運転します",
+            "運転したい"
+          ],
+          "correct_option": 1,
+          "explanation": "Dùng thể từ điển trước ことができます."
+        },
+        {
+          "content": "この部屋でたばこを吸って（　）。入口に「禁煙」と書いてあります。",
+          "options": [
+            "もいいです",
+            "はどうですか",
+            "はあります",
+            "はいけません"
+          ],
+          "correct_option": 4,
+          "explanation": "～てはいけません diễn tả điều bị cấm."
+        },
+        {
+          "content": "この町は静か（　）、きれいです。",
+          "options": [
+            "くて",
+            "な",
+            "で",
+            "の"
+          ],
+          "correct_option": 3,
+          "explanation": "Tính từ な dùng で khi nối hai đặc điểm."
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 2,
+      "type": "grammar",
+      "instruction": "Sắp xếp bốn mảnh rồi chọn mảnh đứng ở vị trí ★.",
+      "questions": [
+        {
+          "content": "わたしの家は ［　］［　］［★］［　］ です。",
+          "options": [
+            "駅",
+            "から",
+            "ぐらい",
+            "十分"
+          ],
+          "correct_option": 4,
+          "explanation": "Thứ tự là 駅／から／十分／ぐらい. Nhà cách ga khoảng mười phút."
+        },
+        {
+          "content": "電車に ［　］［★］［　］［　］。",
+          "options": [
+            "乗る",
+            "切符を",
+            "前に",
+            "買います"
+          ],
+          "correct_option": 3,
+          "explanation": "Thứ tự là 乗る／前に／切符を／買います. Mua vé trước khi lên tàu."
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 3,
+      "type": "grammar",
+      "instruction": "Đọc đoạn văn rồi chọn từ cho chỗ trống.",
+      "questions": [
+        {
+          "content": "［１］に何を入れますか。",
+          "options": [
+            "でも",
+            "そして",
+            "まだ",
+            "どこ"
+          ],
+          "correct_option": 2,
+          "explanation": "そして nối hai việc theo thứ tự, mua rau rồi về nhà.",
+          "passage": "土曜日に友達とスーパーに行きました。野菜を買いました。［１］、家に帰って、一緒にカレーを作りました。"
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 4,
+      "type": "reading",
+      "instruction": "Đọc lời nhắn rồi trả lời.",
+      "questions": [
+        {
+          "content": "ミンさんは、明日どこで待ちますか。",
+          "options": [
+            "駅の西口",
+            "友達の家",
+            "駅の東口",
+            "図書館の入口"
+          ],
+          "correct_option": 3,
+          "explanation": "Lời nhắn đổi chỗ hẹn từ cửa Tây sang cửa Đông.",
+          "passage": "ミンさんへ\n明日は十時に駅で会いましょう。西口の店の前は人が多いですから、東口で待っていてください。\nゆき"
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 5,
+      "type": "reading",
+      "instruction": "Đọc đoạn văn rồi trả lời.",
+      "questions": [
+        {
+          "content": "りなさんは土曜日の午前中、何をしましたか。",
+          "options": [
+            "友達と映画を見ました。",
+            "うちで晩ご飯を作りました。",
+            "図書館でパンを食べました。",
+            "図書館で日本語を勉強しました。"
+          ],
+          "correct_option": 4,
+          "explanation": "Buổi sáng Rina học tiếng Nhật ở thư viện.",
+          "passage": "土曜日、りなさんは朝九時に図書館に行きました。午前中はそこで日本語を勉強しました。昼は公園で友達に会って、一緒にパンを食べました。午後は映画を見ました。夕方、うちに帰って晩ご飯を作りました。"
+        },
+        {
+          "content": "りなさんはどこでパンを食べましたか。",
+          "options": [
+            "図書館",
+            "映画館",
+            "公園",
+            "うち"
+          ],
+          "correct_option": 3,
+          "explanation": "Rina gặp bạn ở công viên rồi ăn bánh mì tại đó.",
+          "passage": "土曜日、りなさんは朝九時に図書館に行きました。午前中はそこで日本語を勉強しました。昼は公園で友達に会って、一緒にパンを食べました。午後は映画を見ました。夕方、うちに帰って晩ご飯を作りました。"
+        }
+      ]
+    },
+    {
+      "section": "grammar_reading",
+      "score_group": "language_knowledge_reading",
+      "mondai_no": 6,
+      "type": "reading",
+      "instruction": "Đọc thông báo rồi chọn thông tin phù hợp.",
+      "questions": [
+        {
+          "content": "日曜日の午後三時に、新しい本を借りたいです。図書館に入ることができますか。",
+          "options": [
+            "いいえ、日曜日は休みです。",
+            "はい、できます。",
+            "いいえ、午後二時に閉まります。",
+            "いいえ、日曜日は本を返すだけです。"
+          ],
+          "correct_option": 2,
+          "explanation": "Chủ nhật thư viện mở từ 10 giờ đến 16 giờ, nên có thể vào lúc 15 giờ.",
+          "passage": "さくら図書館\n火曜日～金曜日　午前九時～午後七時\n土曜日・日曜日　午前十時～午後四時\n月曜日　休み\n本は一人三冊まで借りることができます。"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 1,
+      "type": "listening",
+      "instruction": "Nghe hội thoại rồi chọn việc cần làm.",
+      "questions": [
+        {
+          "content": "男の人は何を買いますか。",
+          "options": [
+            "パン",
+            "卵",
+            "牛乳",
+            "りんご"
+          ],
+          "correct_option": 3,
+          "explanation": "Cô ấy nói パンと卵があります。牛乳を買ってください。 Cần mua sữa.",
+          "audio_path": "01.m4a"
+        },
+        {
+          "content": "女の人は最初にどこへ行きますか。",
+          "options": [
+            "駅",
+            "郵便局",
+            "銀行",
+            "図書館"
+          ],
+          "correct_option": 2,
+          "explanation": "Cô ấy sẽ đến bưu điện trước rồi mới đến ngân hàng.",
+          "audio_path": "02.m4a"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 2,
+      "type": "listening",
+      "instruction": "Nghe rồi chọn thông tin chính xác.",
+      "questions": [
+        {
+          "content": "二人は何時に会いますか。",
+          "options": [
+            "午後二時",
+            "午前十時",
+            "午後一時",
+            "午後三時"
+          ],
+          "correct_option": 1,
+          "explanation": "Hai người chốt giờ gặp bằng câu じゃあ、午後二時に会いましょう。",
+          "audio_path": "03.m4a"
+        },
+        {
+          "content": "かさはいくらですか。",
+          "options": [
+            "六百円",
+            "七百円",
+            "九百円",
+            "八百円"
+          ],
+          "correct_option": 4,
+          "explanation": "Giá của chiếc ô trong thông báo là 八百円, 800 yên.",
+          "audio_path": "04.m4a"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 3,
+      "type": "listening",
+      "instruction": "Nghe tình huống rồi chọn cách nói phù hợp.",
+      "questions": [
+        {
+          "content": "何と言いますか。",
+          "options": [
+            "お水を飲みました。",
+            "水はどこで売っていますか。",
+            "すみません、水をください。",
+            "水は要りません。"
+          ],
+          "correct_option": 3,
+          "explanation": "Ở quán ăn và muốn xin nước, dùng 水をください.",
+          "audio_path": "05.m4a"
+        },
+        {
+          "content": "何と言いますか。",
+          "options": [
+            "トイレは二階にあります。",
+            "すみません、トイレはどこですか。",
+            "ちょっと待ってください。",
+            "トイレに行きませんでした。"
+          ],
+          "correct_option": 2,
+          "explanation": "どこですか dùng để hỏi vị trí.",
+          "audio_path": "06.m4a"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 4,
+      "type": "listening",
+      "instruction": "Nghe một câu rồi chọn lời đáp tự nhiên.",
+      "questions": [
+        {
+          "content": "何と答えますか。",
+          "options": [
+            "ええ、いいですね。",
+            "ええ、朝六時に起きます。",
+            "いいえ、百円です。",
+            "ここにありません。"
+          ],
+          "correct_option": 1,
+          "explanation": "Câu nghe: 一緒に昼ご飯を食べませんか。 Đây là lời mời.",
+          "audio_path": "07.m4a"
+        },
+        {
+          "content": "何と答えますか。",
+          "options": [
+            "はい、毎日です。",
+            "いいえ、三人です。",
+            "あした行きます。",
+            "はい、どうぞ。"
+          ],
+          "correct_option": 4,
+          "explanation": "Câu nghe: この椅子に座ってもいいですか。 はい、どうぞ là lời cho phép.",
+          "audio_path": "08.m4a"
+        }
+      ]
+    }
+  ]
+}

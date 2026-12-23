@@ -46,23 +46,42 @@ class LessonImporter
                 $lesson->vocabularies()->create([...$word, 'sort_order' => $index + 1]);
             }
 
-            foreach ($data['kanji'] ?? [] as $index => $entry) {
-                $kanji = $lesson->kanjis()->create([
-                    ...Arr::except($entry, ['on_readings', 'kun_readings', 'words']),
-                    'sort_order' => $index + 1,
-                ]);
-
-                foreach (KanjiReadingType::cases() as $type) {
-                    foreach ($entry[$type->value.'_readings'] ?? [] as $readingIndex => $reading) {
-                        $kanji->readings()->create(['type' => $type, 'reading' => $reading, 'sort_order' => $readingIndex + 1]);
-                    }
-                }
-
-                $kanji->words()->createMany($entry['words'] ?? []);
-            }
+            $this->insertKanji($lesson, $data['kanji'] ?? [], 0);
 
             return $lesson->id;
         }, attempts: 3);
+    }
+
+    public function appendMissingKanji(Lesson $lesson, array $entries): void
+    {
+        $rules = Arr::where($this->rules(), fn ($rule, $key) => $key === 'kanji' || str_starts_with($key, 'kanji.'));
+        $validated = Validator::make(['kanji' => $entries], $rules)->validate();
+        $current = $lesson->kanjis()->get(['character', 'sort_order']);
+        $characters = $current->pluck('character')->all();
+        $missing = array_filter(
+            $validated['kanji'],
+            fn (array $entry) => ! in_array($entry['character'], $characters, true),
+        );
+
+        $this->insertKanji($lesson, $missing, (int) $current->max('sort_order'));
+    }
+
+    private function insertKanji(Lesson $lesson, array $entries, int $sortOrder): void
+    {
+        foreach ($entries as $entry) {
+            $kanji = $lesson->kanjis()->create([
+                ...Arr::except($entry, ['on_readings', 'kun_readings', 'words']),
+                'sort_order' => ++$sortOrder,
+            ]);
+
+            foreach (KanjiReadingType::cases() as $type) {
+                foreach ($entry[$type->value.'_readings'] ?? [] as $readingIndex => $reading) {
+                    $kanji->readings()->create(['type' => $type, 'reading' => $reading, 'sort_order' => $readingIndex + 1]);
+                }
+            }
+
+            $kanji->words()->createMany($entry['words'] ?? []);
+        }
     }
 
     public function appendMissingGrammar(Lesson $lesson, array $points): void

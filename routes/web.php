@@ -6,15 +6,33 @@ use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\Study\BookController;
 use App\Http\Controllers\Study\LessonController;
 use App\Http\Controllers\Study\LevelController;
+use App\Http\Controllers\Study\MinnaController;
+use App\Models\Book;
 use Illuminate\Support\Facades\Route;
+use Inertia\Middleware;
 
 Route::view('/', 'dashboard');
 Route::view('/dashboard', 'dashboard')->name('dashboard');
 
-Route::get('/levels', [LevelController::class, 'index'])->name('study.levels.index');
-Route::get('/levels/{level}', [LevelController::class, 'show'])->whereNumber('level')->name('study.levels.show');
-Route::get('/books/{book}', [BookController::class, 'show'])->whereNumber('book')->name('study.books.show');
-Route::get('/lessons/{lesson}', [LessonController::class, 'show'])->whereNumber('lesson')->name('study.lessons.show');
+Route::middleware(Middleware::class)->group(function () {
+    Route::get('/levels', [LevelController::class, 'index'])->name('study.levels.index');
+    Route::get('/levels/{level}', [LevelController::class, 'show'])->whereNumber('level')->name('study.levels.show');
+    Route::get('/books/{book}', [BookController::class, 'show'])->whereNumber('book')->name('study.books.show');
+    Route::get('/lessons/{lesson}', [LessonController::class, 'show'])->whereNumber('lesson')->name('study.lessons.show');
+
+    Route::get('/study/n3/vocab', [BookController::class, 'somatome'])->name('study.n3.somatome');
+    Route::get('/study/n3', [MinnaController::class, 'index'])->defaults('courseLevel', 'N3')->name('study.n3.index');
+    Route::get('/study/n3/{number}/{tab?}', [MinnaController::class, 'show'])
+        ->whereNumber('number')->whereIn('tab', array_keys(Book::N3_COURSE_BOOK_CODES))
+        ->defaults('tab', 'grammar')->defaults('courseLevel', 'N3')->name('study.n3.show');
+    Route::get('/minna', [MinnaController::class, 'index'])->name('study.minna.index');
+    Route::get('/minna/n4', [MinnaController::class, 'index'])->defaults('courseLevel', 'N4')->name('study.minna.n4.index');
+    Route::get('/minna/n4/{number}/{tab?}', [MinnaController::class, 'show'])
+        ->whereNumber('number')->whereIn('tab', array_keys(Book::N4_MINNA_BOOK_CODES))
+        ->defaults('tab', 'grammar')->defaults('courseLevel', 'N4')->name('study.minna.n4.show');
+    Route::get('/minna/{number}/{tab?}', [MinnaController::class, 'show'])
+        ->whereNumber('number')->whereIn('tab', array_keys(Book::N5_MINNA_BOOK_CODES))->name('study.minna.show');
+});
 
 Route::get('/exams', [ExamController::class, 'index'])->name('exams.index');
 Route::get('/exams/{exam}', [ExamController::class, 'show'])->whereNumber('exam')->name('exams.show');
@@ -35,6 +53,16 @@ Route::middleware('auth')->group(function () {
         ->whereNumber('attempt')->name('attempts.review');
     Route::get('/attempts/{attempt}', [AttemptController::class, 'show'])
         ->whereNumber('attempt')->name('attempts.show');
+
+    Route::post('/study/n3/{number}/{tab}/complete', [MinnaController::class, 'complete'])
+        ->whereNumber('number')->whereIn('tab', array_keys(Book::N3_COURSE_BOOK_CODES))
+        ->defaults('courseLevel', 'N3')->name('study.n3.complete');
+    Route::post('/minna/n4/{number}/{tab}/complete', [MinnaController::class, 'complete'])
+        ->whereNumber('number')->whereIn('tab', array_keys(Book::N4_MINNA_BOOK_CODES))
+        ->defaults('courseLevel', 'N4')->name('study.minna.n4.complete');
+
+    Route::post('/minna/{number}/{tab}/complete', [MinnaController::class, 'complete'])
+        ->whereNumber('number')->whereIn('tab', array_keys(Book::N5_MINNA_BOOK_CODES))->name('study.minna.complete');
 
     Route::post('/lessons/{lesson}/complete', [LessonController::class, 'complete'])
         ->whereNumber('lesson')->name('study.lessons.complete');

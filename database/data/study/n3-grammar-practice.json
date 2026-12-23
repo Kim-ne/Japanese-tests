@@ -1,0 +1,422 @@
+{
+  "1": [
+    {
+      "prompt": "時間帯［　］、電車の混み方が違います。",
+      "options": [
+        "によって",
+        "を通して",
+        "に向けて",
+        "をめぐって"
+      ],
+      "correct": "によって",
+      "explanation": "Danh từ + によって + kết quả thay đổi. Tàu đông hay vắng tùy khung giờ."
+    },
+    {
+      "prompt": "ホームに着いた［　］、ドアが閉まりました。",
+      "options": [
+        "とたんに",
+        "つもりで",
+        "ところを",
+        "くらいで"
+      ],
+      "correct": "とたんに",
+      "explanation": "Động từ thể た + とたん（に）. Vừa đến sân ga thì cửa đóng lại."
+    },
+    {
+      "prompt": "もう少しで終電に乗り遅れる［　］。間に合ってよかったです。",
+      "options": [
+        "ところでした",
+        "一方でした",
+        "ようにしました",
+        "ことにしています"
+      ],
+      "correct": "ところでした",
+      "explanation": "Động từ thể từ điển + ところだった. Tôi suýt lỡ chuyến cuối. May mà vẫn kịp."
+    }
+  ],
+  "2": [
+    {
+      "prompt": "外が明るい［　］、旅館に着きたいです。",
+      "options": [
+        "うちに",
+        "たびに",
+        "とたんに",
+        "かわりに"
+      ],
+      "correct": "うちに",
+      "explanation": "Danh từ + の, tính từ, hoặc động từ thể thông thường + うちに. Tôi muốn đến nhà trọ khi ngoài trời còn sáng."
+    },
+    {
+      "prompt": "祭りは三日間［　］行われます。",
+      "options": [
+        "にわたって",
+        "に対して",
+        "に比べて",
+        "に反して"
+      ],
+      "correct": "にわたって",
+      "explanation": "Danh từ chỉ phạm vi hoặc thời gian + にわたって. Lễ hội diễn ra suốt ba ngày."
+    },
+    {
+      "prompt": "この町には古いお寺［　］、見学できる場所がたくさんあります。",
+      "options": [
+        "をはじめ",
+        "に反して",
+        "に関してだけ",
+        "に沿って"
+      ],
+      "correct": "をはじめ",
+      "explanation": "Danh từ + をはじめ（として）. Thị trấn này có nhiều nơi tham quan, tiêu biểu là những ngôi chùa cổ."
+    }
+  ],
+  "3": [
+    {
+      "prompt": "この店は味［　］、サービスもいいです。",
+      "options": [
+        "ばかりでなく",
+        "にかかわらず",
+        "に限って",
+        "の代わりに"
+      ],
+      "correct": "ばかりでなく",
+      "explanation": "Danh từ hoặc thể thông thường + ばかりでなく. Quán này có đồ ăn ngon và phục vụ cũng tốt."
+    },
+    {
+      "prompt": "忙しくて、昼ご飯を食べる時間［　］ありませんでした。",
+      "options": [
+        "さえ",
+        "こそに",
+        "ほどを",
+        "ごとに"
+      ],
+      "correct": "さえ",
+      "explanation": "Danh từ + さえ, hay đi với phủ định khi nghĩa là ngay cả điều tối thiểu cũng thiếu. Tôi bận đến mức chẳng có cả thời gian ăn trưa."
+    },
+    {
+      "prompt": "この店には子ども［　］の定食があります。",
+      "options": [
+        "向け",
+        "次第",
+        "通りに",
+        "抜きに"
+      ],
+      "correct": "向け",
+      "explanation": "Danh từ chỉ đối tượng + 向けの + danh từ. Quán này có suất ăn dành cho trẻ em."
+    }
+  ],
+  "4": [
+    {
+      "prompt": "今朝は少し風邪［　］なので、早く帰ります。",
+      "options": [
+        "気味",
+        "向け",
+        "次第",
+        "代わり"
+      ],
+      "correct": "気味",
+      "explanation": "Danh từ hoặc thân động từ thể ます + 気味. Sáng nay tôi hơi có dấu hiệu cảm nên sẽ về sớm."
+    },
+    {
+      "prompt": "忙しい時期は、朝ご飯を抜き［　］です。",
+      "options": [
+        "がち",
+        "向け",
+        "ぬきで",
+        "なりに"
+      ],
+      "correct": "がち",
+      "explanation": "Danh từ hoặc thân động từ thể ます + がち. Lúc bận tôi thường hay bỏ bữa sáng."
+    },
+    {
+      "prompt": "薬が効く［　］、痛みが少しずつ弱くなりました。",
+      "options": [
+        "につれて",
+        "に反して",
+        "ところで",
+        "に限って"
+      ],
+      "correct": "につれて",
+      "explanation": "Động từ thể từ điển hoặc danh từ biến đổi + につれて. Thuốc dần có tác dụng và cơn đau dịu dần."
+    }
+  ],
+  "5": [
+    {
+      "prompt": "値段が安い［　］、すぐ買う必要はありません。",
+      "options": [
+        "からといって",
+        "たとたんに",
+        "ところに",
+        "にわたって"
+      ],
+      "correct": "からといって",
+      "explanation": "Mệnh đề thể thông thường + からといって + nhận định phủ định. Giá rẻ cũng chưa phải lý do để mua ngay."
+    },
+    {
+      "prompt": "この軽いカメラは、旅行［　］です。",
+      "options": [
+        "向き",
+        "ごと",
+        "次第でに",
+        "をもとに"
+      ],
+      "correct": "向き",
+      "explanation": "Danh từ + 向きの + danh từ. Chiếc máy ảnh nhẹ này phù hợp để đi du lịch."
+    },
+    {
+      "prompt": "ネットでは送料がかかる［　］、店ではその場で持ち帰れます。",
+      "options": [
+        "のに対して",
+        "にわたって",
+        "のをもとに",
+        "とたんに"
+      ],
+      "correct": "のに対して",
+      "explanation": "Mệnh đề thể thông thường + のに対して + mệnh đề đối lập. Mua qua mạng tốn phí giao hàng, còn mua tại cửa hàng có thể mang về ngay."
+    }
+  ],
+  "6": [
+    {
+      "prompt": "この建物では、夜十時以降は洗濯機を使わない［　］。",
+      "options": [
+        "ことになっています",
+        "ためになっています",
+        "ところを見ました",
+        "とたんでした"
+      ],
+      "correct": "ことになっています",
+      "explanation": "Động từ thể từ điển hoặc ない + ことになっている. Tòa nhà này quy định không dùng máy giặt sau 10 giờ tối."
+    },
+    {
+      "prompt": "この部屋は駅に近くて便利な［　］、電車の音がよく聞こえます。",
+      "options": [
+        "反面",
+        "ためにしか",
+        "とたんに",
+        "にしては"
+      ],
+      "correct": "反面",
+      "explanation": "Thể bổ nghĩa danh từ + 反面. Phòng gần ga nên tiện, nhưng cũng nghe rất rõ tiếng tàu."
+    },
+    {
+      "prompt": "小さい子どもがいる家庭［　］、公園が近いのは大きな利点です。",
+      "options": [
+        "にとって",
+        "にわたって",
+        "にかわって",
+        "をめぐって"
+      ],
+      "correct": "にとって",
+      "explanation": "Danh từ chỉ người hoặc nhóm + にとって. Đối với gia đình có trẻ nhỏ, gần công viên là một lợi thế lớn."
+    }
+  ],
+  "7": [
+    {
+      "prompt": "この機械は、十秒たつと自動で止まる［　］。",
+      "options": [
+        "ようになっています",
+        "つもりになりました",
+        "反面でした",
+        "とたんでした"
+      ],
+      "correct": "ようになっています",
+      "explanation": "Động từ thể từ điển hoặc ない + ようになっている. Máy này được thiết kế để tự dừng sau mười giây."
+    },
+    {
+      "prompt": "設定が終わり［　］、再起動してください。",
+      "options": [
+        "次第",
+        "たとたん",
+        "がちに",
+        "のに"
+      ],
+      "correct": "次第",
+      "explanation": "Thân động từ thể ます + 次第. Hãy khởi động lại ngay sau khi cài đặt xong."
+    },
+    {
+      "prompt": "設定を変えてみた［　］、画面が明るくなりました。",
+      "options": [
+        "ところ",
+        "つもり",
+        "向き",
+        "なりに"
+      ],
+      "correct": "ところ",
+      "explanation": "Động từ thể た + ところ + kết quả. Thử đổi cài đặt xong thì màn hình sáng lên."
+    }
+  ],
+  "8": [
+    {
+      "prompt": "面接は本校の会議室［　］行います。",
+      "options": [
+        "において",
+        "に反して",
+        "に比べて",
+        "をもってだけ"
+      ],
+      "correct": "において",
+      "explanation": "Danh từ + において. Buổi phỏng vấn sẽ tiến hành tại phòng họp của trường."
+    },
+    {
+      "prompt": "私は提出の前日に課題を見直す［　］。忘れないためです。",
+      "options": [
+        "ことにしています",
+        "ことにされています",
+        "ところでした",
+        "とたんでした"
+      ],
+      "correct": "ことにしています",
+      "explanation": "Động từ thể từ điển hoặc ない + ことにしている. Tôi tự đặt lệ xem lại bài vào hôm trước hạn để khỏi quên."
+    },
+    {
+      "prompt": "教室に誰もいないし、電気も消えています。講義はもう終わった［　］。",
+      "options": [
+        "に違いありません",
+        "ばかりでなく",
+        "に対しています",
+        "ところをします"
+      ],
+      "correct": "に違いありません",
+      "explanation": "Thể thông thường + に違いない. Danh từ và tính từ な nối trực tiếp. Phòng không còn ai và đèn đã tắt. Chắc chắn buổi học đã kết thúc."
+    }
+  ],
+  "9": [
+    {
+      "prompt": "担当を引き受けた［　］、最後まで責任を持ちます。",
+      "options": [
+        "からには",
+        "とたんに",
+        "反面で",
+        "ばかりでなく"
+      ],
+      "correct": "からには",
+      "explanation": "Mệnh đề thể thông thường + からには. Đã nhận phụ trách thì tôi sẽ chịu trách nhiệm đến cùng."
+    },
+    {
+      "prompt": "私は担当者［　］、会議で進捗を報告します。",
+      "options": [
+        "として",
+        "に反して",
+        "をはじめ",
+        "にわたって"
+      ],
+      "correct": "として",
+      "explanation": "Danh từ + として. Tôi báo cáo tiến độ tại cuộc họp với tư cách người phụ trách."
+    },
+    {
+      "prompt": "出張中の部長［　］、私が先方に連絡します。",
+      "options": [
+        "にかわって",
+        "にわたって",
+        "に沿って",
+        "に比べて"
+      ],
+      "correct": "にかわって",
+      "explanation": "Danh từ + にかわって. Tôi liên hệ với đối tác thay trưởng phòng đang đi công tác."
+    }
+  ],
+  "10": [
+    {
+      "prompt": "回答は専用フォーム［　］お送りください。",
+      "options": [
+        "を通じて",
+        "をめぐって",
+        "に反して",
+        "にとって"
+      ],
+      "correct": "を通じて",
+      "explanation": "Danh từ + を通じて. Hãy gửi câu trả lời qua biểu mẫu dành riêng."
+    },
+    {
+      "prompt": "先月の調査結果［　］、報告書を書きました。",
+      "options": [
+        "をもとに",
+        "をはじめ",
+        "にかわって",
+        "にわたって"
+      ],
+      "correct": "をもとに",
+      "explanation": "Danh từ + をもとに（して）. Tôi viết báo cáo dựa trên kết quả khảo sát tháng trước."
+    },
+    {
+      "prompt": "田中さんに、今日中にメールに返信して［　］です。",
+      "options": [
+        "ほしい",
+        "ばかり",
+        "そうに",
+        "なかなか"
+      ],
+      "correct": "ほしい",
+      "explanation": "Người thực hiện + に + động từ thể て + ほしい. Tôi muốn anh Tanaka trả lời thư trong ngày hôm nay."
+    }
+  ],
+  "11": [
+    {
+      "prompt": "住民の増加［　］、地域のバスの本数も増えました。",
+      "options": [
+        "にともなって",
+        "に反して",
+        "をめぐって",
+        "にかわって"
+      ],
+      "correct": "にともなって",
+      "explanation": "Danh từ hoặc động từ thể từ điển + にともなって. Dân cư tăng kéo theo số chuyến xe buýt trong khu vực cũng tăng."
+    },
+    {
+      "prompt": "市の発表［　］、来月から新しい支援が始まるそうです。",
+      "options": [
+        "によると",
+        "をはじめ",
+        "にわたって",
+        "のにかけて"
+      ],
+      "correct": "によると",
+      "explanation": "Danh từ chỉ nguồn tin + によると. Theo công bố của thành phố, chương trình hỗ trợ mới sẽ bắt đầu từ tháng tới."
+    },
+    {
+      "prompt": "対策を実施する［　］、住民にも協力を呼びかけます。",
+      "options": [
+        "とともに",
+        "ところを",
+        "に違いなくで",
+        "にかけて"
+      ],
+      "correct": "とともに",
+      "explanation": "Danh từ hoặc động từ thể từ điển + とともに. Chúng tôi vừa triển khai biện pháp vừa kêu gọi cư dân hợp tác."
+    }
+  ],
+  "12": [
+    {
+      "prompt": "去年は負けたけれど、今年［　］優勝したいです。",
+      "options": [
+        "こそ",
+        "にまで",
+        "ならを",
+        "ごろに"
+      ],
+      "correct": "こそ",
+      "explanation": "Danh từ + こそ. Năm ngoái thua, năm nay nhất định tôi muốn vô địch."
+    },
+    {
+      "prompt": "足が痛かったけれど、最後まで走り［　］。",
+      "options": [
+        "きりました",
+        "かけました",
+        "向けました",
+        "たがりました"
+      ],
+      "correct": "きりました",
+      "explanation": "Thân động từ thể ます + きる. Dù đau chân, tôi đã chạy hết chặng."
+    },
+    {
+      "prompt": "試合の［　］、急に雨が降り出しました。",
+      "options": [
+        "最中に",
+        "たびに",
+        "とたんに",
+        "きりに"
+      ],
+      "correct": "最中に",
+      "explanation": "Danh từ + の hoặc động từ thể ている + 最中に. Đang giữa trận thì trời đột nhiên đổ mưa."
+    }
+  ]
+}

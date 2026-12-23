@@ -1,0 +1,2087 @@
+[
+  {
+    "title": "Số đếm từ một đến mười nghìn",
+    "kanji": [
+      {
+        "character": "一",
+        "han_viet": "Nhất",
+        "meaning_vi": "một",
+        "stroke_count": 1,
+        "on_readings": [
+          "イチ",
+          "イツ"
+        ],
+        "kun_readings": [
+          "ひと",
+          "ひとつ"
+        ],
+        "words": [
+          {
+            "word": "一つ",
+            "reading": "ひとつ",
+            "meaning_vi": "một cái"
+          },
+          {
+            "word": "一番",
+            "reading": "いちばん",
+            "meaning_vi": "số một hoặc nhất"
+          }
+        ]
+      },
+      {
+        "character": "二",
+        "han_viet": "Nhị",
+        "meaning_vi": "hai",
+        "stroke_count": 2,
+        "on_readings": [
+          "ニ"
+        ],
+        "kun_readings": [
+          "ふた",
+          "ふたつ"
+        ],
+        "words": [
+          {
+            "word": "二人",
+            "reading": "ふたり",
+            "meaning_vi": "hai người"
+          },
+          {
+            "word": "二階",
+            "reading": "にかい",
+            "meaning_vi": "tầng hai"
+          }
+        ]
+      },
+      {
+        "character": "五",
+        "han_viet": "Ngũ",
+        "meaning_vi": "năm",
+        "stroke_count": 4,
+        "on_readings": [
+          "ゴ"
+        ],
+        "kun_readings": [
+          "いつ",
+          "いつつ"
+        ],
+        "words": [
+          {
+            "word": "五月",
+            "reading": "ごがつ",
+            "meaning_vi": "tháng năm"
+          },
+          {
+            "word": "五つ",
+            "reading": "いつつ",
+            "meaning_vi": "năm cái"
+          }
+        ]
+      },
+      {
+        "character": "六",
+        "han_viet": "Lục",
+        "meaning_vi": "sáu",
+        "stroke_count": 4,
+        "on_readings": [
+          "ロク"
+        ],
+        "kun_readings": [
+          "む",
+          "むつ",
+          "むっつ",
+          "むい"
+        ],
+        "words": [
+          {
+            "word": "六月",
+            "reading": "ろくがつ",
+            "meaning_vi": "tháng sáu"
+          },
+          {
+            "word": "六日",
+            "reading": "むいか",
+            "meaning_vi": "mùng sáu hoặc sáu ngày"
+          }
+        ]
+      },
+      {
+        "character": "七",
+        "han_viet": "Thất",
+        "meaning_vi": "bảy",
+        "stroke_count": 2,
+        "on_readings": [
+          "シチ"
+        ],
+        "kun_readings": [
+          "なな",
+          "ななつ",
+          "なの"
+        ],
+        "words": [
+          {
+            "word": "七月",
+            "reading": "しちがつ",
+            "meaning_vi": "tháng bảy"
+          },
+          {
+            "word": "七日",
+            "reading": "なのか",
+            "meaning_vi": "mùng bảy hoặc bảy ngày"
+          }
+        ]
+      },
+      {
+        "character": "八",
+        "han_viet": "Bát",
+        "meaning_vi": "tám",
+        "stroke_count": 2,
+        "on_readings": [
+          "ハチ"
+        ],
+        "kun_readings": [
+          "や",
+          "やつ",
+          "やっつ",
+          "よう"
+        ],
+        "words": [
+          {
+            "word": "八百",
+            "reading": "はっぴゃく",
+            "meaning_vi": "tám trăm"
+          },
+          {
+            "word": "八つ",
+            "reading": "やっつ",
+            "meaning_vi": "tám cái"
+          }
+        ]
+      },
+      {
+        "character": "九",
+        "han_viet": "Cửu",
+        "meaning_vi": "chín",
+        "stroke_count": 2,
+        "on_readings": [
+          "キュウ",
+          "ク"
+        ],
+        "kun_readings": [
+          "ここの",
+          "ここのつ"
+        ],
+        "words": [
+          {
+            "word": "九月",
+            "reading": "くがつ",
+            "meaning_vi": "tháng chín"
+          },
+          {
+            "word": "九つ",
+            "reading": "ここのつ",
+            "meaning_vi": "chín cái"
+          }
+        ]
+      },
+      {
+        "character": "十",
+        "han_viet": "Thập",
+        "meaning_vi": "mười",
+        "stroke_count": 2,
+        "on_readings": [
+          "ジュウ",
+          "ジッ"
+        ],
+        "kun_readings": [
+          "とお",
+          "と"
+        ],
+        "words": [
+          {
+            "word": "十月",
+            "reading": "じゅうがつ",
+            "meaning_vi": "tháng mười"
+          },
+          {
+            "word": "十日",
+            "reading": "とおか",
+            "meaning_vi": "mùng mười hoặc mười ngày"
+          }
+        ]
+      },
+      {
+        "character": "百",
+        "han_viet": "Bách",
+        "meaning_vi": "một trăm",
+        "stroke_count": 6,
+        "on_readings": [
+          "ヒャク"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "百円",
+            "reading": "ひゃくえん",
+            "meaning_vi": "một trăm yên"
+          },
+          {
+            "word": "三百",
+            "reading": "さんびゃく",
+            "meaning_vi": "ba trăm"
+          }
+        ]
+      },
+      {
+        "character": "千",
+        "han_viet": "Thiên",
+        "meaning_vi": "một nghìn",
+        "stroke_count": 3,
+        "on_readings": [
+          "セン"
+        ],
+        "kun_readings": [
+          "ち"
+        ],
+        "words": [
+          {
+            "word": "千円",
+            "reading": "せんえん",
+            "meaning_vi": "một nghìn yên"
+          },
+          {
+            "word": "三千",
+            "reading": "さんぜん",
+            "meaning_vi": "ba nghìn"
+          }
+        ]
+      },
+      {
+        "character": "万",
+        "han_viet": "Vạn",
+        "meaning_vi": "mười nghìn",
+        "stroke_count": 3,
+        "on_readings": [
+          "マン",
+          "バン"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "一万",
+            "reading": "いちまん",
+            "meaning_vi": "mười nghìn"
+          },
+          {
+            "word": "万が一",
+            "reading": "まんがいち",
+            "meaning_vi": "trong tình huống hiếm khi xảy ra"
+          }
+        ]
+      },
+      {
+        "character": "円",
+        "han_viet": "Viên",
+        "meaning_vi": "đồng yên hoặc hình tròn",
+        "stroke_count": 4,
+        "on_readings": [
+          "エン"
+        ],
+        "kun_readings": [
+          "まるい"
+        ],
+        "words": [
+          {
+            "word": "五百円",
+            "reading": "ごひゃくえん",
+            "meaning_vi": "năm trăm yên"
+          },
+          {
+            "word": "円形",
+            "reading": "えんけい",
+            "meaning_vi": "hình tròn"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Ngày tháng và giờ giấc",
+    "kanji": [
+      {
+        "character": "年",
+        "han_viet": "Niên",
+        "meaning_vi": "năm hoặc tuổi",
+        "stroke_count": 6,
+        "on_readings": [
+          "ネン"
+        ],
+        "kun_readings": [
+          "とし"
+        ],
+        "words": [
+          {
+            "word": "年",
+            "reading": "とし",
+            "meaning_vi": "năm hoặc tuổi"
+          },
+          {
+            "word": "来年",
+            "reading": "らいねん",
+            "meaning_vi": "năm sau"
+          }
+        ]
+      },
+      {
+        "character": "日",
+        "han_viet": "Nhật",
+        "meaning_vi": "ngày hoặc mặt trời",
+        "stroke_count": 4,
+        "on_readings": [
+          "ニチ",
+          "ジツ"
+        ],
+        "kun_readings": [
+          "ひ",
+          "か"
+        ],
+        "words": [
+          {
+            "word": "日曜日",
+            "reading": "にちようび",
+            "meaning_vi": "Chủ nhật"
+          },
+          {
+            "word": "日",
+            "reading": "ひ",
+            "meaning_vi": "ngày hoặc mặt trời"
+          }
+        ]
+      },
+      {
+        "character": "月",
+        "han_viet": "Nguyệt",
+        "meaning_vi": "tháng hoặc mặt trăng",
+        "stroke_count": 4,
+        "on_readings": [
+          "ゲツ",
+          "ガツ"
+        ],
+        "kun_readings": [
+          "つき"
+        ],
+        "words": [
+          {
+            "word": "月",
+            "reading": "つき",
+            "meaning_vi": "mặt trăng"
+          },
+          {
+            "word": "月曜日",
+            "reading": "げつようび",
+            "meaning_vi": "thứ hai"
+          }
+        ]
+      },
+      {
+        "character": "時",
+        "han_viet": "Thời",
+        "meaning_vi": "giờ hoặc lúc",
+        "stroke_count": 10,
+        "on_readings": [
+          "ジ"
+        ],
+        "kun_readings": [
+          "とき"
+        ],
+        "words": [
+          {
+            "word": "時",
+            "reading": "とき",
+            "meaning_vi": "lúc hoặc thời điểm"
+          },
+          {
+            "word": "三時",
+            "reading": "さんじ",
+            "meaning_vi": "ba giờ"
+          }
+        ]
+      },
+      {
+        "character": "分",
+        "han_viet": "Phân",
+        "meaning_vi": "phần, phút hoặc chia",
+        "stroke_count": 4,
+        "on_readings": [
+          "ブン",
+          "フン",
+          "ブ"
+        ],
+        "kun_readings": [
+          "わける",
+          "わかる"
+        ],
+        "words": [
+          {
+            "word": "五分",
+            "reading": "ごふん",
+            "meaning_vi": "năm phút"
+          },
+          {
+            "word": "分かる",
+            "reading": "わかる",
+            "meaning_vi": "hiểu"
+          }
+        ]
+      },
+      {
+        "character": "半",
+        "han_viet": "Bán",
+        "meaning_vi": "một nửa hoặc rưỡi",
+        "stroke_count": 5,
+        "on_readings": [
+          "ハン"
+        ],
+        "kun_readings": [
+          "なかば"
+        ],
+        "words": [
+          {
+            "word": "半分",
+            "reading": "はんぶん",
+            "meaning_vi": "một nửa"
+          },
+          {
+            "word": "七時半",
+            "reading": "しちじはん",
+            "meaning_vi": "bảy giờ rưỡi"
+          }
+        ]
+      },
+      {
+        "character": "間",
+        "han_viet": "Gian",
+        "meaning_vi": "khoảng hoặc giữa",
+        "stroke_count": 12,
+        "on_readings": [
+          "カン",
+          "ケン"
+        ],
+        "kun_readings": [
+          "あいだ",
+          "ま"
+        ],
+        "words": [
+          {
+            "word": "間",
+            "reading": "あいだ",
+            "meaning_vi": "khoảng giữa"
+          },
+          {
+            "word": "時間",
+            "reading": "じかん",
+            "meaning_vi": "thời gian"
+          }
+        ]
+      },
+      {
+        "character": "曜",
+        "han_viet": "Diệu",
+        "meaning_vi": "chữ dùng khi gọi các thứ trong tuần",
+        "stroke_count": 18,
+        "on_readings": [
+          "ヨウ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "曜日",
+            "reading": "ようび",
+            "meaning_vi": "thứ trong tuần"
+          },
+          {
+            "word": "金曜日",
+            "reading": "きんようび",
+            "meaning_vi": "thứ sáu"
+          }
+        ]
+      },
+      {
+        "character": "午",
+        "han_viet": "Ngọ",
+        "meaning_vi": "giữa trưa, dùng để chia buổi",
+        "stroke_count": 4,
+        "on_readings": [
+          "ゴ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "午前",
+            "reading": "ごぜん",
+            "meaning_vi": "trước trưa"
+          },
+          {
+            "word": "午後",
+            "reading": "ごご",
+            "meaning_vi": "sau trưa"
+          }
+        ]
+      },
+      {
+        "character": "今",
+        "han_viet": "Kim",
+        "meaning_vi": "bây giờ hoặc hiện tại",
+        "stroke_count": 4,
+        "on_readings": [
+          "コン",
+          "キン"
+        ],
+        "kun_readings": [
+          "いま"
+        ],
+        "words": [
+          {
+            "word": "今",
+            "reading": "いま",
+            "meaning_vi": "bây giờ"
+          },
+          {
+            "word": "今週",
+            "reading": "こんしゅう",
+            "meaning_vi": "tuần này"
+          }
+        ]
+      },
+      {
+        "character": "毎",
+        "han_viet": "Mỗi",
+        "meaning_vi": "mỗi hoặc hằng",
+        "stroke_count": 6,
+        "on_readings": [
+          "マイ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "毎日",
+            "reading": "まいにち",
+            "meaning_vi": "mỗi ngày"
+          },
+          {
+            "word": "毎朝",
+            "reading": "まいあさ",
+            "meaning_vi": "mỗi sáng"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Vị trí và phương hướng",
+    "kanji": [
+      {
+        "character": "上",
+        "han_viet": "Thượng",
+        "meaning_vi": "trên hoặc lên",
+        "stroke_count": 3,
+        "on_readings": [
+          "ジョウ",
+          "ショウ"
+        ],
+        "kun_readings": [
+          "うえ",
+          "あげる",
+          "あがる",
+          "のぼる"
+        ],
+        "words": [
+          {
+            "word": "上",
+            "reading": "うえ",
+            "meaning_vi": "phía trên"
+          },
+          {
+            "word": "上げる",
+            "reading": "あげる",
+            "meaning_vi": "nâng lên"
+          }
+        ]
+      },
+      {
+        "character": "下",
+        "han_viet": "Hạ",
+        "meaning_vi": "dưới hoặc xuống",
+        "stroke_count": 3,
+        "on_readings": [
+          "カ",
+          "ゲ"
+        ],
+        "kun_readings": [
+          "した",
+          "さげる",
+          "さがる",
+          "くだる"
+        ],
+        "words": [
+          {
+            "word": "下",
+            "reading": "した",
+            "meaning_vi": "phía dưới"
+          },
+          {
+            "word": "地下鉄",
+            "reading": "ちかてつ",
+            "meaning_vi": "tàu điện ngầm"
+          }
+        ]
+      },
+      {
+        "character": "中",
+        "han_viet": "Trung",
+        "meaning_vi": "trong hoặc giữa",
+        "stroke_count": 4,
+        "on_readings": [
+          "チュウ"
+        ],
+        "kun_readings": [
+          "なか"
+        ],
+        "words": [
+          {
+            "word": "中",
+            "reading": "なか",
+            "meaning_vi": "ở trong"
+          },
+          {
+            "word": "一日中",
+            "reading": "いちにちじゅう",
+            "meaning_vi": "suốt ngày"
+          }
+        ]
+      },
+      {
+        "character": "外",
+        "han_viet": "Ngoại",
+        "meaning_vi": "ngoài hoặc bên ngoài",
+        "stroke_count": 5,
+        "on_readings": [
+          "ガイ",
+          "ゲ"
+        ],
+        "kun_readings": [
+          "そと",
+          "はずす",
+          "はずれる"
+        ],
+        "words": [
+          {
+            "word": "外",
+            "reading": "そと",
+            "meaning_vi": "bên ngoài"
+          },
+          {
+            "word": "外国",
+            "reading": "がいこく",
+            "meaning_vi": "nước ngoài"
+          }
+        ]
+      },
+      {
+        "character": "前",
+        "han_viet": "Tiền",
+        "meaning_vi": "trước hoặc phía trước",
+        "stroke_count": 9,
+        "on_readings": [
+          "ゼン"
+        ],
+        "kun_readings": [
+          "まえ"
+        ],
+        "words": [
+          {
+            "word": "前",
+            "reading": "まえ",
+            "meaning_vi": "phía trước"
+          },
+          {
+            "word": "駅前",
+            "reading": "えきまえ",
+            "meaning_vi": "trước ga"
+          }
+        ]
+      },
+      {
+        "character": "後",
+        "han_viet": "Hậu",
+        "meaning_vi": "sau hoặc phía sau",
+        "stroke_count": 9,
+        "on_readings": [
+          "ゴ",
+          "コウ"
+        ],
+        "kun_readings": [
+          "うしろ",
+          "あと",
+          "のち"
+        ],
+        "words": [
+          {
+            "word": "後ろ",
+            "reading": "うしろ",
+            "meaning_vi": "phía sau"
+          },
+          {
+            "word": "午後",
+            "reading": "ごご",
+            "meaning_vi": "sau trưa"
+          }
+        ]
+      },
+      {
+        "character": "右",
+        "han_viet": "Hữu",
+        "meaning_vi": "bên phải",
+        "stroke_count": 5,
+        "on_readings": [
+          "ウ",
+          "ユウ"
+        ],
+        "kun_readings": [
+          "みぎ"
+        ],
+        "words": [
+          {
+            "word": "右",
+            "reading": "みぎ",
+            "meaning_vi": "bên phải"
+          },
+          {
+            "word": "左右",
+            "reading": "さゆう",
+            "meaning_vi": "trái phải"
+          }
+        ]
+      },
+      {
+        "character": "左",
+        "han_viet": "Tả",
+        "meaning_vi": "bên trái",
+        "stroke_count": 5,
+        "on_readings": [
+          "サ"
+        ],
+        "kun_readings": [
+          "ひだり"
+        ],
+        "words": [
+          {
+            "word": "左",
+            "reading": "ひだり",
+            "meaning_vi": "bên trái"
+          },
+          {
+            "word": "左手",
+            "reading": "ひだりて",
+            "meaning_vi": "tay trái"
+          }
+        ]
+      },
+      {
+        "character": "東",
+        "han_viet": "Đông",
+        "meaning_vi": "phía đông",
+        "stroke_count": 8,
+        "on_readings": [
+          "トウ"
+        ],
+        "kun_readings": [
+          "ひがし"
+        ],
+        "words": [
+          {
+            "word": "東",
+            "reading": "ひがし",
+            "meaning_vi": "phía đông"
+          },
+          {
+            "word": "東京",
+            "reading": "とうきょう",
+            "meaning_vi": "Tokyo"
+          }
+        ]
+      },
+      {
+        "character": "西",
+        "han_viet": "Tây",
+        "meaning_vi": "phía tây",
+        "stroke_count": 6,
+        "on_readings": [
+          "セイ",
+          "サイ"
+        ],
+        "kun_readings": [
+          "にし"
+        ],
+        "words": [
+          {
+            "word": "西",
+            "reading": "にし",
+            "meaning_vi": "phía tây"
+          },
+          {
+            "word": "西口",
+            "reading": "にしぐち",
+            "meaning_vi": "lối ra phía tây"
+          }
+        ]
+      },
+      {
+        "character": "南",
+        "han_viet": "Nam",
+        "meaning_vi": "phía nam",
+        "stroke_count": 9,
+        "on_readings": [
+          "ナン",
+          "ナ"
+        ],
+        "kun_readings": [
+          "みなみ"
+        ],
+        "words": [
+          {
+            "word": "南",
+            "reading": "みなみ",
+            "meaning_vi": "phía nam"
+          },
+          {
+            "word": "南北",
+            "reading": "なんぼく",
+            "meaning_vi": "nam và bắc"
+          }
+        ]
+      },
+      {
+        "character": "北",
+        "han_viet": "Bắc",
+        "meaning_vi": "phía bắc",
+        "stroke_count": 5,
+        "on_readings": [
+          "ホク"
+        ],
+        "kun_readings": [
+          "きた"
+        ],
+        "words": [
+          {
+            "word": "北",
+            "reading": "きた",
+            "meaning_vi": "phía bắc"
+          },
+          {
+            "word": "北口",
+            "reading": "きたぐち",
+            "meaning_vi": "lối ra phía bắc"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Thiên nhiên và thời tiết",
+    "kanji": [
+      {
+        "character": "土",
+        "han_viet": "Thổ",
+        "meaning_vi": "đất",
+        "stroke_count": 3,
+        "on_readings": [
+          "ド",
+          "ト"
+        ],
+        "kun_readings": [
+          "つち"
+        ],
+        "words": [
+          {
+            "word": "土",
+            "reading": "つち",
+            "meaning_vi": "đất"
+          },
+          {
+            "word": "土曜日",
+            "reading": "どようび",
+            "meaning_vi": "thứ bảy"
+          }
+        ]
+      },
+      {
+        "character": "木",
+        "han_viet": "Mộc",
+        "meaning_vi": "cây hoặc gỗ",
+        "stroke_count": 4,
+        "on_readings": [
+          "モク",
+          "ボク"
+        ],
+        "kun_readings": [
+          "き",
+          "こ"
+        ],
+        "words": [
+          {
+            "word": "木",
+            "reading": "き",
+            "meaning_vi": "cây"
+          },
+          {
+            "word": "木曜日",
+            "reading": "もくようび",
+            "meaning_vi": "thứ năm"
+          }
+        ]
+      },
+      {
+        "character": "水",
+        "han_viet": "Thủy",
+        "meaning_vi": "nước",
+        "stroke_count": 4,
+        "on_readings": [
+          "スイ"
+        ],
+        "kun_readings": [
+          "みず"
+        ],
+        "words": [
+          {
+            "word": "水",
+            "reading": "みず",
+            "meaning_vi": "nước"
+          },
+          {
+            "word": "水曜日",
+            "reading": "すいようび",
+            "meaning_vi": "thứ tư"
+          }
+        ]
+      },
+      {
+        "character": "火",
+        "han_viet": "Hỏa",
+        "meaning_vi": "lửa",
+        "stroke_count": 4,
+        "on_readings": [
+          "カ"
+        ],
+        "kun_readings": [
+          "ひ",
+          "ほ"
+        ],
+        "words": [
+          {
+            "word": "火",
+            "reading": "ひ",
+            "meaning_vi": "lửa"
+          },
+          {
+            "word": "火曜日",
+            "reading": "かようび",
+            "meaning_vi": "thứ ba"
+          }
+        ]
+      },
+      {
+        "character": "金",
+        "han_viet": "Kim",
+        "meaning_vi": "vàng, kim loại hoặc tiền",
+        "stroke_count": 8,
+        "on_readings": [
+          "キン",
+          "コン"
+        ],
+        "kun_readings": [
+          "かね",
+          "かな"
+        ],
+        "words": [
+          {
+            "word": "お金",
+            "reading": "おかね",
+            "meaning_vi": "tiền"
+          },
+          {
+            "word": "金曜日",
+            "reading": "きんようび",
+            "meaning_vi": "thứ sáu"
+          }
+        ]
+      },
+      {
+        "character": "田",
+        "han_viet": "Điền",
+        "meaning_vi": "ruộng lúa",
+        "stroke_count": 5,
+        "on_readings": [
+          "デン"
+        ],
+        "kun_readings": [
+          "た"
+        ],
+        "words": [
+          {
+            "word": "田",
+            "reading": "た",
+            "meaning_vi": "ruộng lúa"
+          },
+          {
+            "word": "水田",
+            "reading": "すいでん",
+            "meaning_vi": "ruộng ngập nước"
+          }
+        ]
+      },
+      {
+        "character": "山",
+        "han_viet": "Sơn",
+        "meaning_vi": "núi",
+        "stroke_count": 3,
+        "on_readings": [
+          "サン"
+        ],
+        "kun_readings": [
+          "やま"
+        ],
+        "words": [
+          {
+            "word": "山",
+            "reading": "やま",
+            "meaning_vi": "núi"
+          },
+          {
+            "word": "富士山",
+            "reading": "ふじさん",
+            "meaning_vi": "núi Phú Sĩ"
+          }
+        ]
+      },
+      {
+        "character": "川",
+        "han_viet": "Xuyên",
+        "meaning_vi": "sông",
+        "stroke_count": 3,
+        "on_readings": [
+          "セン"
+        ],
+        "kun_readings": [
+          "かわ"
+        ],
+        "words": [
+          {
+            "word": "川",
+            "reading": "かわ",
+            "meaning_vi": "sông"
+          },
+          {
+            "word": "小川",
+            "reading": "おがわ",
+            "meaning_vi": "suối nhỏ"
+          }
+        ]
+      },
+      {
+        "character": "天",
+        "han_viet": "Thiên",
+        "meaning_vi": "trời",
+        "stroke_count": 4,
+        "on_readings": [
+          "テン"
+        ],
+        "kun_readings": [
+          "あめ",
+          "あま"
+        ],
+        "words": [
+          {
+            "word": "天気",
+            "reading": "てんき",
+            "meaning_vi": "thời tiết"
+          },
+          {
+            "word": "天才",
+            "reading": "てんさい",
+            "meaning_vi": "thiên tài"
+          }
+        ]
+      },
+      {
+        "character": "雨",
+        "han_viet": "Vũ",
+        "meaning_vi": "mưa",
+        "stroke_count": 8,
+        "on_readings": [
+          "ウ"
+        ],
+        "kun_readings": [
+          "あめ",
+          "あま"
+        ],
+        "words": [
+          {
+            "word": "雨",
+            "reading": "あめ",
+            "meaning_vi": "mưa"
+          },
+          {
+            "word": "大雨",
+            "reading": "おおあめ",
+            "meaning_vi": "mưa lớn"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Con người và gia đình",
+    "kanji": [
+      {
+        "character": "人",
+        "han_viet": "Nhân",
+        "meaning_vi": "người",
+        "stroke_count": 2,
+        "on_readings": [
+          "ジン",
+          "ニン"
+        ],
+        "kun_readings": [
+          "ひと"
+        ],
+        "words": [
+          {
+            "word": "人",
+            "reading": "ひと",
+            "meaning_vi": "người"
+          },
+          {
+            "word": "外国人",
+            "reading": "がいこくじん",
+            "meaning_vi": "người nước ngoài"
+          }
+        ]
+      },
+      {
+        "character": "子",
+        "han_viet": "Tử",
+        "meaning_vi": "con hoặc trẻ nhỏ",
+        "stroke_count": 3,
+        "on_readings": [
+          "シ",
+          "ス"
+        ],
+        "kun_readings": [
+          "こ"
+        ],
+        "words": [
+          {
+            "word": "子ども",
+            "reading": "こども",
+            "meaning_vi": "trẻ em"
+          },
+          {
+            "word": "女子",
+            "reading": "じょし",
+            "meaning_vi": "nữ giới"
+          }
+        ]
+      },
+      {
+        "character": "女",
+        "han_viet": "Nữ",
+        "meaning_vi": "nữ giới",
+        "stroke_count": 3,
+        "on_readings": [
+          "ジョ",
+          "ニョ",
+          "ニョウ"
+        ],
+        "kun_readings": [
+          "おんな",
+          "め"
+        ],
+        "words": [
+          {
+            "word": "女の人",
+            "reading": "おんなのひと",
+            "meaning_vi": "phụ nữ"
+          },
+          {
+            "word": "女の子",
+            "reading": "おんなのこ",
+            "meaning_vi": "bé gái"
+          }
+        ]
+      },
+      {
+        "character": "男",
+        "han_viet": "Nam",
+        "meaning_vi": "nam giới",
+        "stroke_count": 7,
+        "on_readings": [
+          "ダン",
+          "ナン"
+        ],
+        "kun_readings": [
+          "おとこ"
+        ],
+        "words": [
+          {
+            "word": "男の人",
+            "reading": "おとこのひと",
+            "meaning_vi": "đàn ông"
+          },
+          {
+            "word": "男子",
+            "reading": "だんし",
+            "meaning_vi": "nam giới"
+          }
+        ]
+      },
+      {
+        "character": "母",
+        "han_viet": "Mẫu",
+        "meaning_vi": "mẹ",
+        "stroke_count": 5,
+        "on_readings": [
+          "ボ"
+        ],
+        "kun_readings": [
+          "はは"
+        ],
+        "words": [
+          {
+            "word": "母",
+            "reading": "はは",
+            "meaning_vi": "mẹ mình"
+          },
+          {
+            "word": "お母さん",
+            "reading": "おかあさん",
+            "meaning_vi": "mẹ, cách gọi lịch sự"
+          }
+        ]
+      },
+      {
+        "character": "父",
+        "han_viet": "Phụ",
+        "meaning_vi": "cha hoặc bố",
+        "stroke_count": 4,
+        "on_readings": [
+          "フ"
+        ],
+        "kun_readings": [
+          "ちち"
+        ],
+        "words": [
+          {
+            "word": "父",
+            "reading": "ちち",
+            "meaning_vi": "bố mình"
+          },
+          {
+            "word": "お父さん",
+            "reading": "おとうさん",
+            "meaning_vi": "bố, cách gọi lịch sự"
+          }
+        ]
+      },
+      {
+        "character": "生",
+        "han_viet": "Sinh",
+        "meaning_vi": "sống, sinh ra hoặc tươi",
+        "stroke_count": 5,
+        "on_readings": [
+          "セイ",
+          "ショウ"
+        ],
+        "kun_readings": [
+          "いきる",
+          "うまれる",
+          "うむ",
+          "なま"
+        ],
+        "words": [
+          {
+            "word": "生きる",
+            "reading": "いきる",
+            "meaning_vi": "sống"
+          },
+          {
+            "word": "学生",
+            "reading": "がくせい",
+            "meaning_vi": "học sinh hoặc sinh viên"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Trường học và ngôn ngữ",
+    "kanji": [
+      {
+        "character": "字",
+        "han_viet": "Tự",
+        "meaning_vi": "chữ viết",
+        "stroke_count": 6,
+        "on_readings": [
+          "ジ"
+        ],
+        "kun_readings": [
+          "あざ"
+        ],
+        "words": [
+          {
+            "word": "文字",
+            "reading": "もじ",
+            "meaning_vi": "ký tự"
+          },
+          {
+            "word": "漢字",
+            "reading": "かんじ",
+            "meaning_vi": "chữ Hán dùng trong tiếng Nhật"
+          }
+        ]
+      },
+      {
+        "character": "本",
+        "han_viet": "Bản",
+        "meaning_vi": "sách hoặc gốc",
+        "stroke_count": 5,
+        "on_readings": [
+          "ホン"
+        ],
+        "kun_readings": [
+          "もと"
+        ],
+        "words": [
+          {
+            "word": "本",
+            "reading": "ほん",
+            "meaning_vi": "sách"
+          },
+          {
+            "word": "日本",
+            "reading": "にほん",
+            "meaning_vi": "Nhật Bản"
+          }
+        ]
+      },
+      {
+        "character": "学",
+        "han_viet": "Học",
+        "meaning_vi": "học",
+        "stroke_count": 8,
+        "on_readings": [
+          "ガク"
+        ],
+        "kun_readings": [
+          "まなぶ"
+        ],
+        "words": [
+          {
+            "word": "学校",
+            "reading": "がっこう",
+            "meaning_vi": "trường học"
+          },
+          {
+            "word": "学ぶ",
+            "reading": "まなぶ",
+            "meaning_vi": "học"
+          }
+        ]
+      },
+      {
+        "character": "校",
+        "han_viet": "Hiệu",
+        "meaning_vi": "trường học",
+        "stroke_count": 10,
+        "on_readings": [
+          "コウ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "校長",
+            "reading": "こうちょう",
+            "meaning_vi": "hiệu trưởng"
+          },
+          {
+            "word": "小学校",
+            "reading": "しょうがっこう",
+            "meaning_vi": "trường tiểu học"
+          }
+        ]
+      },
+      {
+        "character": "先",
+        "han_viet": "Tiên",
+        "meaning_vi": "trước hoặc đi trước",
+        "stroke_count": 6,
+        "on_readings": [
+          "セン"
+        ],
+        "kun_readings": [
+          "さき"
+        ],
+        "words": [
+          {
+            "word": "先生",
+            "reading": "せんせい",
+            "meaning_vi": "thầy cô"
+          },
+          {
+            "word": "先月",
+            "reading": "せんげつ",
+            "meaning_vi": "tháng trước"
+          }
+        ]
+      },
+      {
+        "character": "名",
+        "han_viet": "Danh",
+        "meaning_vi": "tên",
+        "stroke_count": 6,
+        "on_readings": [
+          "メイ",
+          "ミョウ"
+        ],
+        "kun_readings": [
+          "な"
+        ],
+        "words": [
+          {
+            "word": "名前",
+            "reading": "なまえ",
+            "meaning_vi": "tên"
+          },
+          {
+            "word": "有名",
+            "reading": "ゆうめい",
+            "meaning_vi": "nổi tiếng"
+          }
+        ]
+      },
+      {
+        "character": "語",
+        "han_viet": "Ngữ",
+        "meaning_vi": "ngôn ngữ hoặc kể",
+        "stroke_count": 14,
+        "on_readings": [
+          "ゴ"
+        ],
+        "kun_readings": [
+          "かたる"
+        ],
+        "words": [
+          {
+            "word": "日本語",
+            "reading": "にほんご",
+            "meaning_vi": "tiếng Nhật"
+          },
+          {
+            "word": "語る",
+            "reading": "かたる",
+            "meaning_vi": "kể lại"
+          }
+        ]
+      },
+      {
+        "character": "書",
+        "han_viet": "Thư",
+        "meaning_vi": "viết hoặc sách",
+        "stroke_count": 10,
+        "on_readings": [
+          "ショ"
+        ],
+        "kun_readings": [
+          "かく"
+        ],
+        "words": [
+          {
+            "word": "書く",
+            "reading": "かく",
+            "meaning_vi": "viết"
+          },
+          {
+            "word": "辞書",
+            "reading": "じしょ",
+            "meaning_vi": "từ điển"
+          }
+        ]
+      },
+      {
+        "character": "読",
+        "han_viet": "Độc",
+        "meaning_vi": "đọc",
+        "stroke_count": 14,
+        "on_readings": [
+          "ドク",
+          "トク",
+          "トウ"
+        ],
+        "kun_readings": [
+          "よむ"
+        ],
+        "words": [
+          {
+            "word": "読む",
+            "reading": "よむ",
+            "meaning_vi": "đọc"
+          },
+          {
+            "word": "読書",
+            "reading": "どくしょ",
+            "meaning_vi": "việc đọc sách"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Đi lại và giao tiếp",
+    "kanji": [
+      {
+        "character": "国",
+        "han_viet": "Quốc",
+        "meaning_vi": "đất nước",
+        "stroke_count": 8,
+        "on_readings": [
+          "コク"
+        ],
+        "kun_readings": [
+          "くに"
+        ],
+        "words": [
+          {
+            "word": "国",
+            "reading": "くに",
+            "meaning_vi": "đất nước"
+          },
+          {
+            "word": "国際",
+            "reading": "こくさい",
+            "meaning_vi": "quốc tế"
+          }
+        ]
+      },
+      {
+        "character": "行",
+        "han_viet": "Hành",
+        "meaning_vi": "đi hoặc thực hiện",
+        "stroke_count": 6,
+        "on_readings": [
+          "コウ",
+          "ギョウ",
+          "アン"
+        ],
+        "kun_readings": [
+          "いく",
+          "ゆく",
+          "おこなう"
+        ],
+        "words": [
+          {
+            "word": "行く",
+            "reading": "いく",
+            "meaning_vi": "đi"
+          },
+          {
+            "word": "旅行",
+            "reading": "りょこう",
+            "meaning_vi": "du lịch"
+          }
+        ]
+      },
+      {
+        "character": "来",
+        "han_viet": "Lai",
+        "meaning_vi": "đến hoặc sắp tới",
+        "stroke_count": 7,
+        "on_readings": [
+          "ライ"
+        ],
+        "kun_readings": [
+          "くる",
+          "きたる"
+        ],
+        "words": [
+          {
+            "word": "来る",
+            "reading": "くる",
+            "meaning_vi": "đến"
+          },
+          {
+            "word": "来月",
+            "reading": "らいげつ",
+            "meaning_vi": "tháng sau"
+          }
+        ]
+      },
+      {
+        "character": "入",
+        "han_viet": "Nhập",
+        "meaning_vi": "vào hoặc cho vào",
+        "stroke_count": 2,
+        "on_readings": [
+          "ニュウ"
+        ],
+        "kun_readings": [
+          "はいる",
+          "いれる",
+          "いる"
+        ],
+        "words": [
+          {
+            "word": "入る",
+            "reading": "はいる",
+            "meaning_vi": "đi vào"
+          },
+          {
+            "word": "入口",
+            "reading": "いりぐち",
+            "meaning_vi": "lối vào"
+          }
+        ]
+      },
+      {
+        "character": "出",
+        "han_viet": "Xuất",
+        "meaning_vi": "ra hoặc đưa ra",
+        "stroke_count": 5,
+        "on_readings": [
+          "シュツ",
+          "スイ"
+        ],
+        "kun_readings": [
+          "でる",
+          "だす"
+        ],
+        "words": [
+          {
+            "word": "出る",
+            "reading": "でる",
+            "meaning_vi": "đi ra"
+          },
+          {
+            "word": "出口",
+            "reading": "でぐち",
+            "meaning_vi": "lối ra"
+          }
+        ]
+      },
+      {
+        "character": "車",
+        "han_viet": "Xa",
+        "meaning_vi": "xe",
+        "stroke_count": 7,
+        "on_readings": [
+          "シャ"
+        ],
+        "kun_readings": [
+          "くるま"
+        ],
+        "words": [
+          {
+            "word": "車",
+            "reading": "くるま",
+            "meaning_vi": "ô tô"
+          },
+          {
+            "word": "自転車",
+            "reading": "じてんしゃ",
+            "meaning_vi": "xe đạp"
+          }
+        ]
+      },
+      {
+        "character": "電",
+        "han_viet": "Điện",
+        "meaning_vi": "điện",
+        "stroke_count": 13,
+        "on_readings": [
+          "デン"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "電車",
+            "reading": "でんしゃ",
+            "meaning_vi": "tàu điện"
+          },
+          {
+            "word": "電気",
+            "reading": "でんき",
+            "meaning_vi": "điện"
+          }
+        ]
+      },
+      {
+        "character": "話",
+        "han_viet": "Thoại",
+        "meaning_vi": "nói hoặc câu chuyện",
+        "stroke_count": 13,
+        "on_readings": [
+          "ワ"
+        ],
+        "kun_readings": [
+          "はなす",
+          "はなし"
+        ],
+        "words": [
+          {
+            "word": "話す",
+            "reading": "はなす",
+            "meaning_vi": "nói chuyện"
+          },
+          {
+            "word": "電話",
+            "reading": "でんわ",
+            "meaning_vi": "điện thoại"
+          }
+        ]
+      },
+      {
+        "character": "聞",
+        "han_viet": "Văn",
+        "meaning_vi": "nghe hoặc hỏi",
+        "stroke_count": 14,
+        "on_readings": [
+          "ブン",
+          "モン"
+        ],
+        "kun_readings": [
+          "きく",
+          "きこえる"
+        ],
+        "words": [
+          {
+            "word": "聞く",
+            "reading": "きく",
+            "meaning_vi": "nghe hoặc hỏi"
+          },
+          {
+            "word": "新聞",
+            "reading": "しんぶん",
+            "meaning_vi": "báo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Miêu tả và sinh hoạt",
+    "kanji": [
+      {
+        "character": "安",
+        "han_viet": "An",
+        "meaning_vi": "rẻ hoặc yên ổn",
+        "stroke_count": 6,
+        "on_readings": [
+          "アン"
+        ],
+        "kun_readings": [
+          "やすい"
+        ],
+        "words": [
+          {
+            "word": "安い",
+            "reading": "やすい",
+            "meaning_vi": "rẻ"
+          },
+          {
+            "word": "安心",
+            "reading": "あんしん",
+            "meaning_vi": "yên tâm"
+          }
+        ]
+      },
+      {
+        "character": "大",
+        "han_viet": "Đại",
+        "meaning_vi": "to hoặc lớn",
+        "stroke_count": 3,
+        "on_readings": [
+          "ダイ",
+          "タイ"
+        ],
+        "kun_readings": [
+          "おお",
+          "おおきい"
+        ],
+        "words": [
+          {
+            "word": "大きい",
+            "reading": "おおきい",
+            "meaning_vi": "to"
+          },
+          {
+            "word": "大学",
+            "reading": "だいがく",
+            "meaning_vi": "trường đại học"
+          }
+        ]
+      },
+      {
+        "character": "小",
+        "han_viet": "Tiểu",
+        "meaning_vi": "nhỏ",
+        "stroke_count": 3,
+        "on_readings": [
+          "ショウ"
+        ],
+        "kun_readings": [
+          "ちいさい",
+          "こ",
+          "お"
+        ],
+        "words": [
+          {
+            "word": "小さい",
+            "reading": "ちいさい",
+            "meaning_vi": "nhỏ"
+          },
+          {
+            "word": "小学校",
+            "reading": "しょうがっこう",
+            "meaning_vi": "trường tiểu học"
+          }
+        ]
+      },
+      {
+        "character": "長",
+        "han_viet": "Trường",
+        "meaning_vi": "dài hoặc người đứng đầu",
+        "stroke_count": 8,
+        "on_readings": [
+          "チョウ"
+        ],
+        "kun_readings": [
+          "ながい"
+        ],
+        "words": [
+          {
+            "word": "長い",
+            "reading": "ながい",
+            "meaning_vi": "dài"
+          },
+          {
+            "word": "校長",
+            "reading": "こうちょう",
+            "meaning_vi": "hiệu trưởng"
+          }
+        ]
+      },
+      {
+        "character": "高",
+        "han_viet": "Cao",
+        "meaning_vi": "cao hoặc đắt",
+        "stroke_count": 10,
+        "on_readings": [
+          "コウ"
+        ],
+        "kun_readings": [
+          "たかい",
+          "たかまる"
+        ],
+        "words": [
+          {
+            "word": "高い",
+            "reading": "たかい",
+            "meaning_vi": "cao hoặc đắt"
+          },
+          {
+            "word": "高校",
+            "reading": "こうこう",
+            "meaning_vi": "trường trung học phổ thông"
+          }
+        ]
+      },
+      {
+        "character": "白",
+        "han_viet": "Bạch",
+        "meaning_vi": "màu trắng",
+        "stroke_count": 5,
+        "on_readings": [
+          "ハク",
+          "ビャク"
+        ],
+        "kun_readings": [
+          "しろ",
+          "しら",
+          "しろい"
+        ],
+        "words": [
+          {
+            "word": "白い",
+            "reading": "しろい",
+            "meaning_vi": "màu trắng"
+          },
+          {
+            "word": "白紙",
+            "reading": "はくし",
+            "meaning_vi": "tờ giấy trắng hoặc giấy chưa viết"
+          }
+        ]
+      },
+      {
+        "character": "力",
+        "han_viet": "Lực",
+        "meaning_vi": "sức hoặc năng lực",
+        "stroke_count": 2,
+        "on_readings": [
+          "リョク",
+          "リキ"
+        ],
+        "kun_readings": [
+          "ちから"
+        ],
+        "words": [
+          {
+            "word": "力",
+            "reading": "ちから",
+            "meaning_vi": "sức mạnh"
+          },
+          {
+            "word": "電力",
+            "reading": "でんりょく",
+            "meaning_vi": "điện năng"
+          }
+        ]
+      },
+      {
+        "character": "気",
+        "han_viet": "Khí",
+        "meaning_vi": "khí, sức hoặc trạng thái tinh thần",
+        "stroke_count": 6,
+        "on_readings": [
+          "キ",
+          "ケ"
+        ],
+        "kun_readings": [],
+        "words": [
+          {
+            "word": "元気",
+            "reading": "げんき",
+            "meaning_vi": "khỏe khoắn"
+          },
+          {
+            "word": "空気",
+            "reading": "くうき",
+            "meaning_vi": "không khí"
+          }
+        ]
+      },
+      {
+        "character": "見",
+        "han_viet": "Kiến",
+        "meaning_vi": "xem hoặc nhìn",
+        "stroke_count": 7,
+        "on_readings": [
+          "ケン"
+        ],
+        "kun_readings": [
+          "みる",
+          "みえる",
+          "みせる"
+        ],
+        "words": [
+          {
+            "word": "見る",
+            "reading": "みる",
+            "meaning_vi": "nhìn hoặc xem"
+          },
+          {
+            "word": "見せる",
+            "reading": "みせる",
+            "meaning_vi": "cho xem"
+          }
+        ]
+      },
+      {
+        "character": "食",
+        "han_viet": "Thực",
+        "meaning_vi": "ăn hoặc thức ăn",
+        "stroke_count": 9,
+        "on_readings": [
+          "ショク",
+          "ジキ"
+        ],
+        "kun_readings": [
+          "たべる",
+          "くう"
+        ],
+        "words": [
+          {
+            "word": "食べる",
+            "reading": "たべる",
+            "meaning_vi": "ăn"
+          },
+          {
+            "word": "食堂",
+            "reading": "しょくどう",
+            "meaning_vi": "nhà ăn"
+          }
+        ]
+      },
+      {
+        "character": "休",
+        "han_viet": "Hưu",
+        "meaning_vi": "nghỉ",
+        "stroke_count": 6,
+        "on_readings": [
+          "キュウ"
+        ],
+        "kun_readings": [
+          "やすむ",
+          "やすまる",
+          "やすめる"
+        ],
+        "words": [
+          {
+            "word": "休む",
+            "reading": "やすむ",
+            "meaning_vi": "nghỉ"
+          },
+          {
+            "word": "休日",
+            "reading": "きゅうじつ",
+            "meaning_vi": "ngày nghỉ"
+          }
+        ]
+      },
+      {
+        "character": "何",
+        "han_viet": "Hà",
+        "meaning_vi": "gì hoặc bao nhiêu",
+        "stroke_count": 7,
+        "on_readings": [
+          "カ"
+        ],
+        "kun_readings": [
+          "なに",
+          "なん"
+        ],
+        "words": [
+          {
+            "word": "何",
+            "reading": "なに",
+            "meaning_vi": "cái gì"
+          },
+          {
+            "word": "何時",
+            "reading": "なんじ",
+            "meaning_vi": "mấy giờ"
+          }
+        ]
+      }
+    ]
+  }
+]

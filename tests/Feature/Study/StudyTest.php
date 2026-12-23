@@ -5,12 +5,13 @@ use App\Models\Lesson;
 use App\Models\Level;
 use App\Models\User;
 use Database\Seeders\BookSeeder;
+use Database\Seeders\StudyCurriculumSeeder;
 
 beforeEach(function () {
     $this->seed();
 });
 
-it('lets guests browse the complete N5 study path and read all sections', function () {
+it('lets guests read older N5 lessons from direct links', function () {
     $level = Level::query()->where('code', 'N5')->firstOrFail();
     $book = Book::query()->where('code', BookSeeder::N5_SAMPLE_CODE)->firstOrFail();
     $lesson = $book->lessons()->where('number', 1)->firstOrFail();
@@ -22,7 +23,7 @@ it('lets guests browse the complete N5 study path and read all sections', functi
 
     $this->get(route('study.levels.show', $level))
         ->assertOk()
-        ->assertSee($book->title);
+        ->assertDontSee($book->title);
 
     $this->get(route('study.books.show', $book))
         ->assertOk()
@@ -98,4 +99,33 @@ it('seeds sample content repeatedly while preserving progress and edited lesson 
     $this->assertDatabaseCount('users', 1);
     $this->assertDatabaseHas('lessons', ['id' => $lesson->id, 'title' => 'Bài của Kim']);
     $this->assertDatabaseHas('lesson_progress', ['user_id' => $user->id, 'lesson_id' => $lesson->id]);
+});
+
+it('hides the requested N5 and N4 books from the study catalogue', function () {
+    $this->seed(StudyCurriculumSeeder::class);
+    $levels = Level::query()->whereIn('code', ['N4', 'N5'])->get()->keyBy('code');
+    Book::factory()->for($levels['N4'])->create([
+        'code' => 'minna_n4',
+        'title' => 'Ôn tập N4 theo chủ đề Minna no Nihongo',
+    ]);
+    Book::factory()->for($levels['N5'])->create([
+        'code' => 'study_n5_kanji',
+        'title' => 'Hán tự N5 theo chủ đề',
+    ]);
+
+    foreach ([
+        'N5' => ['minna_n5', 'study_n5', 'study_n5_kanji'],
+        'N4' => ['minna_n4', 'study_n4'],
+    ] as $level => $hiddenCodes) {
+        $page = $this->get(route('study.levels.show', $levels[$level]))->assertOk();
+        $codes = collect($page->viewData('page')['props']['books'])->pluck('code')->all();
+        $legacyBooks = Book::query()->whereIn('code', $hiddenCodes)->get();
+        expect($legacyBooks)->toHaveCount(count($hiddenCodes))
+            ->and(array_intersect($codes, $hiddenCodes))->toBe([])
+            ->and($codes)->toContain(...array_values(Book::minnaBookCodes($level)));
+
+        foreach ($legacyBooks as $legacyBook) {
+            $page->assertDontSee($legacyBook->title);
+        }
+    }
 });

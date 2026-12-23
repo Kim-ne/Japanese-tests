@@ -16,20 +16,27 @@
         @endif
     @endauth
 
-    @if ($book->lessons->isNotEmpty())
-        <div class="list-group">
-            @foreach ($book->lessons as $lesson)
-                <a href="{{ route('study.lessons.show', $lesson) }}" class="list-group-item list-group-item-action d-flex flex-wrap justify-content-between align-items-center gap-2 py-3">
-                    <span><strong>Bài {{ $lesson->number }}.</strong> {{ $lesson->title }}</span>
-                    @auth
-                        <span class="badge {{ $lesson->is_completed ? 'text-bg-success' : 'text-bg-light' }}">
-                            {{ $lesson->is_completed ? 'Đã học' : 'Chưa học' }}
-                        </span>
-                    @endauth
-                </a>
-            @endforeach
-        </div>
-    @else
+    @forelse (($weeks ?? collect([$lessons])) as $index => $days)
+        @if ($weeks)
+            <h2 class="h5 mt-4">Tuần {{ $index + 1 }}</h2>
+        @endif
+        @if ($days->isEmpty())
+            <p class="text-body-secondary">Sách này chưa có bài ôn tập.</p>
+        @else
+            <div class="list-group">
+                @foreach ($days as $lesson)
+                    <a href="{{ $lesson['href'] }}" class="list-group-item list-group-item-action d-flex flex-wrap justify-content-between align-items-center gap-2 py-3">
+                        <span><strong>{{ $weeks ? 'Ngày '.(($lesson['number'] - 1) % 7 + 1) : 'Bài '.$lesson['number'] }}.</strong> {{ $lesson['title'] }}</span>
+                        @auth
+                            <span class="badge {{ $lesson['completed'] ? 'text-bg-success' : 'text-bg-light' }}">
+                                {{ $lesson['completed'] ? 'Đã học' : 'Chưa học' }}
+                            </span>
+                        @endauth
+                    </a>
+                @endforeach
+            </div>
+        @endif
+    @empty
         <p class="text-body-secondary">Sách này chưa có bài ôn tập.</p>
-    @endif
+    @endforelse
 </x-app-layout>

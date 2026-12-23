@@ -14,6 +14,13 @@
         @endif
     @endauth
 
+    @if ($course)
+        <div class="card card-body d-flex flex-row flex-wrap align-items-center gap-3 mb-4">
+            <h2 class="h5 mb-0 me-auto">{{ $course['title'] }}</h2>
+            <a class="btn btn-primary" href="{{ $course['href'] }}">Mở {{ $course['lessons_count'] }} bài học</a>
+        </div>
+    @endif
+
     @php
         $skillLabels = [
             'grammar' => 'Ngữ pháp',
@@ -23,11 +30,11 @@
         ];
     @endphp
 
-    @forelse ($level->books->groupBy(fn ($book) => $book->skill->value) as $skill => $books)
+    @forelse ($books->groupBy(fn ($book) => $book->skill->value) as $skill => $skillBooks)
         <section class="mb-4">
             <h2 class="h5 mb-3">{{ $skillLabels[$skill] }}</h2>
             <div class="row row-cols-1 row-cols-md-2 g-3">
-                @foreach ($books as $book)
+                @foreach ($skillBooks as $book)
                     <div class="col">
                         <article class="card card-body h-100">
                             <h3 class="h6">

@@ -1,3 +1,11 @@
+@if (request()->attributes->get('studyReactFallback'))
+    <main class="container py-4">
+        @isset($header)
+            <header class="mb-4">{{ $header }}</header>
+        @endisset
+        {{ $slot }}
+    </main>
+@else
 <!DOCTYPE html>
 <html lang="vi">
 <head>
@@ -20,3 +28,4 @@
     </main>
 </body>
 </html>
+@endif

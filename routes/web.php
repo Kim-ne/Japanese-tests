@@ -20,6 +20,10 @@ Route::middleware(Middleware::class)->group(function () {
     Route::get('/books/{book}', [BookController::class, 'show'])->whereNumber('book')->name('study.books.show');
     Route::get('/lessons/{lesson}', [LessonController::class, 'show'])->whereNumber('lesson')->name('study.lessons.show');
 
+    Route::get('/study/n1', [MinnaController::class, 'index'])->defaults('courseLevel', 'N1')->name('study.n1.index');
+    Route::get('/study/n1/{number}/{tab?}', [MinnaController::class, 'show'])
+        ->whereNumber('number')->whereIn('tab', array_keys(Book::N1_COURSE_BOOK_CODES))
+        ->defaults('tab', 'grammar')->defaults('courseLevel', 'N1')->name('study.n1.show');
     Route::get('/study/n2', [MinnaController::class, 'index'])->defaults('courseLevel', 'N2')->name('study.n2.index');
     Route::get('/study/n2/{number}/{tab?}', [MinnaController::class, 'show'])
         ->whereNumber('number')->whereIn('tab', array_keys(Book::N2_COURSE_BOOK_CODES))
@@ -58,6 +62,9 @@ Route::middleware('auth')->group(function () {
     Route::get('/attempts/{attempt}', [AttemptController::class, 'show'])
         ->whereNumber('attempt')->name('attempts.show');
 
+    Route::post('/study/n1/{number}/{tab}/complete', [MinnaController::class, 'complete'])
+        ->whereNumber('number')->whereIn('tab', array_keys(Book::N1_COURSE_BOOK_CODES))
+        ->defaults('courseLevel', 'N1')->name('study.n1.complete');
     Route::post('/study/n2/{number}/{tab}/complete', [MinnaController::class, 'complete'])
         ->whereNumber('number')->whereIn('tab', array_keys(Book::N2_COURSE_BOOK_CODES))
         ->defaults('courseLevel', 'N2')->name('study.n2.complete');

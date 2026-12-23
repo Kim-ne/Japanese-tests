@@ -38,7 +38,7 @@ class MinnaController extends Controller
 
         $previousLesson = $lessons->last(fn ($entry) => $entry->number < $lesson->number);
         $nextLesson = $lessons->first(fn ($entry) => $entry->number > $lesson->number);
-        $hasPractice = in_array($level, ['N2', 'N3', 'N4'], true);
+        $hasPractice = in_array($level, ['N1', 'N2', 'N3', 'N4'], true);
         $practiceFile = strtolower($level).'-grammar-practice.json';
         $tabs = ['grammar' => 'Ngữ pháp', 'vocab' => 'Từ vựng', 'kanji' => 'Kanji'];
 

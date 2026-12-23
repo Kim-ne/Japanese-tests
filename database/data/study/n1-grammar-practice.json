@@ -1,0 +1,282 @@
+{
+  "1": [
+    {
+      "prompt": "先方の回答［　］、契約の締結を見送る可能性がある。",
+      "options": [
+        "いかんでは",
+        "を皮切りに",
+        "をよそに",
+        "ならでは"
+      ],
+      "correct": "いかんでは",
+      "explanation": "Danh từ chỉ kết quả hoặc tình hình + いかんでは. Dùng trong văn phong trang trọng. Tùy câu trả lời của đối tác, có khả năng việc ký hợp đồng sẽ được hoãn."
+    },
+    {
+      "prompt": "今月末［　］、現行の契約は終了いたします。",
+      "options": [
+        "をもって",
+        "をよそに",
+        "にひきかえ",
+        "にたえて"
+      ],
+      "correct": "をもって",
+      "explanation": "Danh từ chỉ mốc thời gian hoặc sự kiện + をもって. Thường gặp trong thông báo. Hợp đồng hiện tại sẽ kết thúc vào cuối tháng này."
+    },
+    {
+      "prompt": "仲介役にふさわしいのは、双方の事情に通じている彼女［　］。",
+      "options": [
+        "をおいてほかにない",
+        "のいかんによらず",
+        "に足る",
+        "に即して"
+      ],
+      "correct": "をおいてほかにない",
+      "explanation": "Danh từ chỉ người hoặc vật + をおいてほかにない. Nhấn mạnh sự lựa chọn duy nhất. Chỉ cô ấy, người hiểu rõ hoàn cảnh của cả hai bên, là lựa chọn phù hợp."
+    }
+  ],
+  "2": [
+    {
+      "prompt": "審査結果［　］、申請者全員に通知を送付します。",
+      "options": [
+        "のいかんにかかわらず",
+        "を差し置いて",
+        "を極めて",
+        "にひきかえ"
+      ],
+      "correct": "のいかんにかかわらず",
+      "explanation": "Danh từ + のいかんにかかわらず. Vế sau giữ nguyên một nguyên tắc hoặc hành động. Dù kết quả xét duyệt thế nào, mọi người nộp đơn đều được thông báo."
+    },
+    {
+      "prompt": "委員会は現場の実情［　］、基準の適用方法を判断した。",
+      "options": [
+        "に即して",
+        "にたえず",
+        "にひきかえ",
+        "を禁じて"
+      ],
+      "correct": "に即して",
+      "explanation": "Danh từ chỉ thực tế hoặc tiêu chí + に即して. Thường đi cùng 判断する hoặc 対応する. Ủy ban căn cứ vào thực tế tại chỗ để quyết định cách áp dụng tiêu chuẩn."
+    },
+    {
+      "prompt": "署名が必須である以上、署名欄が空白の申請書が無効なのは、規則を読み返す［　］。",
+      "options": [
+        "までもない",
+        "ほうがない",
+        "かいがない",
+        "しかない"
+      ],
+      "correct": "までもない",
+      "explanation": "Động từ thể từ điển + までもない. Thường dùng để nói việc xác minh hay giải thích thêm là thừa. Chẳng cần đọc lại quy định cũng biết đơn thiếu chữ ký sẽ không được tiếp nhận."
+    }
+  ],
+  "3": [
+    {
+      "prompt": "独立した調査でも同じ傾向が確認され、この数値は信頼する［　］データと判断された。",
+      "options": [
+        "に足る",
+        "を経る",
+        "を禁じる",
+        "を欠く"
+      ],
+      "correct": "に足る",
+      "explanation": "Động từ thể từ điển + に足る + danh từ. Hay dùng với 信頼する hoặc 検討する. Một khảo sát độc lập cũng thấy xu hướng tương tự, nên số liệu này được đánh giá là đáng tin cậy."
+    },
+    {
+      "prompt": "この評価方法は、数値で示しやすい成果ばかりを重視する［　］。",
+      "options": [
+        "きらいがある",
+        "に違いがある",
+        "をよそにしている",
+        "の限りを尽くす"
+      ],
+      "correct": "きらいがある",
+      "explanation": "Động từ thể từ điển hoặc thể phủ định + きらいがある. Dùng để nhận xét về xu hướng. Cách đánh giá này có xu hướng chỉ coi trọng những thành quả dễ thể hiện bằng số."
+    },
+    {
+      "prompt": "調査対象は全国に及ぶ［　］、回答者は一部の年代に偏っている。",
+      "options": [
+        "とはいえ",
+        "をもって",
+        "にひきかえ",
+        "を余儀なく"
+      ],
+      "correct": "とはいえ",
+      "explanation": "Mệnh đề thể thường hoặc danh từ + とはいえ. Có thể đứng đầu câu để phản hồi ý vừa nêu. Dù khảo sát có phạm vi toàn quốc, người trả lời lại tập trung vào một số nhóm tuổi."
+    }
+  ],
+  "4": [
+    {
+      "prompt": "港の実証実験［　］、同じ排出削減策が近隣の工業地区にも広がった。",
+      "options": [
+        "を皮切りに",
+        "にひきかえ",
+        "のいかんにかかわらず",
+        "を抜きにして"
+      ],
+      "correct": "を皮切りに",
+      "explanation": "Danh từ chỉ hoạt động đầu tiên + を皮切りに. Vế sau thể hiện sự tiếp nối hoặc mở rộng. Từ thử nghiệm ở cảng, biện pháp giảm phát thải tương tự đã được triển khai ở các khu công nghiệp lân cận."
+    },
+    {
+      "prompt": "水不足が深刻な状況［　］も、この地区では再利用水で緑地を維持している。",
+      "options": [
+        "にあって",
+        "にひきかえ",
+        "を極めて",
+        "を皮切りに"
+      ],
+      "correct": "にあって",
+      "explanation": "Danh từ chỉ bối cảnh + にあって. Thể にあっても nêu kết quả trái dự đoán trong hoàn cảnh đó. Ngay cả khi thiếu nước nghiêm trọng, khu vực này vẫn duy trì mảng xanh bằng nước tái sử dụng."
+    },
+    {
+      "prompt": "斜面崩落の危険が高まり、工事の中断［　］。",
+      "options": [
+        "を余儀なくされた",
+        "に足ることになった",
+        "に即してみた",
+        "に堪えなかった"
+      ],
+      "correct": "を余儀なくされた",
+      "explanation": "Danh từ chỉ biện pháp hoặc kết quả + を余儀なくされる. Chủ thể là bên chịu tác động. Nguy cơ sạt lở mái dốc tăng lên, khiến công trình buộc phải tạm dừng."
+    }
+  ],
+  "5": [
+    {
+      "prompt": "出典を隠した上に証言まで歪めており、報道としては見る［　］。",
+      "options": [
+        "に堪えない",
+        "をものともしない",
+        "を皮切りにする",
+        "のいかんではない"
+      ],
+      "correct": "に堪えない",
+      "explanation": "Trong cách dùng này, động từ như 見る hoặc 聞く + に堪えない. Bản tin đã giấu nguồn lại còn bóp méo lời chứng, xem thật không chịu nổi."
+    },
+    {
+      "prompt": "関係者の抗議［　］、編集部は訂正を出さないまま記事を再掲載した。",
+      "options": [
+        "をよそに",
+        "に先立って",
+        "をもっても",
+        "に即して"
+      ],
+      "correct": "をよそに",
+      "explanation": "Danh từ chỉ sự lo lắng, phản ứng hoặc tình hình + をよそに. Hàm ý chủ thể không để tâm. Mặc cho những người liên quan phản đối, ban biên tập đăng lại bài mà vẫn không đính chính."
+    },
+    {
+      "prompt": "資料が誰でも閲覧できる旧館［　］、新館では事前の申請が必要だ。",
+      "options": [
+        "にひきかえ",
+        "を経て",
+        "に先駆けて",
+        "を皮切りに"
+      ],
+      "correct": "にひきかえ",
+      "explanation": "Danh từ hoặc mệnh đề danh từ hóa bằng の + にひきかえ. Làm nổi bật sự đối lập. Khác với tòa cũ nơi ai cũng xem được tài liệu, ở tòa mới phải đăng ký trước."
+    }
+  ],
+  "6": [
+    {
+      "prompt": "繁忙期の負担を減らす［　］、各部署の応援体制を見直した。",
+      "options": [
+        "べく",
+        "そばから",
+        "までもなく",
+        "なり"
+      ],
+      "correct": "べく",
+      "explanation": "Động từ thể từ điển + べく. Với する dùng するべく hoặc すべく. Thường gặp trong văn viết. Nhằm giảm gánh nặng mùa cao điểm, công ty rà soát lại cách các bộ phận hỗ trợ nhau."
+    },
+    {
+      "prompt": "全国規模の催し［　］、一部署だけで人員を確保するのは難しい。",
+      "options": [
+        "ともなると",
+        "ならでは",
+        "を顧みず",
+        "をもって"
+      ],
+      "correct": "ともなると",
+      "explanation": "Danh từ hoặc động từ thể từ điển + ともなると. Vế sau nêu hệ quả gắn với cấp độ ấy. Đến mức sự kiện toàn quốc thì một phòng ban khó tự bố trí đủ người."
+    },
+    {
+      "prompt": "仮の勤務表を直す［　］欠員の連絡が入り、調整がいっこうに終わらない。",
+      "options": [
+        "そばから",
+        "がてら",
+        "までもなく",
+        "にあたって"
+      ],
+      "correct": "そばから",
+      "explanation": "Động từ thể từ điển hoặc thể た + そばから. Hay dùng khi người nói thấy bất lực hoặc bực. Cứ vừa sửa lịch làm việc tạm xong lại có báo thiếu người, nên mãi chưa điều chỉnh xong."
+    }
+  ],
+  "7": [
+    {
+      "prompt": "点検員は道路の異常を発見する［　］、無線で通行止めを要請した。",
+      "options": [
+        "が早いか",
+        "をよそに",
+        "までもなく",
+        "に足る"
+      ],
+      "correct": "が早いか",
+      "explanation": "Động từ thể từ điển + が早いか. Nhấn mạnh hai diễn biến sát nhau. Vừa phát hiện bất thường trên đường, nhân viên kiểm tra đã dùng bộ đàm yêu cầu chặn lưu thông."
+    },
+    {
+      "prompt": "救助隊は強風［　］、夜明け前に孤立した集落にたどり着いた。",
+      "options": [
+        "をものともせず",
+        "を禁じ得ず",
+        "に引き換えず",
+        "をおいてほかになく"
+      ],
+      "correct": "をものともせず",
+      "explanation": "Danh từ chỉ trở ngại + をものともせず. Nhấn mạnh người hành động vượt qua trở ngại. Đội cứu hộ bất chấp gió mạnh và đến được khu dân cư bị cô lập trước bình minh."
+    },
+    {
+      "prompt": "運転再開後の最初の朝［　］、駅では普段より多くの係員が案内に立った。",
+      "options": [
+        "とあって",
+        "ならでは",
+        "までもなく",
+        "のいかんにかかわらず"
+      ],
+      "correct": "とあって",
+      "explanation": "Mệnh đề thể thường hoặc danh từ + とあって. Dùng để thuật lại tình huống quan sát được. Vì là sáng đầu tiên sau khi tàu chạy lại nên nhà ga bố trí nhiều nhân viên hướng dẫn hơn thường lệ."
+    }
+  ],
+  "8": [
+    {
+      "prompt": "審査委員長［　］、当事者との利害関係を届け出なかった。",
+      "options": [
+        "ともあろうものが",
+        "ならではの",
+        "のいかんでは",
+        "にあっても"
+      ],
+      "correct": "ともあろうものが",
+      "explanation": "Danh từ chỉ vai trò đáng tin cậy + ともあろうものが. Thể hiện thất vọng hoặc phê phán. Đến chủ tịch hội đồng xét duyệt mà cũng không khai báo quan hệ lợi ích với bên liên quan."
+    },
+    {
+      "prompt": "相談者の個人情報が無断で公表されたことに、憤り［　］。",
+      "options": [
+        "を禁じ得ない",
+        "をものともしない",
+        "に即している",
+        "を皮切りにした"
+      ],
+      "correct": "を禁じ得ない",
+      "explanation": "Danh từ chỉ cảm xúc như 憤り hoặc 驚き + を禁じ得ない. Dùng trong văn phong trang trọng. Không thể kìm được sự phẫn nộ trước việc thông tin cá nhân của người xin tư vấn bị công bố trái phép."
+    },
+    {
+      "prompt": "この調査報告は、従来の審査方法に対する疑問を呼び起こさ［　］。",
+      "options": [
+        "ずにはおかない",
+        "ないまでもない",
+        "ぬものなら",
+        "ないばかりだ"
+      ],
+      "correct": "ずにはおかない",
+      "explanation": "Động từ thể ない bỏ ない + ずにはおかない. Với する dùng せずにはおかない. Báo cáo khảo sát này chắc chắn sẽ làm dấy lên nghi vấn về cách xét duyệt lâu nay."
+    }
+  ]
+}

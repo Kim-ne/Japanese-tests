@@ -36,7 +36,7 @@
                 @if ($question->passage?->content)
                     <details class="mb-2">
                         <summary>Đoạn văn</summary>
-                        <p lang="ja" class="mt-2 mb-0">{{ $question->passage->content }}</p>
+                        <p lang="ja" class="mt-2 mb-0">{!! nl2br(e($question->passage->content), false) !!}</p>
                     </details>
                 @endif
 

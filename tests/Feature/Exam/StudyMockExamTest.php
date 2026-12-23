@@ -3,6 +3,7 @@
 use App\Models\Exam;
 use App\Models\ExamAttempt;
 use App\Models\User;
+use Database\Seeders\SampleN1ExamSeeder;
 use Database\Seeders\SampleN2ExamSeeder;
 use Database\Seeders\SampleN3ExamSeeder;
 use Database\Seeders\SampleN4ExamSeeder;
@@ -69,6 +70,7 @@ it('publishes each study mock once and scores its timed sections', function (str
     $this->get(route('attempts.review', $attempt))->assertOk()->assertSee($audioQuestion->explanation);
     $this->get($audioUrl)->assertNotFound();
 })->with([
+    'N1' => ['N1', 'Thi thử N1 · Ôn tập 8 chủ đề', SampleN1ExamSeeder::class, [110, 55], [23, 7], [[56, 60], [60, 60], [51, 60]]],
     'N2' => ['N2', 'Thi thử N2 · Ôn tập 8 chủ đề', SampleN2ExamSeeder::class, [105, 50], [18, 6], [[55, 60], [60, 60], [50, 60]]],
     'N3' => ['N3', 'Thi thử N3 · Ôn tập 12 chủ đề', SampleN3ExamSeeder::class, [30, 70, 40], [12, 16, 10], [[57, 60], [60, 60], [54, 60]]],
     'N4' => ['N4', 'Thi thử N4 · Ôn tập Minna II', SampleN4ExamSeeder::class, [25, 55, 35], [12, 14, 8], [[115, 120], [53, 60]]],

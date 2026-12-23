@@ -32,7 +32,7 @@
                 @foreach ($part->groupBy(fn ($question) => $question['passage']['id'] ?? 0) as $passageQuestions)
                     @if ($passage = $passageQuestions->first()['passage'])
                         @if ($passage['content'])
-                            <p lang="ja" class="alert alert-secondary">{{ $passage['content'] }}</p>
+                            <p lang="ja" class="alert alert-secondary">{!! nl2br(e($passage['content']), false) !!}</p>
                         @endif
                         @if ($attemptSection->section->has_audio && $passage['has_audio'])
                             <x-attempts.audio :url="route('attempts.sections.audio', [$attempt, $attemptSection->section_id, 'passage', $passage['id']])" label="Audio dùng chung cho nhóm câu" />

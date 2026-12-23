@@ -41,3 +41,9 @@ Lộ trình theo 6 tuần của Sōmatome, mỗi tuần có 6 ngày học theo c
 ## Ôn tập N2 theo chủ đề
 
 Bộ 8 bài tham khảo các nhóm tình huống trong Tango N2 2500 và Sōmatome N2 Kanji, nhóm mẫu câu trong Ngữ pháp Shinkanzen N2 và dạng đọc hiểu trong Shinkanzen N2 Dokkai. JP biên soạn từ, lời giải, ví dụ và câu luyện cho từng chủ đề. Âm đọc và số nét đối chiếu với KANJIDIC2.
+
+## Ôn tập N1 theo chủ đề
+
+[Drive N1 trong kế hoạch](https://drive.google.com/drive/folders/1451604QICFd_zpWxYXLz5jJj6z2Xh4RI?usp=sharing) cung cấp *Ngữ pháp Shinkanzen N1 – bản tiếng Việt*, *Tổng hợp 99 mẫu ngữ pháp N1*, *2000 từ vựng N1* và *Tổng hợp Kanji N1*. JP dựa vào nhóm chức năng của các mẫu câu, phạm vi từ vựng và cách phân biệt âm On/Kun để soạn tám bài theo tình huống. Âm đọc và số nét được đối chiếu với KANJIDIC2. Diễn giải, ví dụ và bài luyện do JP biên soạn.
+
+Đề mẫu N1 tham khảo dạng đọc và nghe trong *35 ngày làm chủ đề thi N1* của cùng thư mục Drive. Bài đọc, kịch bản nghe, câu hỏi và lời giải đều do JP soạn cho đề rút gọn. [Cấu trúc câu hỏi N1 của JLPT](https://www.jlpt.jp/e/guideline/pdf/n1_e.pdf) · [Thời lượng N1 hiện hành theo JEES](https://info.jees-jlpt.jp/info/2026-2jisshiannnai.html).

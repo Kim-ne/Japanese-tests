@@ -1,0 +1,515 @@
+{
+  "level": "N1",
+  "title": "Thi thử N1 · Ôn tập 8 chủ đề",
+  "description": "Đề mẫu rút gọn gồm 30 câu tự soạn. Từ vựng, Kanji, Ngữ pháp và Đọc hiểu làm chung trong 110 phút. Phần Nghe hiểu có 55 phút riêng với 7 đoạn audio. Điểm quy đổi dùng để luyện tập.",
+  "parts": [
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "language_knowledge",
+      "mondai_no": 1,
+      "type": "vocabulary",
+      "instruction": "Chọn cách đọc của từ trong ngoặc 「 」.",
+      "questions": [
+        {
+          "content": "市は委員に調査を「委嘱」した。",
+          "options": [
+            "いさく",
+            "いしょく",
+            "いぞく",
+            "いしゅく"
+          ],
+          "correct_option": 2,
+          "explanation": "委嘱 đọc là いしょく, nghĩa là chính thức giao hoặc mời đảm nhiệm công việc."
+        },
+        {
+          "content": "両社は契約締結に向けて「折衝」を重ねた。",
+          "options": [
+            "せつしょう",
+            "せっそう",
+            "せっしょう",
+            "せきしょう"
+          ],
+          "correct_option": 3,
+          "explanation": "折衝 đọc là せっしょう, chỉ việc đàm phán để dung hòa các yêu cầu."
+        },
+        {
+          "content": "事故の影響で物流が「逼迫」している。",
+          "options": [
+            "ひばく",
+            "ふくはく",
+            "ひつばく",
+            "ひっぱく"
+          ],
+          "correct_option": 4,
+          "explanation": "逼迫 đọc là ひっぱく, chỉ tình thế căng thẳng khi nguồn lực dần không đủ đáp ứng."
+        }
+      ]
+    },
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "language_knowledge",
+      "mondai_no": 2,
+      "type": "vocabulary",
+      "instruction": "Chọn từ hợp với ngữ cảnh.",
+      "questions": [
+        {
+          "content": "制度は残っているものの、誰も手順に従わず、事実上（　）している。",
+          "options": [
+            "形骸化",
+            "具体化",
+            "一元化",
+            "簡素化"
+          ],
+          "correct_option": 1,
+          "explanation": "制度 còn tồn tại trên danh nghĩa nhưng mất tác dụng thực tế, đúng với 形骸化."
+        },
+        {
+          "content": "発表前に、共同開催に応じてもらえるかどうか先方の意向を（　）した。",
+          "options": [
+            "精査",
+            "打診",
+            "指摘",
+            "踏襲"
+          ],
+          "correct_option": 2,
+          "explanation": "打診 là hỏi thăm dò trước để biết đối phương có thể đồng ý hay không."
+        },
+        {
+          "content": "利用者の予測と実際の動きに大きな（　）があり、計画を根本から見直すことになった。",
+          "options": [
+            "融通",
+            "整合",
+            "乖離",
+            "均衡"
+          ],
+          "correct_option": 3,
+          "explanation": "乖離 chỉ khoảng cách giữa dự đoán và thực tế. 整合 và 均衡 lần lượt gợi sự tương thích và cân bằng."
+        }
+      ]
+    },
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "language_knowledge",
+      "mondai_no": 3,
+      "type": "vocabulary",
+      "instruction": "Chọn cách diễn đạt gần nghĩa nhất với phần trong ngoặc 「 」.",
+      "questions": [
+        {
+          "content": "臨時の担当者だけでは、現場の対応が「滞る」おそれがある。",
+          "options": [
+            "一定の速さで進む",
+            "別の部署に移る",
+            "必要以上に早く進む",
+            "予定どおりに進まなくなる"
+          ],
+          "correct_option": 4,
+          "explanation": "滞る là bị chậm lại hoặc đình trệ, tương ứng với việc không tiến triển đúng dự kiến."
+        },
+        {
+          "content": "選定の過程があまりに「恣意的」だと指摘された。",
+          "options": [
+            "決める側の都合に左右されている",
+            "合意した基準で決められている",
+            "双方の要望が細かく反映されている",
+            "過去の決定例に忠実である"
+          ],
+          "correct_option": 1,
+          "explanation": "恣意的 chỉ cách quyết định tùy theo ý người có quyền, thiếu căn cứ hoặc tiêu chí nhất quán."
+        }
+      ]
+    },
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "language_knowledge",
+      "mondai_no": 4,
+      "type": "vocabulary",
+      "instruction": "Chọn câu dùng từ đúng với nghĩa hành chính hoặc công việc.",
+      "questions": [
+        {
+          "content": "所管",
+          "options": [
+            "作業員は壊れた部品を倉庫に所管した。",
+            "この道路の維持管理は県の所管である。",
+            "話し合いで席順の所管を希望順に決めた。",
+            "館内の温度をつまみで所管できる。"
+          ],
+          "correct_option": 2,
+          "explanation": "県の所管 nghĩa là thuộc phạm vi quản lý của tỉnh. 所管 không dùng thay cho 保管 hoặc 調節."
+        },
+        {
+          "content": "顕彰",
+          "options": [
+            "会員証に今年の有効期限を顕彰した。",
+            "締め切りまでの残り時間を顕彰した。",
+            "資料館は地域の芸能を守った人々の功績を顕彰した。",
+            "営業所は傷んだ商品を顕彰して処分した。"
+          ],
+          "correct_option": 3,
+          "explanation": "顕彰する dùng khi làm cho công lao của ai đó được biết tới và được tôn vinh."
+        }
+      ]
+    },
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "language_knowledge",
+      "mondai_no": 5,
+      "type": "grammar",
+      "instruction": "Chọn mẫu ngữ pháp thích hợp.",
+      "questions": [
+        {
+          "content": "担当者は、申請者の年齢（　）、全件を同じ基準で審査します。",
+          "options": [
+            "を余儀なくされ",
+            "にひきかえ",
+            "を皮切りに",
+            "のいかんにかかわらず"
+          ],
+          "correct_option": 4,
+          "explanation": "のいかんにかかわらず diễn đạt bất kể tuổi tác, phù hợp với việc áp dụng cùng một tiêu chí."
+        },
+        {
+          "content": "集計方法を改めた（　）、元のデータが欠けている以上、正確さには限界がある。",
+          "options": [
+            "とはいえ",
+            "そばから",
+            "が早いか",
+            "をもって"
+          ],
+          "correct_option": 1,
+          "explanation": "とはいえ thừa nhận đã sửa cách tổng hợp rồi nêu giới hạn còn tồn tại."
+        }
+      ]
+    },
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "language_knowledge",
+      "mondai_no": 6,
+      "type": "grammar",
+      "instruction": "Chọn cụm từ điền vào vị trí ★ sau khi sắp xếp bốn cụm.",
+      "questions": [
+        {
+          "content": "委員会は、調査の結果を ＿＿ ＿＿ ★ ＿＿ 方針を示した。",
+          "options": [
+            "公表する",
+            "個人が",
+            "特定されない",
+            "形で"
+          ],
+          "correct_option": 4,
+          "explanation": "Thứ tự đúng là 個人が → 特定されない → 形で → 公表する. Ủy ban nêu chủ trương công bố kết quả theo cách không thể nhận diện cá nhân."
+        }
+      ]
+    },
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "language_knowledge",
+      "mondai_no": 7,
+      "type": "grammar",
+      "instruction": "Đọc văn cảnh và chọn cụm từ nối mạch lập luận.",
+      "questions": [
+        {
+          "content": "（　）に入る最も適切な表現はどれか。",
+          "options": [
+            "この制度が廃止されるのを待って",
+            "対象となる人を減らしたからといって",
+            "手続きを難しくするべく",
+            "支援が必要な人まで取り残さないよう"
+          ],
+          "correct_option": 4,
+          "explanation": "Câu trước nêu rào cản do giấy tờ, câu sau nêu cách khắc phục là cho bổ sung giấy tờ sau. 取り残さないよう diễn đạt mục đích của cách xử lý này.",
+          "passage": "審査には一定の書類が必要だが、その準備が難しい人ほど支援を必要としていることがある。そこで当センターでは、（　）、まず事情を聞き取り、足りない書類は後から提出できる仕組みにした。"
+        }
+      ]
+    },
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "reading",
+      "mondai_no": 8,
+      "type": "reading",
+      "instruction": "Đọc đoạn ngắn và xác định hàm ý.",
+      "questions": [
+        {
+          "content": "筆者が「一歩手前の問い」と呼んでいるのは何か。",
+          "options": [
+            "閲覧数をどこまで増やせば成功と呼べるか",
+            "そもそもどんな人に、何のために情報を届けるのか",
+            "紙の資料に戻せば閲覧数を増やせるか",
+            "競合するサイトがどの数字を公表しているか"
+          ],
+          "correct_option": 2,
+          "explanation": "Tác giả muốn quay lại mục đích và đối tượng của việc công bố trước khi hỏi cách tăng một chỉ số.",
+          "passage": "資料を公開した担当者から、閲覧数をどう増やせばよいかと相談を受ける。だが、まず立ち戻るべきは一歩手前の問いだ。すでに手続きに慣れている人が同じページを何度も開いても、必要な情報に一度もたどり着けなかった人の困りごとは減らない。指標を取り替えるだけで済む話ではないのである。"
+        }
+      ]
+    },
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "reading",
+      "mondai_no": 9,
+      "type": "reading",
+      "instruction": "Đọc đoạn văn và trả lời về biện pháp và mục đích.",
+      "questions": [
+        {
+          "content": "予約の仕組みを残した理由は何か。",
+          "options": [
+            "遠方から来る人は事前に席を確保できるため",
+            "空席が出たとき職員を減らせるため",
+            "従来のアプリ利用者数を増やすため",
+            "当日席を利用する人を減らすため"
+          ],
+          "correct_option": 1,
+          "explanation": "Đoạn đầu nói rõ người ở xa hưởng lợi từ việc có thể chủ động giữ chỗ.",
+          "passage": "市立図書館では、席の不足を解消するため、席の予約をすべてアプリで受け付けていた。しかし試行後の調査では、予約が入ったまま使われない席があり、一方で、アプリを使えない人は空席の有無さえ知りにくいことが分かった。運営側は、予約機能を廃止する案も検討したが、遠方から来る利用者にとって席を確保できる利点は残したいと考えた。\n\nそこで予約席と当日席を分け、予約時刻から二十分たっても利用者が来なければ、その席を当日席として開放することにした。ただし、開放する席をアプリに載せるだけでは同じ問題が繰り返される。入り口の案内板にも空き状況を出し、職員がその場で受付できるようにした。\n\n変更後は満席となる時間帯が短くなったが、担当者は「利用が増えたという数字だけで完了と判断するつもりはない」と述べた。空きが表示されても、利用の仕方を知らず帰る人がいるかもしれない。次に調べるのは、制度が用意した入口を、実際に誰が使えたかである。"
+        },
+        {
+          "content": "担当者が次に確認しようとしていることは何か。",
+          "options": [
+            "アプリの予約時間を二十分に統一できるか",
+            "予約席をすべて当日席に置き換えられるか",
+            "新たな利用方法が、必要な人に実際に使われているか",
+            "満席にならないよう利用時間を短くできるか"
+          ],
+          "correct_option": 3,
+          "explanation": "Đoạn cuối chuyển trọng tâm từ số lượt sử dụng sang việc ai thực sự tiếp cận được các cách đặt chỗ mới.",
+          "passage": "市立図書館では、席の不足を解消するため、席の予約をすべてアプリで受け付けていた。しかし試行後の調査では、予約が入ったまま使われない席があり、一方で、アプリを使えない人は空席の有無さえ知りにくいことが分かった。運営側は、予約機能を廃止する案も検討したが、遠方から来る利用者にとって席を確保できる利点は残したいと考えた。\n\nそこで予約席と当日席を分け、予約時刻から二十分たっても利用者が来なければ、その席を当日席として開放することにした。ただし、開放する席をアプリに載せるだけでは同じ問題が繰り返される。入り口の案内板にも空き状況を出し、職員がその場で受付できるようにした。\n\n変更後は満席となる時間帯が短くなったが、担当者は「利用が増えたという数字だけで完了と判断するつもりはない」と述べた。空きが表示されても、利用の仕方を知らず帰る人がいるかもしれない。次に調べるのは、制度が用意した入口を、実際に誰が使えたかである。"
+        }
+      ]
+    },
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "reading",
+      "mondai_no": 10,
+      "type": "reading",
+      "instruction": "Đọc bài giải thích và chọn kết luận phù hợp với bằng chứng.",
+      "questions": [
+        {
+          "content": "筆者が調査結果から直ちには言えないと考えているのはどれか。",
+          "options": [
+            "導入後、商店で計量した廃棄量は少なくなった。",
+            "店舗以外で捨てられた食品の量にも調査の余地がある。",
+            "値引きによって地域全体の食品廃棄が減った。",
+            "売り場に残った食品だけが今回の集計に入った。"
+          ],
+          "correct_option": 3,
+          "explanation": "Số liệu chỉ đo rác thực phẩm tại cửa hàng. Chưa biết một phần thực phẩm có chuyển sang bị bỏ ở nhà nên chưa thể kết luận cho toàn khu vực.",
+          "passage": "市内の商店が閉店前に値引きしたところ、店舗で計量する食品廃棄は三割減った。これを受け、事業の報告書は対策の有効性を強調した。しかし計量対象は売り場に残った食品に限られる。買い手が使い切れずに家庭で廃棄した分が増えていれば、減ったように見える量の一部は、場所を変えただけかもしれない。対策そのものを否定する理由にはならないが、何が測定の外に置かれたかを確かめる必要はある。"
+        }
+      ]
+    },
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "reading",
+      "mondai_no": 11,
+      "type": "reading",
+      "instruction": "So sánh hai văn bản và xác định điểm chung hoặc khác biệt.",
+      "questions": [
+        {
+          "content": "AとBの両方が必要だと考えているのは何か。",
+          "options": [
+            "審議中から全発言を実名で公開すること",
+            "市民が結論に至った経緯を確かめられるようにすること",
+            "個別の反対意見を公表せず、結論だけを出すこと",
+            "公開に先立ち、審議会を廃止すること"
+          ],
+          "correct_option": 2,
+          "explanation": "Cả A lẫn B đều muốn người dân xem được quá trình đi đến kết luận, dù khác về phạm vi và thời điểm công bố.",
+          "passage": "A：市の審議会ではすべての議事録を公開すべきだ。結論だけでは、どの意見にどのような理由で重みが置かれたのか分からない。発言者の個人情報は伏せるとしても、異論がどの段階で退けられたかは確認できる形で残すべきだ。\n\nB：審議の経緯を市民が確かめられることは重要だ。ただ、構想段階の発言が逐一公開されるとなると、委員はまだ検討に値するだけの案を口に出しにくくなる。最終決定に至った根拠と主要な異論は、決定後に整理して公表するのがよい。"
+        },
+        {
+          "content": "BがAよりも慎重なのはなぜか。",
+          "options": [
+            "個人情報を伏せる技術がないから",
+            "市民が資料を理解できないと考えているから",
+            "発言者の人数を減らしたいから",
+            "検討途中の発言まで公表すると、案を出しにくくなると考えているから"
+          ],
+          "correct_option": 4,
+          "explanation": "B cho rằng công bố từng ý kiến ở giai đoạn phác thảo có thể khiến thành viên ngại nêu phương án đang cân nhắc.",
+          "passage": "A：市の審議会ではすべての議事録を公開すべきだ。結論だけでは、どの意見にどのような理由で重みが置かれたのか分からない。発言者の個人情報は伏せるとしても、異論がどの段階で退けられたかは確認できる形で残すべきだ。\n\nB：審議の経緯を市民が確かめられることは重要だ。ただ、構想段階の発言が逐一公開されるとなると、委員はまだ検討に値するだけの案を口に出しにくくなる。最終決定に至った根拠と主要な異論は、決定後に整理して公表するのがよい。"
+        }
+      ]
+    },
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "reading",
+      "mondai_no": 12,
+      "type": "reading",
+      "instruction": "Đọc bài dài, xác định vai trò của chi tiết và luận điểm.",
+      "questions": [
+        {
+          "content": "研修生が映像を見た結果、何が分かったか。",
+          "options": [
+            "映像だけでは職人の判断の理由まで分からず、質問の手がかりになること",
+            "工程別に整理すれば職人の判断をすべて再現できること",
+            "失敗場面を省いたほうが質問が増えること",
+            "図面だけで糸への対応を判断できること"
+          ],
+          "correct_option": 1,
+          "explanation": "Học viên thấy lúc nghệ nhân dừng tay nhưng không hiểu lý do. Video giúp họ biết cần hỏi gì.",
+          "passage": "道具がひとつ失われると、それを使う手の動きも失われる。地域の工房で織り機の保存計画を進めたとき、保存すべき対象は機械そのものだと考えられていた。だが、修復に来た職人は、機械を動かすには、糸の湿り具合や音の変化を手がかりに調整しなければならないと指摘した。図面を精密に残しても、その判断の仕方は図面から読み取れないというのだ。\n\nそこで工房は、完成品ができるまでの作業を、失敗を含めて映像に収めた。試行の初めには、この映像を詳しく編集し、工程ごとに分類すれば技術を伝えられると期待されていた。しかし映像を見た研修生は、職人が手を止めた場面には気づいても、その理由を聞かない限り、どの変化に反応したのか分からなかった。映像は答えを示すというより、尋ねるべきことを浮かび上がらせたのである。\n\nこの経験を経て、工房は公開日の一部を実演と対話に充てることにした。保存資料は、その場に来られない人にも届く。一方、同じ資料を前に質問を交わせる場があれば、映像だけでは気づきにくい判断の筋道が見えてくる。継承とは、正しい情報を並べて渡す作業だけではない。次の使い手が疑問を持ち、確かめられる条件を整える営みでもある。"
+        },
+        {
+          "content": "筆者がこの文章で最も伝えたいことは何か。",
+          "options": [
+            "保存とは、実物と図面を見られる場所を設けることである。",
+            "映像を十分に詳しく作れば、実演に掛かる費用を減らせる。",
+            "技術を継承するには、記録を残したうえで、受け手が疑問を確かめる機会も設けることが大切だ。",
+            "新しい使い手は、手順を覚えるまで理由を尋ねないほうがよい。"
+          ],
+          "correct_option": 3,
+          "explanation": "Kết bài nhấn mạnh việc lưu hồ sơ và tạo điều kiện để thế hệ sau hỏi, thử và hiểu vì sao người đi trước xử lý như vậy.",
+          "passage": "道具がひとつ失われると、それを使う手の動きも失われる。地域の工房で織り機の保存計画を進めたとき、保存すべき対象は機械そのものだと考えられていた。だが、修復に来た職人は、機械を動かすには、糸の湿り具合や音の変化を手がかりに調整しなければならないと指摘した。図面を精密に残しても、その判断の仕方は図面から読み取れないというのだ。\n\nそこで工房は、完成品ができるまでの作業を、失敗を含めて映像に収めた。試行の初めには、この映像を詳しく編集し、工程ごとに分類すれば技術を伝えられると期待されていた。しかし映像を見た研修生は、職人が手を止めた場面には気づいても、その理由を聞かない限り、どの変化に反応したのか分からなかった。映像は答えを示すというより、尋ねるべきことを浮かび上がらせたのである。\n\nこの経験を経て、工房は公開日の一部を実演と対話に充てることにした。保存資料は、その場に来られない人にも届く。一方、同じ資料を前に質問を交わせる場があれば、映像だけでは気づきにくい判断の筋道が見えてくる。継承とは、正しい情報を並べて渡す作業だけではない。次の使い手が疑問を持ち、確かめられる条件を整える営みでもある。"
+        }
+      ]
+    },
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "reading",
+      "mondai_no": 13,
+      "type": "reading",
+      "instruction": "Tìm phương án thỏa đồng thời các điều kiện trong thông báo.",
+      "questions": [
+        {
+          "content": "土曜しか来られない人が初回に原本を閲覧したい。二名分の予約を木曜の正午に申し込む場合、どの枠を選べばよいか。",
+          "options": [
+            "A　土曜午前",
+            "B　土曜午後",
+            "C　土曜夕方",
+            "D　日曜午前"
+          ],
+          "correct_option": 2,
+          "explanation": "B là khung thứ Bảy cho người lần đầu, còn đủ hai chỗ và nhận đăng ký đến trưa thứ Sáu.",
+          "passage": "市史資料室・原本閲覧会の案内。原本を見るには全員の予約が必要です。下記の残席は、それぞれの枠の予約可能人数です。\nA　土曜午前：初回可、残り一名、金曜正午締め切り。\nB　土曜午後：初回可、残り三名、金曜正午締め切り。\nC　土曜夕方：利用経験者のみ、残り四名、金曜正午締め切り。\nD　日曜午前：初回可、残り三名、金曜正午締め切り。"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 1,
+      "type": "listening",
+      "instruction": "Nghe hội thoại và chọn việc cần làm trước hoặc bước tiếp theo.",
+      "questions": [
+        {
+          "content": "担当者はまず何をしますか。",
+          "options": [
+            "資料を全員に配信する",
+            "対象外の項目を削除する",
+            "公開の範囲を法務に確認する",
+            "新しい版を印刷する"
+          ],
+          "correct_option": 3,
+          "explanation": "Người quản lý yêu cầu hỏi bộ phận pháp chế về phạm vi công bố trước khi sửa hoặc gửi tài liệu.",
+          "audio_path": "01.m4a"
+        },
+        {
+          "content": "現地班はこのあと何をしますか。",
+          "options": [
+            "迂回路の案内板を先に出す",
+            "道路の通行止めを解除する",
+            "測定器を倉庫に戻す",
+            "住民への説明会を開く"
+          ],
+          "correct_option": 1,
+          "explanation": "Đội hiện trường được yêu cầu đặt bảng chỉ đường vòng ngay để tránh xe tiếp tục đi vào đường đã bị chặn.",
+          "audio_path": "02.m4a"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 2,
+      "type": "listening",
+      "instruction": "Nghe và xác định lý do hoặc chi tiết quan trọng.",
+      "questions": [
+        {
+          "content": "委員会が結論を出さなかったのはなぜですか。",
+          "options": [
+            "委員の出席者が足りなかったから",
+            "資料が当日まで届かなかったから",
+            "調査の費用が認められなかったから",
+            "条件の異なるデータが区別されていなかったから"
+          ],
+          "correct_option": 4,
+          "explanation": "Báo cáo gộp ngày thường và ngày có sự kiện, nên hội đồng chưa thể so sánh trên cùng điều kiện.",
+          "audio_path": "03.m4a"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 3,
+      "type": "listening",
+      "instruction": "Nghe toàn bài. Câu hỏi và các phương án đều phát trong audio.",
+      "questions": [
+        {
+          "content": "音声で読まれる問いに答えてください。",
+          "options": [
+            "音声の選択肢１",
+            "音声の選択肢２",
+            "音声の選択肢３",
+            "音声の選択肢４"
+          ],
+          "correct_option": 2,
+          "explanation": "Ý chính của bài là cần làm rõ cơ sở của quyết định tự động để người liên quan có thể hỏi hoặc yêu cầu xem xét lại.",
+          "audio_path": "04.m4a"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 4,
+      "type": "listening",
+      "instruction": "Nghe một lời thoại ngắn và chọn lời đáp được đọc trong audio.",
+      "questions": [
+        {
+          "content": "音声の発言に対する応答を選んでください。",
+          "options": [
+            "音声の選択肢１",
+            "音声の選択肢２",
+            "音声の選択肢３"
+          ],
+          "correct_option": 3,
+          "explanation": "Lời đề nghị là giữ nguyên số trang trích dẫn. Phương án 3 xác nhận sẽ giữ số trang và chỉ sửa chú thích.",
+          "audio_path": "05.m4a"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 5,
+      "type": "listening",
+      "instruction": "Kết hợp thông tin từ nhiều người để chọn phương án.",
+      "questions": [
+        {
+          "content": "研修会はどの部屋を予約しますか。",
+          "options": [
+            "第一会議室",
+            "第二会議室",
+            "第三会議室",
+            "第四会議室"
+          ],
+          "correct_option": 2,
+          "explanation": "Phòng 2 đáp ứng đủ 25 chỗ, có thiết bị ghi âm và dùng được vào chiều thứ Sáu.",
+          "audio_path": "06.m4a"
+        },
+        {
+          "content": "市はどの方法で試作品を公開しますか。",
+          "options": [
+            "図面と解説だけを全体公開する",
+            "実機のみを研究者に限定して公開する",
+            "写真と実演を別々の有料会場で公開する",
+            "写真と映像を公開し、実演は予約制にする"
+          ],
+          "correct_option": 4,
+          "explanation": "Các bên thống nhất công bố ảnh và video để người ở xa xem được, đồng thời giới hạn số người dự thực diễn bằng đặt chỗ.",
+          "audio_path": "07.m4a"
+        }
+      ]
+    }
+  ]
+}

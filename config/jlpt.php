@@ -12,7 +12,7 @@ $twoGroups = [
 ];
 
 return [
-    // Số liệu tạm theo Phụ lục A của JLPT_PLAN.md, chưa đối chiếu nguồn chính thức.
+    // Điểm theo Phụ lục A. Thời lượng N1/N2 đối chiếu hướng dẫn JLPT của JEES.
     'total_score' => 180,
     'grace_seconds' => (int) env('JLPT_GRACE_SECONDS', 5),
     'autosave_per_minute' => (int) env('JLPT_AUTOSAVE_PER_MINUTE', 120),
@@ -53,7 +53,7 @@ return [
             'score_groups' => $threeGroups,
             'sections' => [
                 'language_knowledge_reading' => ['duration_min' => 110, 'has_audio' => false],
-                'listening' => ['duration_min' => 60, 'has_audio' => true],
+                'listening' => ['duration_min' => 55, 'has_audio' => true],
             ],
         ],
         'N2' => [

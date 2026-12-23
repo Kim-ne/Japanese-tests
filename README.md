@@ -17,6 +17,7 @@ docker compose exec app php artisan db:seed --class=SampleN4ExamSeeder --force
 docker compose exec app php artisan db:seed --class=SampleN5MinnaExamSeeder --force
 docker compose exec app php artisan db:seed --class=SampleN3ExamSeeder --force
 docker compose exec app php artisan db:seed --class=SampleN2ExamSeeder --force
+docker compose exec app php artisan db:seed --class=SampleN1ExamSeeder --force
 ```
 
 - [Ôn tập](http://localhost:8080/levels) có bài theo từng cấp. Khách có thể đọc bài. Đăng nhập để đánh dấu đã học và lưu tiến độ.
@@ -28,6 +29,8 @@ Khóa Laravel, dữ liệu MySQL và audio lưu trong các volume `app-state`, `
 
 [Khu ôn N2](http://localhost:8080/study/n2) gồm 8 bài với ba tab Ngữ pháp, Từ vựng và Kanji. Đề **Thi thử N2 · Ôn tập 8 chủ đề** có 24 câu, gồm phần Kiến thức ngôn ngữ và Đọc hiểu 105 phút, phần Nghe hiểu 50 phút theo [hướng dẫn JLPT](https://www.jlpt.jp/reference/pdf/guide_2026.pdf#page=2). Sáu đoạn nghe dùng giọng tổng hợp tiếng Nhật.
 
+[Khu ôn N1](http://localhost:8080/study/n1) có 8 bài theo chủ đề, mỗi bài có luyện Ngữ pháp, Từ vựng và Kanji. Đề **Thi thử N1 · Ôn tập 8 chủ đề** có 30 câu tự soạn, gồm 14 câu Kiến thức ngôn ngữ, 9 câu Đọc hiểu và 7 câu Nghe hiểu dùng giọng tổng hợp tiếng Nhật. Đề rút gọn giữ thời lượng 110 và 55 phút theo [hướng dẫn của JEES](https://info.jees-jlpt.jp/info/2026-2jisshiannnai.html).
+
 ## Nhập nội dung
 
 Lệnh `jlpt:import` nhận bài học và đề thi từ CSV/JSON. Lệnh `jlpt:audio` lưu MP3, M4A hoặc WAV để dùng trong phần nghe. [Hướng dẫn và tệp nhập mẫu](examples/import/README.md).
@@ -38,7 +41,7 @@ Lệnh `jlpt:import` nhận bài học và đề thi từ CSV/JSON. Lệnh `jlpt
 
 
 
-Bộ ôn N5 theo chủ đề có 15 bài. Mục Từ vựng N5 có thêm 1.021 mục chia thành 25 bài theo bố cục Minna no Nihongo I. [Minna II N4](http://localhost:8080/minna/n4) gồm bài 26–50 với ba tab ngữ pháp, từ vựng và Kanji. [Khu ôn N3](http://localhost:8080/study/n3) có 12 bài kết hợp ngữ pháp, từ vựng và Kanji, mỗi phần có bài luyện. Mỗi cấp từ N4 đến N1 còn có ba bài ôn tổng hợp. Xem tài liệu tham khảo trong [bảng nguồn](database/data/study/SOURCES.md). Thời lượng và điểm thi trong `config/jlpt.php` vẫn dùng số liệu tạm theo Phụ lục A. Hai đoạn nghe mẫu tự soạn được thu bằng giọng Kyoko của macOS.
+Bộ ôn N5 theo chủ đề có 15 bài. Mục Từ vựng N5 có thêm 1.021 mục chia thành 25 bài theo bố cục Minna no Nihongo I. [Minna II N4](http://localhost:8080/minna/n4) gồm bài 26–50 với ba tab ngữ pháp, từ vựng và Kanji. [Khu ôn N3](http://localhost:8080/study/n3) có 12 bài kết hợp ngữ pháp, từ vựng và Kanji, mỗi phần có bài luyện. Mỗi cấp từ N4 đến N1 còn có ba bài ôn tổng hợp. Xem tài liệu tham khảo trong [bảng nguồn](database/data/study/SOURCES.md). Thông số thời lượng và ngưỡng điểm nằm trong `config/jlpt.php`. Hai đoạn nghe mẫu tự soạn được thu bằng giọng Kyoko của macOS.
 
 ## Kiểm tra dịch vụ và bảo mật
 

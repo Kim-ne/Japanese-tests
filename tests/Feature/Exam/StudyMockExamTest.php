@@ -3,12 +3,13 @@
 use App\Models\Exam;
 use App\Models\ExamAttempt;
 use App\Models\User;
+use Database\Seeders\SampleN2ExamSeeder;
 use Database\Seeders\SampleN3ExamSeeder;
 use Database\Seeders\SampleN4ExamSeeder;
 use Database\Seeders\SampleN5MinnaExamSeeder;
 use Illuminate\Support\Facades\Storage;
 
-it('publishes each study mock once and scores all three timed sections', function (string $level, string $title, string $seeder, array $minutes, array $counts, array $groupResults) {
+it('publishes each study mock once and scores its timed sections', function (string $level, string $title, string $seeder, array $minutes, array $counts, array $groupResults) {
     Storage::fake('exam_audio');
     $this->seed();
     $this->seed($seeder);
@@ -19,7 +20,7 @@ it('publishes each study mock once and scores all three timed sections', functio
     $questions = $exam->questions()->with(['part', 'options'])->orderBy('id')->get();
     expect($sections->pluck('duration_min')->all())->toBe($minutes)
         ->and($questions)->toHaveCount(array_sum($counts))
-        ->and(Storage::disk('exam_audio')->allFiles())->toHaveCount($counts[2]);
+        ->and(Storage::disk('exam_audio')->allFiles())->toHaveCount($counts[array_key_last($counts)]);
     $this->get(route('exams.index'))->assertOk()->assertSee($exam->title);
 
     $user = User::factory()->create();
@@ -47,7 +48,7 @@ it('publishes each study mock once and scores all three timed sections', functio
         }
 
         foreach ($current as $position => $question) {
-            $wrong = $position === 0 && $index !== 1;
+            $wrong = $position === 0 && ($index === 0 || $section->has_audio);
             $choice = $question->options->firstWhere('is_correct', ! $wrong);
             $this->postJson(route('attempts.answers.store', $attempt), [
                 'question_id' => $question->id,
@@ -68,6 +69,7 @@ it('publishes each study mock once and scores all three timed sections', functio
     $this->get(route('attempts.review', $attempt))->assertOk()->assertSee($audioQuestion->explanation);
     $this->get($audioUrl)->assertNotFound();
 })->with([
+    'N2' => ['N2', 'Thi thử N2 · Ôn tập 8 chủ đề', SampleN2ExamSeeder::class, [105, 50], [18, 6], [[55, 60], [60, 60], [50, 60]]],
     'N3' => ['N3', 'Thi thử N3 · Ôn tập 12 chủ đề', SampleN3ExamSeeder::class, [30, 70, 40], [12, 16, 10], [[57, 60], [60, 60], [54, 60]]],
     'N4' => ['N4', 'Thi thử N4 · Ôn tập Minna II', SampleN4ExamSeeder::class, [25, 55, 35], [12, 14, 8], [[115, 120], [53, 60]]],
     'N5' => ['N5', 'Thi thử N5 · Ôn tập Minna I', SampleN5MinnaExamSeeder::class, [20, 40, 30], [10, 12, 8], [[115, 120], [53, 60]]],

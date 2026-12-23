@@ -16,6 +16,7 @@ docker compose exec app php artisan db:seed --class=SampleN5ListeningExamSeeder 
 docker compose exec app php artisan db:seed --class=SampleN4ExamSeeder --force
 docker compose exec app php artisan db:seed --class=SampleN5MinnaExamSeeder --force
 docker compose exec app php artisan db:seed --class=SampleN3ExamSeeder --force
+docker compose exec app php artisan db:seed --class=SampleN2ExamSeeder --force
 ```
 
 - [Ôn tập](http://localhost:8080/levels) có bài theo từng cấp. Khách có thể đọc bài. Đăng nhập để đánh dấu đã học và lưu tiến độ.
@@ -24,6 +25,8 @@ docker compose exec app php artisan db:seed --class=SampleN3ExamSeeder --force
 - [phpMyAdmin](http://localhost:8081) dùng thông tin MySQL trong `.env` hoặc tệp secret đã chọn. Có thể đổi `APP_PORT` và `PHPMYADMIN_PORT` nếu trùng cổng.
 
 Khóa Laravel, dữ liệu MySQL và audio lưu trong các volume `app-state`, `mysql-data` và `exam-audio`. Dừng bằng `docker compose down` để giữ dữ liệu. Chạy `docker compose up -d --build --wait` rồi `docker compose exec app php artisan migrate --force` khi cập nhật mã nguồn. Có thể chạy lại các seeder trên để bổ sung dữ liệu mẫu.
+
+[Khu ôn N2](http://localhost:8080/study/n2) gồm 8 bài với ba tab Ngữ pháp, Từ vựng và Kanji. Đề **Thi thử N2 · Ôn tập 8 chủ đề** có 24 câu, gồm phần Kiến thức ngôn ngữ và Đọc hiểu 105 phút, phần Nghe hiểu 50 phút theo [hướng dẫn JLPT](https://www.jlpt.jp/reference/pdf/guide_2026.pdf#page=2). Sáu đoạn nghe dùng giọng tổng hợp tiếng Nhật.
 
 ## Nhập nội dung
 

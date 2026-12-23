@@ -1,0 +1,410 @@
+{
+  "level": "N2",
+  "title": "Thi thử N2 · Ôn tập 8 chủ đề",
+  "description": "Đề mẫu rút gọn có 24 câu tự soạn. Từ vựng, Kanji, Ngữ pháp và Đọc hiểu làm chung trong 105 phút. Nghe hiểu có 50 phút riêng. Điểm quy đổi dùng để luyện tập.",
+  "parts": [
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "language_knowledge",
+      "mondai_no": 1,
+      "type": "vocabulary",
+      "instruction": "Chọn cách đọc hoặc cách viết đúng.",
+      "questions": [
+        {
+          "content": "計画の「遂行」には各部署の協力が欠かせない。",
+          "options": [
+            "すいこう",
+            "すいぎょう",
+            "ついこう",
+            "ずいこう"
+          ],
+          "correct_option": 1,
+          "explanation": "遂行 đọc là すいこう, nghĩa là thực hiện công việc đến cùng."
+        },
+        {
+          "content": "被害の「ほしょう」について会社に問い合わせた。",
+          "options": [
+            "保証",
+            "保障",
+            "補証",
+            "補償"
+          ],
+          "correct_option": 4,
+          "explanation": "Bù đắp tổn thất dùng 補償. 保証 là bảo đảm, 保障 là bảo hộ hoặc bảo đảm quyền lợi."
+        },
+        {
+          "content": "契約に定めた義務を「りこう」する。",
+          "options": [
+            "利行",
+            "理工",
+            "履行",
+            "履交"
+          ],
+          "correct_option": 3,
+          "explanation": "履行 là thực hiện nghĩa vụ đã cam kết."
+        },
+        {
+          "content": "資料を公開し、誰でも「閲覧」できるようにした。",
+          "options": [
+            "えいらん",
+            "えつらん",
+            "えつかん",
+            "けんらん"
+          ],
+          "correct_option": 2,
+          "explanation": "閲覧 đọc là えつらん, nghĩa là xem hoặc đọc tài liệu."
+        }
+      ]
+    },
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "language_knowledge",
+      "mondai_no": 2,
+      "type": "vocabulary",
+      "instruction": "Chọn từ hoặc cách diễn đạt thích hợp.",
+      "questions": [
+        {
+          "content": "制度の変更を住民に（　）するため、案内を全世帯に配布した。",
+          "options": [
+            "周知",
+            "納入",
+            "抽出",
+            "蓄積"
+          ],
+          "correct_option": 1,
+          "explanation": "周知する là phổ biến để người liên quan đều biết."
+        },
+        {
+          "content": "「検証」",
+          "options": [
+            "机の上で荷物を検証して来客を待った。",
+            "契約書に印鑑を検証した。",
+            "後任に仕事を検証して退職した。",
+            "実験を繰り返し、仮説が正しいか検証した。"
+          ],
+          "correct_option": 4,
+          "explanation": "検証 là kiểm tra có hệ thống xem một nhận định có đúng hay không."
+        },
+        {
+          "content": "機器が直るまで、別の製品で「代替する」。",
+          "options": [
+            "別の製品も同時に壊す。",
+            "元の製品を少し修理する。",
+            "別の製品を代わりに使う。",
+            "元の製品を正式に契約する。"
+          ],
+          "correct_option": 3,
+          "explanation": "代替する nghĩa là dùng một thứ khác thay thế."
+        }
+      ]
+    },
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "language_knowledge",
+      "mondai_no": 3,
+      "type": "grammar",
+      "instruction": "Chọn mẫu ngữ pháp phù hợp với ngữ cảnh.",
+      "questions": [
+        {
+          "content": "事前調査では利用者が減ると予測されていたが、その予測（　）、実際の利用者数は増加した。",
+          "options": [
+            "に際して",
+            "を問わず",
+            "に先立って",
+            "に反して"
+          ],
+          "correct_option": 4,
+          "explanation": "に反して báo rằng kết quả trái với dự đoán."
+        },
+        {
+          "content": "指示が曖昧なまま作業を始めると、重大な事故を招き（　）。",
+          "options": [
+            "かねる",
+            "きれない",
+            "かねない",
+            "つつある"
+          ],
+          "correct_option": 3,
+          "explanation": "招きかねない là có nguy cơ dẫn đến."
+        },
+        {
+          "content": "この数値は、一部署を対象にした結果（　）。全社に当てはめることはできない。",
+          "options": [
+            "にほかならない",
+            "にすぎない",
+            "に決まっている",
+            "に先立っている"
+          ],
+          "correct_option": 2,
+          "explanation": "にすぎない giới hạn kết luận vào một phạm vi nhỏ."
+        }
+      ]
+    },
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "language_knowledge",
+      "mondai_no": 4,
+      "type": "grammar",
+      "instruction": "Xếp bốn mảnh rồi chọn mảnh ở vị trí ★.",
+      "questions": [
+        {
+          "content": "この設備の運用を始める ［　］［★］［　］［　］ ことにした。",
+          "options": [
+            "に先立って",
+            "安全研修を",
+            "全職員を対象に",
+            "実施する"
+          ],
+          "correct_option": 3,
+          "explanation": "Thứ tự là に先立って／全職員を対象に／安全研修を／実施する."
+        }
+      ]
+    },
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "language_knowledge",
+      "mondai_no": 5,
+      "type": "grammar",
+      "instruction": "Đọc đoạn văn và điền từ nối.",
+      "questions": [
+        {
+          "content": "［１］に入るものはどれですか。",
+          "options": [
+            "ところが",
+            "むしろ",
+            "ちなみに",
+            "そこで"
+          ],
+          "correct_option": 4,
+          "explanation": "そこで chuyển từ vấn đề sang biện pháp xử lý.",
+          "passage": "施設の案内を電子化した結果、紙の使用量は減った。だが、画面に慣れていない人から、目的の情報を探しにくいという声が寄せられた。［１］、利用の多い窓口に限り、主な手続きが分かる紙の案内を残すことにした。"
+        }
+      ]
+    },
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "reading",
+      "mondai_no": 6,
+      "type": "reading",
+      "instruction": "Đọc email và xác định việc cần làm.",
+      "questions": [
+        {
+          "content": "担当者は旧システムのデータをいつ移行しますか。",
+          "options": [
+            "更新後、新しいシステムが正常に動くことを確認してから。",
+            "更新前、利用者への案内を出す前。",
+            "更新開始と同時に、確認を待たずに。",
+            "試験の途中で問題が見つかったとき。"
+          ],
+          "correct_option": 1,
+          "explanation": "Chỉ chuyển dữ liệu sau khi xác nhận hệ thống mới vận hành bình thường.",
+          "passage": "各担当者へ\n来週、予約システムを更新します。今回の更新中も旧システムは利用可能です。データを移すのは、新システムの動作を確認した後です。試験で問題が見つかった場合は移行を見送り、利用者には旧システムを使い続けるよう案内します。"
+        }
+      ]
+    },
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "reading",
+      "mondai_no": 7,
+      "type": "reading",
+      "instruction": "Đọc bài viết và xác định quan điểm của tác giả.",
+      "questions": [
+        {
+          "content": "筆者はなぜ利用件数だけで制度の成否を判断できないと述べていますか。",
+          "options": [
+            "利用件数は、どの制度でも正しく記録できないから。",
+            "使いやすい人の利用が増えても、必要な人に届いたとは限らないから。",
+            "少ない件数のほうが必ず制度の質が高いから。",
+            "利用者が増えるほど一件あたりの費用が下がるから。"
+          ],
+          "correct_option": 2,
+          "explanation": "Con số cao có thể chỉ phản ánh nhóm dùng được dễ dàng, chưa chứng minh đã hỗ trợ đúng người.",
+          "passage": "自治体のオンライン手続きでは、利用件数の増加が成果として紹介されることが多い。確かに、窓口に行かずに済む人が増えたことには意味がある。しかし、利用件数に表れるのは手続きを完了できた人だけである。操作が複雑で途中であきらめた人や、そもそも端末を持たない人の事情は、その数字からは分からない。\n行政サービスの目的は、新しい手段を広めること自体ではなく、必要な人に支援を届けることだ。件数の変化に加え、利用を断念した理由や、窓口・電話といった代替手段が機能しているかを確認してこそ、制度の改善点が見えてくる。"
+        },
+        {
+          "content": "筆者が提案している評価方法は何ですか。",
+          "options": [
+            "件数とともに、利用をあきらめた理由や代替手段の有無も調べる。",
+            "件数が伸びるまで全員にオンライン申請を義務づける。",
+            "数の集計をやめて、担当者の印象だけで判断する。",
+            "利用者の多い地域だけを評価する。"
+          ],
+          "correct_option": 1,
+          "explanation": "Cần xem cả rào cản đối với người bỏ cuộc và lựa chọn thay thế.",
+          "passage": "自治体のオンライン手続きでは、利用件数の増加が成果として紹介されることが多い。確かに、窓口に行かずに済む人が増えたことには意味がある。しかし、利用件数に表れるのは手続きを完了できた人だけである。操作が複雑で途中であきらめた人や、そもそも端末を持たない人の事情は、その数字からは分からない。\n行政サービスの目的は、新しい手段を広めること自体ではなく、必要な人に支援を届けることだ。件数の変化に加え、利用を断念した理由や、窓口・電話といった代替手段が機能しているかを確認してこそ、制度の改善点が見えてくる。"
+        }
+      ]
+    },
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "reading",
+      "mondai_no": 8,
+      "type": "reading",
+      "instruction": "So sánh hai ý kiến rồi trả lời.",
+      "questions": [
+        {
+          "content": "AとBが共通して認めていることは何ですか。",
+          "options": [
+            "重要な交渉はすべてオンラインで行うべきだ。",
+            "会議で技術的な問題は起きない。",
+            "定例の報告は対面でなければできない。",
+            "オンライン会議には移動の負担を減らす利点がある。"
+          ],
+          "correct_option": 4,
+          "explanation": "Cả hai đều công nhận họp trực tuyến giảm công đi lại.",
+          "passage": "意見A：移動時間を減らせるため、定例会議は原則としてオンラインでよいと思う。資料を事前に共有すれば、議論に時間を使いやすい。\n意見B：移動の負担を減らす点ではオンラインに賛成だ。ただし、初対面の相手との大切な交渉では、その場の反応を見ながら進めたい。定例の報告と大事な交渉を同じ形式にせず、目的で判断したい。"
+        },
+        {
+          "content": "Bが特に大切にしていることは何ですか。",
+          "options": [
+            "対面をやめて開催回数を増やす。",
+            "出席者の人数だけを基準に開催方法を選ぶ。",
+            "会議の目的によって、対面とオンラインを使い分ける。",
+            "急ぎの報告まで対面を徹底する。"
+          ],
+          "correct_option": 3,
+          "explanation": "B nêu rõ cần chọn hình thức theo mục đích và ưu tiên gặp trực tiếp khi đàm phán quan trọng.",
+          "passage": "意見A：移動時間を減らせるため、定例会議は原則としてオンラインでよいと思う。資料を事前に共有すれば、議論に時間を使いやすい。\n意見B：移動の負担を減らす点ではオンラインに賛成だ。ただし、初対面の相手との大切な交渉では、その場の反応を見ながら進めたい。定例の報告と大事な交渉を同じ形式にせず、目的で判断したい。"
+        }
+      ]
+    },
+    {
+      "section": "language_knowledge_reading",
+      "score_group": "reading",
+      "mondai_no": 9,
+      "type": "reading",
+      "instruction": "Đọc thông báo và tìm phương án đúng.",
+      "questions": [
+        {
+          "content": "土曜日しか参加できず、修了証が必要です。どの回に申し込めますか。",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correct_option": 2,
+          "explanation": "Chỉ B vừa tổ chức thứ Bảy vừa có giấy chứng nhận.",
+          "passage": "市民センター 研修一覧\nA 土曜午前 入門講座・修了証なし\nB 土曜午後 実習講座・修了証あり\nC 日曜午前 実習講座・修了証あり\nD 日曜午後 入門講座・修了証なし\n実習講座には受講後の確認テストがあります。"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 1,
+      "type": "listening",
+      "instruction": "Nghe rồi chọn việc cần làm.",
+      "questions": [
+        {
+          "content": "担当者はまず何をしますか。",
+          "options": [
+            "全職員に資料を送る。",
+            "データを移す。",
+            "更新の対象となる端末を確認する。",
+            "業者への支払いを済ませる。"
+          ],
+          "correct_option": 3,
+          "explanation": "Người phụ trách yêu cầu xác nhận danh sách máy cần cập nhật trước.",
+          "audio_path": "01.m4a"
+        },
+        {
+          "content": "女の人は次に何をしますか。",
+          "options": [
+            "納期を翌月に延ばす。",
+            "修正した見積書を取引先に送る。",
+            "先に契約を解除する。",
+            "別の業者に連絡する。"
+          ],
+          "correct_option": 2,
+          "explanation": "Cần sửa khoản chi phí rồi gửi báo giá, còn hạn giao giữ như cũ.",
+          "audio_path": "02.m4a"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 2,
+      "type": "listening",
+      "instruction": "Nghe và xác định chi tiết được hỏi.",
+      "questions": [
+        {
+          "content": "助成金の審査が始まるのはいつですか。",
+          "options": [
+            "締め切りの翌日",
+            "申請の当日",
+            "受付開始の翌日",
+            "締め切りの一週間後"
+          ],
+          "correct_option": 1,
+          "explanation": "Thông báo nói bắt đầu xét duyệt vào ngày sau hạn chót.",
+          "audio_path": "03.m4a"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 3,
+      "type": "listening",
+      "instruction": "Nghe rồi chọn ý chính của người nói.",
+      "questions": [
+        {
+          "content": "話し手が最も伝えたいことは何ですか。",
+          "options": [
+            "集計の回数を増やす。",
+            "成果を判断するときは、利用できない人の事情も把握する。",
+            "数値を公表しない。",
+            "利用者の意見は一切取り入れない。"
+          ],
+          "correct_option": 2,
+          "explanation": "Ý chính là cần xem cả tình huống của người chưa tiếp cận được dịch vụ.",
+          "audio_path": "04.m4a"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 4,
+      "type": "listening",
+      "instruction": "Nghe và chọn lời đáp phù hợp.",
+      "questions": [
+        {
+          "content": "どう答えますか。",
+          "options": [
+            "昨日、納入されたはずです。",
+            "承認を得るに先立って実施しました。",
+            "確認が取れ次第、ご連絡します。",
+            "その荷物は廃棄したばかりです。"
+          ],
+          "correct_option": 3,
+          "explanation": "Lời đáp hẹn báo lại ngay khi xác nhận được, đúng với yêu cầu.",
+          "audio_path": "05.m4a"
+        }
+      ]
+    },
+    {
+      "section": "listening",
+      "score_group": "listening",
+      "mondai_no": 5,
+      "type": "listening",
+      "instruction": "Nghe hai người trao đổi rồi kết hợp các điều kiện.",
+      "questions": [
+        {
+          "content": "二人はどの案を選びますか。",
+          "options": [
+            "A",
+            "C",
+            "D",
+            "B"
+          ],
+          "correct_option": 4,
+          "explanation": "B đáp ứng cả hai điều kiện. Hoàn thành trong thứ Sáu và ngân sách tối đa 12 vạn yên.",
+          "audio_path": "06.m4a"
+        }
+      ]
+    }
+  ]
+}

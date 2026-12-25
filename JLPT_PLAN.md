@@ -25,9 +25,12 @@ Web ôn tập và thi thử JLPT, từ N5 đến N1.
 
 ### 1.1. Phần ôn tập
 - Chia theo cấp độ N5 → N1; mỗi cấp gồm **ngữ pháp, từ vựng, hán tự**.
-- Chia theo **bài (lesson)** theo sách:
-  - N5, N4: theo **Minna no Nihongo**
-  - N3, N2, N1: theo **Shinkanzen Master** và **Soumatome**
+- Chia theo **bài (lesson)** theo đường dẫn
+  - N5: https://drive.google.com/drive/folders/14cvGKUh4Gu7ojd2JE6FzWL5hCTSFwhaz?usp=sharing
+  - N4: https://drive.google.com/drive/folders/1NYvAK33-8mNmLh7k0ErBPGko0s9eEU3G?usp=sharing
+  - N3: https://drive.google.com/drive/folders/1lwUZCcGfAl2HwhrQVz-R4s-dXMEKpuZD?usp=sharing
+  - N2: https://drive.google.com/drive/folders/1lCVccq1e-dCWKR8CzZX7EbmRkuLPah7F?usp=sharing
+  - N1: https://drive.google.com/drive/folders/1451604QICFd_zpWxYXLz5jJj6z2Xh4RI?usp=sharing
 - Mỗi điểm ngữ pháp có **một vài ví dụ** (câu tiếng Nhật, cách đọc, nghĩa tiếng Việt).
 - Hán tự (theo Shinkanzen Master): hiển thị rõ **âm On (音読み)** và **âm Kun (訓読み)**, kèm nghĩa, Hán Việt, từ ví dụ.
 - Có nút **đánh dấu "Đã học"** khi hoàn thành một bài.
@@ -37,6 +40,7 @@ Web ôn tập và thi thử JLPT, từ N5 đến N1.
 - **Đồng hồ đếm ngược**; hết giờ thì **bắt buộc nộp** (cả khi người dùng đã đóng trình duyệt).
 - **Chấm điểm** theo cấu trúc thi thật (điểm theo từng nhóm, điểm liệt, điểm đỗ).
 - **Lưu lịch sử** các lần làm bài, **xem lại và sửa** các câu đã chọn sai.
+- Tham khảo thêm từ phần tài liệu mình đã cung cấp
 
 ### 1.3. Ngoài phạm vi (MVP)
 - Thanh toán, mạng xã hội, ứng dụng mobile native, nhận diện giọng nói.
@@ -50,7 +54,7 @@ Web ôn tập và thi thử JLPT, từ N5 đến N1.
 
 | # | Quyết định | Mặc định |
 |---|---|---|
-| D1 | Frontend | **Phương án A**: Blade + Bootstrap 5 + Alpine.js |
+| D1 | Frontend | **Phương án A**: Blade + Bootstrap 5 + Alpine.js +Shadcn  |
 | D2 | Người dùng | Chỉ Kim dùng (cá nhân), nhưng vẫn có đăng nhập để lưu tiến độ/lịch sử |
 | D3 | Phần nghe | Hoãn đến Phase 7; schema sẵn sàng |
 | D4 | Ngôn ngữ giải thích | Tiếng Việt |
@@ -65,6 +69,7 @@ Web ôn tập và thi thử JLPT, từ N5 đến N1.
 Kim không phải luật sư và Claude cũng vậy; đây là hướng an toàn:
 
 - Sách Minna no Nihongo, Shinkanzen Master, Soumatome và đề JLPT các năm trước đều có bản quyền.
+- Bám theo cấu trúc sách để đưa ra bài ôn tập. Không cần giống 100% có thể dựa vào sách để viết bài ôn tương tự.
 - **Được dùng**: cấu trúc (số bài, tên bài/chủ đề, dạng câu hỏi, số câu mỗi mondai, thời lượng).
 - **Không dùng nguyên văn**: câu ví dụ, bài đọc, câu hỏi, giải thích trong sách/đề thật.
 - Mọi ví dụ, câu hỏi, bài đọc trong seeder phải do Agent **tự soạn mới** hoặc do Kim tự nhập.
@@ -80,7 +85,7 @@ Kim không phải luật sư và Claude cũng vậy; đây là hướng an toàn
 | Ngôn ngữ / Framework | PHP 8.3, **Laravel 12** |
 | DB | MySQL |
 | Auth | Laravel Breeze (Blade) |
-| Frontend | Blade, Bootstrap 5, **Alpine.js** (đồng hồ, tương tác làm bài) |
+| Frontend | Blade, Bootstrap 5, **Alpine.js** (đồng hồ, tương tác làm bài),Shadcn       |
 | Tiếng Nhật | Thẻ `<ruby>` cho furigana; font Noto Sans JP |
 | Test | Pest (hoặc PHPUnit nếu Kim muốn) |
 | Format | Laravel Pint |
